@@ -1,0 +1,44 @@
+{
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "safabey.marpforwinc",
+  "name": "%plugin.name%",
+  "description": "%plugin.description%",
+  "version": "0.1.0",
+  "winc": ">=0.3.798",
+  "permissions": [{ "kind": "process", "command": "marp" }],
+  "contributes": {
+    "commands": [
+      {
+        "id": "export-slides",
+        "title": "%command.exportSlides%",
+        "command": "marp",
+        "args": [
+          "--pdf",
+          "${file:path}",
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.pdf" },
+        "when": { "languages": ["markdown"] }
+      }
+    ],
+    "buttons": [
+      {
+        "command": "safabey.marpforwinc.export-slides",
+        "where": "toolbar",
+        "title": "%button.exportSlides%",
+        "icon": "icons/git-status.svg",
+        "when": { "languages": ["markdown"] }
+      }
+    ],
+    "menus": [
+      {
+        "command": "safabey.marpforwinc.export-slides",
+        "where": ["file", "tab", "editor"],
+        "when": { "languages": ["markdown"] }
+      }
+    ]
+  }
+}
