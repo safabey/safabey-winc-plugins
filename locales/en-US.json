@@ -2,9 +2,10 @@
   "plugin.name": "MarpForWinc",
   "plugin.description": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
 
-  "command.exportPPTXAsSlides": "Export to Slides as PPTX",
-  "command.exportPPTXAsSlides": "Export to Slides as PDF",
+  //"setting.marp.title": "Marp CLI",
+  //"setting.marp.description": "Plugin uses **Marp CLI** to export slides. It must be installed separately.",
 
-  "button.exportPPTXAsSlides": "Export to Slides as PPTX",
-  "button.exportPDFAsSlides": "Export to Slides as PDF",
+  "command.exportSlides": "Export to Slides",
+
+  "button.exportSlides": "Export to Slides",
 }
