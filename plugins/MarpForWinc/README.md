@@ -1,6 +1,6 @@
 # MarpForWinc
 
-Adds a Git Status button to the plugin toolbar in Git projects. The button runs `git status --short --branch` in a terminal tab.
+Adds a "Export to Slides" button to the plugin toolbar in Markdown projects. The button runs Marp CLI in terminal silently.
 
 ## Requirements
 
