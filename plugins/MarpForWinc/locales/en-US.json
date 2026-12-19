@@ -3,24 +3,22 @@
   "plugin.description": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
 
   "setting.exportFormat.title": "Format to export",
-  "setting.exportFormat.description": "Select format you want to see at the toolbar. You can always use command palette for others.",
+  "setting.exportFormat.description": "Select the format used by the toolbar export button. You can still use the command palette for other formats.",
   "setting.exportFormat.pdf": "PDF",
   "setting.exportFormat.pptx": "PPTX",
 
   "setting.theme.title": "Slides theme",
-  "setting.theme.description": "Select theme to your slides.",
+  "setting.theme.description": "Select a theme for your slides.",
   "setting.theme.default": "default",
   "setting.theme.gaia": "gaia",
   "setting.theme.uncover": "uncover",
-  //"setting.theme.custom": "custom",
 
-  /*
   "setting.customThemeDir.title": "Custom theme directory",
-  "setting.customThemeDir.description": "Type custom theme directory which contains .css files.",
+  "setting.customThemeDir.description": "Path to a folder containing custom .css theme files. Run from the command palette for now.",
   "setting.customThemeDir.placeholder": "Not set",
-  */
 
   "command.exportSlides": "Export to Slides",
+  "command.exportSlidesWithCustomTheme": "Export to Slides with custom theme",
   "command.exportSlidesAsPDF": "Export to Slides as PDF",
   "command.exportSlidesAsPPTX": "Export to Slides as PPTX",
 

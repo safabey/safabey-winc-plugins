@@ -3,17 +3,24 @@
   "plugin.description": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır.",
 
   "setting.exportFormat.title": "Dışarı aktarma formatı",
-  "setting.exportFormat.description": "Toolbar üzerindeki butona bastığında dışarı aktarmak istediğin formatı belirle. Diğer formatlara her zaman komut paleti ile erişebilirsin.",
+  "setting.exportFormat.description": "Araç çubuğu üzerindeki butona bastığında dışarı aktarmak istediğin formatı belirle. Diğer formatlara her zaman komut paleti ile erişebilirsin.",
   "setting.exportFormat.pdf": "PDF",
   "setting.exportFormat.pptx": "PPTX",
 
   "setting.theme.title": "Slayt teması",
-  "setting.theme.description": "Slaytların için tema seç.",
+  "setting.theme.description": "Slaytların için bir tema seç.",
   "setting.theme.default": "default",
   "setting.theme.gaia": "gaia",
   "setting.theme.uncover": "uncover",
 
+  "setting.customThemeDir.title": "Özel tema klasörü",
+  "setting.customThemeDir.description": ".css dosyaları içeren özel tema klasörünün yolunu gir. Şimdilik komut paletinden kullanılmaya uygun.",
+  "setting.customThemeDir.placeholder": "Ayarlanmadı",
+
   "command.exportSlides": "Slayt olarak aktar",
+  "command.exportSlidesWithCustomTheme": "Slayt olarak özel temayla aktar",
   "command.exportSlidesAsPDF": "Slaytları PDF olarak aktar",
   "command.exportSlidesAsPPTX": "Slaytları PPTX olarak aktar",
+
+  "button.exportSlides": "Slayt olarak aktar",
 }

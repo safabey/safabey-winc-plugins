@@ -31,11 +31,9 @@
           "%setting.theme.default%",
           "%setting.theme.gaia%",
           "%setting.theme.uncover%",
-          //"%setting.theme.custom%",
         ],
         "default": "default"
       },
-      /*
       {
         "key": "customThemeDir",
         "title": "%setting.customThemeDir.title%",
@@ -44,7 +42,6 @@
         "default": "",
         "placeholder": "%setting.customThemeDir.placeholder%"
       },
-      */
     ],
     "commands": [
       {
@@ -54,6 +51,22 @@
         "args": [
           "--theme",
           "${setting:theme}",
+          "--${setting:exportFormat}",
+          "${file:path}",
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
+        "when": { "languages": ["markdown"] }
+      },
+      {
+        "id": "export-slides-custom-theme",
+        "title": "%command.exportSlidesWithCustomTheme%",
+        "command": "marp",
+        "args": [
+          "--theme-set",
+          "${setting:customThemeDir}",
           "--${setting:exportFormat}",
           "${file:path}",
         ],
@@ -94,7 +107,7 @@
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
         "when": { "languages": ["markdown"] }
-      }
+      },
     ],
     "buttons": [
       {
