@@ -9,16 +9,19 @@ Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. Th
 ## Requirements
 
 - Marp CLI on the `PATH`
+- A compatible browser installed for **PDF** or **PPTX** export: *Google Chrome*, *Microsoft Edge*, or *Mozilla Firefox*. (Keep it up to date if conversion fails.)
 
-| Platform | Install Marp CLI                                                                                          |
-| -------- | --------------------------------------------------------------------------------------------------------- |
-| Windows  | `scoop install marp` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)    |
+| Platform | Install Marp CLI                                                                                                                               |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Windows  | `scoop install marp` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)                                          |
 | Linux    | `npm install -g @marp-team/marp-cli`, `brew install marp-cli` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases) |
-| macOS    | `brew install marp-cli` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases) |
+| macOS    | `brew install marp-cli` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)                                       |
 
 ## Platforms
 
-macOS, Linux and Windows
+- ✅ Windows
+- ❔ Linux
+- ❔ macOS
 
 ## Commands
 
@@ -42,3 +45,4 @@ macOS, Linux and Windows
 - An existing file with the same name is overwritten without asking. **Be sure what you are doing!**
 - Untitled documents cannot be exported. Save the document first.
 - Not tested in remote hosts and WSL projects.
+- Not tested for Linux and macOS. But it should work.
