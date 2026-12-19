@@ -1,5 +1,0 @@
-{
-  "plugin.name": "MarpForWinc",
-  "plugin.description": "显示项目的 Git 状态。",
-  "command.git-status": "Git 状态"
-}

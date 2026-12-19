@@ -22,5 +22,7 @@
   "command.exportSlidesAsPDF": "Slaytları PDF olarak aktar",
   "command.exportSlidesAsPPTX": "Slaytları PPTX olarak aktar",
 
+  "message.marpNotFound": "marp bulunamadı. Kurulumu ve PATH değişkenini doğrulayın.",
+
   "button.exportSlides": "Slayt olarak aktar"
 }

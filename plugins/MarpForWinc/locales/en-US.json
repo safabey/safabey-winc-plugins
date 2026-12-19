@@ -22,5 +22,7 @@
   "command.exportSlidesAsPDF": "Export to Slides as PDF",
   "command.exportSlidesAsPPTX": "Export to Slides as PPTX",
 
+  "message.marpNotFound": "marp not found. Ensure installation and PATH.",
+
   "button.exportSlides": "Export to Slides"
 }

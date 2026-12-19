@@ -1,4 +1,5 @@
 {
+  "$schema": "https://winc.si/schema/plugin.schema.json",
   "manifestVersion": 1,
   "type": "declarative",
   "license": "MIT",
@@ -8,6 +9,7 @@
   "version": "0.1.0",
   "winc": ">=0.3.798",
   "permissions": [{ "kind": "process", "command": "marp" }],
+  "requires": [{"program": "marp", "message": "%message.marpNotFound%", "url": "https://github.com/marp-team/marp-cli/releases"}],
   "contributes": {
     "settings": [
       {
@@ -18,7 +20,7 @@
         "options": ["pdf", "pptx"],
         "optionLabels": [
           "%setting.exportFormat.pdf%",
-          "%setting.exportFormat.pptx%",
+          "%setting.exportFormat.pptx%"
         ],
         "default": "pdf"
       },
@@ -31,7 +33,7 @@
         "optionLabels": [
           "%setting.theme.default%",
           "%setting.theme.gaia%",
-          "%setting.theme.uncover%",
+          "%setting.theme.uncover%"
         ],
         "default": "default"
       },
@@ -39,10 +41,10 @@
         "key": "customThemeDir",
         "title": "%setting.customThemeDir.title%",
         "description": "%setting.customThemeDir.description%",
-        "type": "string",
+        "type": "folder",
         "default": "",
         "placeholder": "%setting.customThemeDir.placeholder%"
-      },
+      }
     ],
     "commands": [
       {
@@ -53,7 +55,7 @@
           "--theme",
           "${setting:theme}",
           "--${setting:exportFormat}",
-          "${file:path}",
+          "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
@@ -69,7 +71,7 @@
           "--theme-set",
           "${setting:customThemeDir}",
           "--${setting:exportFormat}",
-          "${file:path}",
+          "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
@@ -85,7 +87,7 @@
           "--theme",
           "${setting:theme}",
           "--pdf",
-          "${file:path}",
+          "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
@@ -101,14 +103,14 @@
           "--theme",
           "${setting:theme}",
           "--pptx",
-          "${file:path}",
+          "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
         "when": { "languages": ["markdown"] }
-      },
+      }
     ],
     "buttons": [
       {
@@ -117,7 +119,7 @@
         "title": "%button.exportSlides%",
         "icon": "icons/slides.svg",
         "when": { "languages": ["markdown"] }
-      },
+      }
     ],
     "menus": [
       {
