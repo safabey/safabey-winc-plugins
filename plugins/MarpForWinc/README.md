@@ -37,10 +37,6 @@ macOS, Linux and Windows
 | Slides theme           | default | Predefined theme (**default**, **gaia** or **uncover**). |
 | Custom theme directory |         | Path to a folder containing custom .css theme files.     |
 
-## Publishing
-
-Keep this directory under `plugins/<directory>/` in your repository. Before submitting the plugin to Winc Registry, choose a license, add its text as `LICENSE`, and set the manifest's `license` field to the corresponding license declaration.
-
 ## Known limits
 
 - An existing file with the same name is overwritten without asking. **Be sure what you are doing!**

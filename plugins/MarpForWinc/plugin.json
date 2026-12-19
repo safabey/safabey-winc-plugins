@@ -1,6 +1,7 @@
 {
   "manifestVersion": 1,
   "type": "declarative",
+  "license": "MIT",
   "id": "safabey.marpforwinc",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
