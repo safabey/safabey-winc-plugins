@@ -1,21 +1,21 @@
 # MarpForWinc
 
-Export Markdown files to PDF or PPTX as Slides with [Marp CLI](https://marp.app/).  The
-exported file is written next to the source file with the same name and opened when the export
-finishes.
+English · [Türkçe](README.tr-TR.md)
 
-Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. The button runs Marp CLI in terminal silently in the background.
+Export Markdown files to PDF or PPTX as Slides with [Marp CLI](https://marp.app/). The exported file is written next to the source file with the same name and opened when the export finishes.
+
+Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. The button runs [Marp CLI](https://marp.app/) in terminal silently in the background.
 
 ## Requirements
 
 - Marp CLI on the `PATH`
 - A compatible browser installed for **PDF** or **PPTX** export: *Google Chrome*, *Microsoft Edge*, or *Mozilla Firefox*. (Keep it up to date if conversion fails.)
 
-| Platform | Install Marp CLI                                                                                                                               |
-| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Windows  | `scoop install marp` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)                                          |
-| Linux    | `npm install -g @marp-team/marp-cli`, `brew install marp-cli` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases) |
-| macOS    | `brew install marp-cli` or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)                                       |
+| Platform | Install Marp CLI                                                                                                                                |
+| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Windows  | `scoop install marp`, or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)                                          |
+| Linux    | `npm install -g @marp-team/marp-cli`, `brew install marp-cli`, or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases) |
+| macOS    | `brew install marp-cli`, or from [GitHub's Releases Page](https://github.com/marp-team/marp-cli/releases)                                       |
 
 ## Platforms
 
@@ -38,7 +38,7 @@ Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. Th
 | ---------------------- | ------- | -------------------------------------------------------- |
 | Format to Export       | pdf     | Preferred export format (**pdf** or **pptx**).           |
 | Slides theme           | default | Predefined theme (**default**, **gaia** or **uncover**). |
-| Custom theme directory |         | Path to a folder containing custom .css theme files.     |
+| Custom theme directory |         | Path to a folder containing custom `.css` theme files.   |
 
 ## Known limits
 

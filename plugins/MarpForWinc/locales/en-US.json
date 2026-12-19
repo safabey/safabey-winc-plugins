@@ -22,5 +22,5 @@
   "command.exportSlidesAsPDF": "Export to Slides as PDF",
   "command.exportSlidesAsPPTX": "Export to Slides as PPTX",
 
-  "button.exportSlides": "Export to Slides",
+  "button.exportSlides": "Export to Slides"
 }
