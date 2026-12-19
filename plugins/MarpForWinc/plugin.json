@@ -8,13 +8,68 @@
   "winc": ">=0.3.798",
   "permissions": [{ "kind": "process", "command": "marp" }],
   "contributes": {
-    "settings": [],
+    "settings": [
+      {
+        "key": "exportFormat",
+        "title": "%setting.exportFormat.title%",
+        "description": "%setting.exportFormat.description%",
+        "type": "choice",
+        "options": ["pdf", "pptx"],
+        "optionLabels": [
+          "%setting.exportFormat.pdf%",
+          "%setting.exportFormat.pptx%",
+        ],
+        "default": "pdf"
+      },
+      {
+        "key": "theme",
+        "title": "%setting.theme.title%",
+        "description": "%setting.theme.description%",
+        "type": "choice",
+        "options": ["default", "gaia", "uncover"],
+        "optionLabels": [
+          "%setting.theme.default%",
+          "%setting.theme.gaia%",
+          "%setting.theme.uncover%",
+          //"%setting.theme.custom%",
+        ],
+        "default": "default"
+      },
+      /*
+      {
+        "key": "customThemeDir",
+        "title": "%setting.customThemeDir.title%",
+        "description": "%setting.customThemeDir.description%",
+        "type": "string",
+        "default": "",
+        "placeholder": "%setting.customThemeDir.placeholder%"
+      },
+      */
+    ],
     "commands": [
       {
         "id": "export-slides",
         "title": "%command.exportSlides%",
         "command": "marp",
         "args": [
+          "--theme",
+          "${setting:theme}",
+          "--${setting:exportFormat}",
+          "${file:path}",
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
+        "when": { "languages": ["markdown"] }
+      },
+      {
+        "id": "export-slides-pdf",
+        "title": "%command.exportSlidesAsPDF%",
+        "command": "marp",
+        "args": [
+          "--theme",
+          "${setting:theme}",
           "--pdf",
           "${file:path}",
         ],
@@ -22,6 +77,22 @@
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.pdf" },
+        "when": { "languages": ["markdown"] }
+      },
+      {
+        "id": "export-slides-pptx",
+        "title": "%command.exportSlidesAsPPTX%",
+        "command": "marp",
+        "args": [
+          "--theme",
+          "${setting:theme}",
+          "--pptx",
+          "${file:path}",
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
         "when": { "languages": ["markdown"] }
       }
     ],

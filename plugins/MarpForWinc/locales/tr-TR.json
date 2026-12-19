@@ -2,10 +2,18 @@
   "plugin.name": "MarpForWinc",
   "plugin.description": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır.",
 
-  //"setting.marp.title": "Marp CLI",
-  //"setting.marp.description": "Eklenti slaytları oluşturmak için Marp CLI kullanmaktadır. Hârici olarak kurulması gerekir.",
+  "setting.exportFormat.title": "Dışarı aktarma formatı",
+  "setting.exportFormat.description": "Toolbar üzerindeki butona bastığında dışarı aktarmak istediğin formatı belirle. Diğer formatlara her zaman komut paleti ile erişebilirsin.",
+  "setting.exportFormat.pdf": "PDF",
+  "setting.exportFormat.pptx": "PPTX",
+
+  "setting.theme.title": "Slayt teması",
+  "setting.theme.description": "Slaytların için tema seç.",
+  "setting.theme.default": "default",
+  "setting.theme.gaia": "gaia",
+  "setting.theme.uncover": "uncover",
 
   "command.exportSlides": "Slayt olarak aktar",
-
-  "button.exportSlides": "Slayt olarak aktar",
+  "command.exportSlidesAsPDF": "Slaytları PDF olarak aktar",
+  "command.exportSlidesAsPPTX": "Slaytları PPTX olarak aktar",
 }

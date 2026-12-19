@@ -4,7 +4,7 @@ Adds a "Export to Slides" button to the plugin toolbar in Markdown projects. The
 
 ## Requirements
 
-- Git on the `PATH`
+- Marp CLI on the `PATH`
 
 ## Platforms
 
