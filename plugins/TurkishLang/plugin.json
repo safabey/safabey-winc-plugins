@@ -5,7 +5,7 @@
   "id": "safabey.turkish-lang-package",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "winc": ">=0.3.978",
   "contributes": {
     "localizations": [
