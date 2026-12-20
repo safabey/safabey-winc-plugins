@@ -17,7 +17,7 @@ Adds Turkish language (**tr-TR**) support to Winc Editor.
 | `menu.ftl`      | 0%       |
 | `preview.ftl`   | ✅ 100%  |
 | `settings.ftl`  | ⏳ 49.2% |
-| `terminal.ftl`  | 0%       |
+| `terminal.ftl`  | ✅ 100%  |
 | `workspace.ftl` | 0%       |
 
 ## Platforms
