@@ -1,0 +1,19 @@
+{
+  "$schema": "https://winc.si/schema/plugin.schema.json",
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "safabey.turkish-lang-package",
+  "name": "%plugin.name%",
+  "description": "%plugin.description%",
+  "version": "0.1.0",
+  "winc": ">=0.3.978",
+  "contributes": {
+    "localizations": [
+      {
+        "id": "tr-TR",
+        "name": "Türkçe",
+        "path": "lang"
+      }
+    ]
+  }
+}

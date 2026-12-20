@@ -1,0 +1,32 @@
+## Debugger.
+
+debug-title = Debug
+debug-call-stack = Çağrı Yığını
+debug-variables = Değişkenler
+debug-output = Çıktı
+debug-no-selection = Yapılandırma yok
+debug-starting = Başlıyor…
+debug-running = Çalışıyor
+debug-ending = Durduruluyor…
+debug-paused = Duraklatıldı
+debug-paused-reason = Duraklatıldı: { $reason }
+debug-more = Gösterilmeyen başka öğeler var
+debug-menu-file = { $kind } · geçerli dosya
+debug-no-configuration = Burada hata ayıklanacak bir şey yok. ".winc/run.json" içinde “debug” altına bir kayıt ekleyin veya bir Python, Go, JavaScript ya da TypeScript dosyası açın.
+debug-confirm = “{ $name }” hata ayıklaması başlatılsın mı?
+debug-confirm-detail = Bu yapılandırma projenin .winc/run.json dosyasından gelir ve programları projenin ana makinesinde çalıştırır.
+debug-confirm-action = Hata Ayıklamayı Başlat
+debug-build-tab = Debug: { $name }
+debug-unknown-type = Bilinmeyen hata ayıklayıcı türü “{ $name }”
+debug-failed = Hata ayıklama başarısız oldu: { $error }
+debug-terminal-tab = Debug: { $name }
+debug-exited = İşlem, { $code } koduyla sonlandı.
+debug-install-hint = Hata ayıklayıcı bağdaştırıcısını kurmak için şu komutu çalıştırın: { $command }
+debug-copy-output = Çıktıyı Kopyala
+debug-clear-output = Çıktıyı Temizle
+debug-no-file = Geçerli dosyaya başvuran bir yapılandırmayı başlatmadan önce bir dosya açın.
+debug-closed = Hata ayıklayıcı bağdaştırıcısı beklenmedik şekilde kapandı.
+debug-output-terminal = Program çıktısı “{ $tab }” terminal sekmesinde.
+debug-empty-stack = Duraklatılmadı
+debug-empty-variables = Gösterilecek değişken yok
+debug-empty-output = Henüz çıktı yok
