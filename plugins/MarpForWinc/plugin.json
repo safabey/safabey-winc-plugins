@@ -6,8 +6,8 @@
   "id": "safabey.marpforwinc",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.1.0",
-  "winc": ">=0.3.798",
+  "version": "0.1.1",
+  "winc": ">=0.3.1030",
   "permissions": [{ "kind": "process", "command": "marp" }],
   "requires": [{"program": "marp", "message": "%message.marpNotFound%", "url": "https://github.com/marp-team/marp-cli/releases"}],
   "contributes": {
@@ -46,11 +46,37 @@
         "placeholder": "%setting.customThemeDir.placeholder%"
       }
     ],
+    "buttons": [
+      {
+        "command": "safabey.marpforwinc.export-slides",
+        "where": "toolbar",
+        "title": "%button.exportSlides%",
+        "icon": "icons/slides.svg",
+        "when": { "languages": ["markdown"] }
+      }
+    ],
+    "menus": [
+      {
+        "command": "safabey.marpforwinc.export-slides",
+        "where": ["file", "tab", "editor"],
+        "when": { "languages": ["markdown"] }
+      }
+    ],
+    "inputs": [
+      {
+        "key": "themeDirInput",
+        "title": "%setting.customThemeDir.title%",
+        "type": "folder",
+        "default": "${setting:customThemeDir}",
+        "required": true
+      }
+    ],
     "commands": [
       {
         "id": "export-slides",
         "title": "%command.exportSlides%",
         "command": "marp",
+        "shell": false,
         "args": [
           "--theme",
           "${setting:theme}",
@@ -67,9 +93,10 @@
         "id": "export-slides-custom-theme",
         "title": "%command.exportSlidesWithCustomTheme%",
         "command": "marp",
+        "shell": false,
         "args": [
           "--theme-set",
-          "${setting:customThemeDir}",
+          "${input:themeDirInput}",
           "--${setting:exportFormat}",
           "${file:path}"
         ],
@@ -83,6 +110,7 @@
         "id": "export-slides-pdf",
         "title": "%command.exportSlidesAsPDF%",
         "command": "marp",
+        "shell": false,
         "args": [
           "--theme",
           "${setting:theme}",
@@ -99,6 +127,7 @@
         "id": "export-slides-pptx",
         "title": "%command.exportSlidesAsPPTX%",
         "command": "marp",
+        "shell": false,
         "args": [
           "--theme",
           "${setting:theme}",
@@ -109,22 +138,6 @@
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
-        "when": { "languages": ["markdown"] }
-      }
-    ],
-    "buttons": [
-      {
-        "command": "safabey.marpforwinc.export-slides",
-        "where": "toolbar",
-        "title": "%button.exportSlides%",
-        "icon": "icons/slides.svg",
-        "when": { "languages": ["markdown"] }
-      }
-    ],
-    "menus": [
-      {
-        "command": "safabey.marpforwinc.export-slides",
-        "where": ["file", "tab", "editor"],
         "when": { "languages": ["markdown"] }
       }
     ]
