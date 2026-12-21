@@ -6,7 +6,7 @@
   "name": "%plugin.name%",
   "description": "%plugin.description%",
   "version": "0.4.1",
-  "winc": ">=0.3.978",
+  "winc": ">=0.3.1030",
   "contributes": {
     "localizations": [
       {

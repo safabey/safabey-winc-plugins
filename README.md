@@ -9,7 +9,7 @@ Collection of plugins for [Winc Editor](https://github.com/DEEIX-AI/winc).
 | Plugin                                           | Version | Description                                                                        | License |
 | ------------------------------------------------ |:-------:| ---------------------------------------------------------------------------------- |:-------:|
 | [MarpForWinc](plugins/MarpForWinc/)              | 0.1.0   | Export Markdown files as slides to PDF or PPTX with [Marp CLI](https://marp.app/). | MIT     |
-| [Turkish Language Package](plugins/TurkishLang/) | 0.1.0   | Turkish language support for Winc Editor.                                          | MIT     |
+| [Turkish Language Package](plugins/TurkishLang/) | 1.0.0   | Turkish language support for Winc Editor.                                          | MIT     |
 
 ## Installation
 

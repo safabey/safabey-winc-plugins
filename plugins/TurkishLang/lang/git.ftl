@@ -1,22 +1,22 @@
 ## Git command line: locating, running and reading output
 
-git-unavailable-not-installed = Git not found. Install Git, or set the Git program in Settings
-git-unavailable-not-found = The configured Git program “{ $program }” was not found. Check the Git program in Settings
-git-unavailable-no-developer-tools = Command Line Developer Tools aren’t installed
-git-version-too-old = Git { $version } is too old; some operations need { $minimum } or later
-git-status-unreadable = Couldn’t read the output of git status
-git-remote-head-missing = The repository did not report a default branch
-git-status-truncated = Too many changed files in the repository; only the first { $count } are shown
-git-push-no-remote = This repository has no remote configured
-git-branch-no-upstream = “{ $name }” has no upstream branch
-git-file-outside-repository = File isn’t in a Git repository
-git-run-failed = Git failed
-git-run-spawn-failed = Couldn’t run Git ({ $error })
-git-trust-config-unreadable = Couldn’t read the repository’s configuration
-git-trust-required = This repository runs programs automatically during Git operations ({ $commands }). Trust the repository first
+git-unavailable-not-installed = Git bulunamadı. Git’i kurun veya Ayarlar’dan Git programını belirtin
+git-unavailable-not-found = Yapılandırılan Git programı “{ $program }” bulunamadı. Ayarlar’dan Git programını kontrol edin
+git-unavailable-no-developer-tools = Command Line Developer Tools kurulu değil
+git-version-too-old = Git { $version } çok eski; bazı işlemler için { $minimum } veya üzeri gerekir
+git-status-unreadable = git status çıktısı okunamadı
+git-remote-head-missing = Depo varsayılan bir branch bildirmedi
+git-status-truncated = Depoda çok fazla değişen dosya var; yalnızca ilk { $count } dosya gösteriliyor
+git-push-no-remote = Bu depoda yapılandırılmış bir remote yok
+git-branch-no-upstream = “{ $name }” branch’inin upstream branch’i yok
+git-file-outside-repository = Dosya bir Git deposunda değil
+git-run-failed = Git başarısız oldu
+git-run-spawn-failed = Git çalıştırılamadı ({ $error })
+git-trust-config-unreadable = Deponun yapılandırması okunamadı
+git-trust-required = Bu depo Git işlemleri sırasında programları otomatik çalıştırır ({ $commands }). Önce depoya güvenin
 git-list-separator = { ", " }
-git-worktree-copy-invalid-glob = Invalid pattern “{ $glob }” in git.worktreeCopy: { $error }
-git-worktree-copy-failed = Couldn’t copy “{ $path }”: { $error }
+git-worktree-copy-invalid-glob = git.worktreeCopy içinde geçersiz desen “{ $glob }”: { $error }
+git-worktree-copy-failed = “{ $path }” kopyalanamadı: { $error }
 
 ## Operations in progress
 
@@ -27,990 +27,987 @@ git-operation-revert = Revert
 
 ## Resolving merge conflicts
 
-git-conflict-accept-current = Accept Current
-git-conflict-accept-incoming = Accept Incoming
-git-conflict-accept-both = Accept Both
+git-conflict-accept-current = Geçerli Olanı Kabul Et
+git-conflict-accept-incoming = Geleni Kabul Et
+git-conflict-accept-both = İkisini de Kabul Et
 
 ## Branch menu
 
-git-branch-checkout = Check Out
-git-branch-checkout-new-worktree = Check Out in New Worktree
-git-branch-new-from = New Branch from This Branch…
-git-branch-merge-into-current = Merge into Current Branch
-git-branch-rebase-current-onto = Rebase Current Branch onto This Branch
-git-branch-delete = Delete Branch
-git-branch-delete-confirm = Delete branch “{ $name }”?
-git-branch-delete-confirm-detail = Only the local branch is deleted. Remote branches aren’t affected.
-git-branch-delete-confirm-button = Delete
-git-branch-delete-also-remote = Also delete remote branch “{ $upstream }”
-git-branch-delete-remote-confirm = Delete remote branch “{ $name }”?
-git-branch-delete-remote-confirm-detail = Others using this remote won’t be able to fetch it anymore.
-git-branch-delete-also-local = Also delete local branch “{ $name }”
-git-branch-force-delete-confirm = Branch “{ $name }” isn’t fully merged. Delete it anyway?
-git-branch-force-delete-confirm-detail = Commits that exist only on this branch may be lost.
-git-branch-force-delete-confirm-button = Delete Anyway
-git-branch-delete-remote-failed-after-local = Deleted local branch “{ $name }”, but couldn’t delete remote “{ $upstream }”: { $error }
-git-branch-delete-local-failed-after-remote = Deleted remote branch “{ $remote }”, but couldn’t delete local “{ $name }”: { $error }
-git-branch-delete-local-unmerged-after-remote = Deleted remote branch “{ $remote }”, but local “{ $name }” isn’t fully merged. Delete it from the local branch menu if you still want it gone.
-git-branch-compare-with-current = Compare with Current Branch
-git-open-in-browser = Open in Browser
-git-copy-web-link = Copy Web Link
-git-web-link-copied = Copied web link
-git-web-link-failed = Couldn’t open the browser ({ $error })
-git-history-group = Commit History
-git-history-more = View Earlier Commits in Log
+git-branch-checkout = Check Out Yap
+git-branch-checkout-new-worktree = Yeni Worktree’de Check Out Yap
+git-branch-new-from = Bu Branch’ten Yeni Branch…
+git-branch-merge-into-current = Geçerli Branch’e Merge Et
+git-branch-rebase-current-onto = Geçerli Branch’i Bu Branch Üzerine Rebase Et
+git-branch-delete = Branch’i Sil
+git-branch-delete-confirm = “{ $name }” branch’i silinsin mi?
+git-branch-delete-confirm-detail = Yalnızca yerel branch silinir. Remote branch’ler etkilenmez.
+git-branch-delete-confirm-button = Sil
+git-branch-delete-also-remote = Remote “{ $upstream }” branch’ini de sil
+git-branch-delete-remote-confirm = Remote “{ $name }” branch’i silinsin mi?
+git-branch-delete-remote-confirm-detail = Bu remote’u kullanan diğer kişiler artık fetch edemez.
+git-branch-delete-also-local = Yerel “{ $name }” branch’ini de sil
+git-branch-force-delete-confirm = “{ $name }” branch’i tamamen merge edilmemiş. Yine de silinsin mi?
+git-branch-force-delete-confirm-detail = Yalnızca bu branch’te bulunan commit’ler kaybolabilir.
+git-branch-force-delete-confirm-button = Yine de Sil
+git-branch-delete-remote-failed-after-local = Yerel “{ $name }” branch’i silindi ancak remote “{ $upstream }” silinemedi: { $error }
+git-branch-delete-local-failed-after-remote = Remote “{ $remote }” branch’i silindi ancak yerel “{ $name }” silinemedi: { $error }
+git-branch-delete-local-unmerged-after-remote = Remote “{ $remote }” branch’i silindi ancak yerel “{ $name }” tamamen merge edilmemiş. Hâlâ kaldırmak istiyorsanız yerel branch menüsünden silin.
+git-branch-compare-with-current = Geçerli Branch ile Karşılaştır
+git-open-in-browser = Tarayıcıda Aç
+git-copy-web-link = Web Bağlantısını Kopyala
+git-web-link-copied = Web bağlantısı kopyalandı
+git-web-link-failed = Tarayıcı açılamadı ({ $error })
+git-history-group = Commit Geçmişi
+git-history-more = Önceki Commit’leri Log’da Görüntüle
 git-history-card-time = { $relative } ({ $absolute })
 git-history-card-byline = { ", " }{ $time }
 git-history-card-files = { $count ->
-    [one] { $count } file
-   *[other] { $count } files
+    [one] { $count } dosya
+   *[other] { $count } dosya
 }
 git-history-card-added = +{ $count }
 git-history-card-removed = −{ $count }
-git-history-card-failed = Couldn’t read the changed files
-git-stash-group = Stashes
+git-history-card-failed = Değişen dosyalar okunamadı
+git-stash-group = Stash’ler
 git-peek-more-files = { $count ->
-    [one] { $count } more file
-   *[other] { $count } more files
+    [one] { $count } dosya daha
+   *[other] { $count } dosya daha
 }
 git-stash-more = { $count ->
-    [one] 1 more stash…
-   *[other] { $count } more stashes…
+    [one] 1 stash daha…
+   *[other] { $count } stash daha…
 }
-git-stash-too-many = Too many files are selected to stash at once on Windows. Select whole folders, or stash in several parts.
-git-peek-no-files = No changes to show
+git-stash-too-many = Windows’ta tek seferde stash etmek için çok fazla dosya seçildi. Klasörlerin tamamını seçin veya birkaç parça hâlinde stash edin.
+git-peek-no-files = Gösterilecek değişiklik yok
 git-stash-apply = Apply
 git-stash-pop = Pop
 git-stash-drop = Drop
-git-stash-drop-all = Drop All Stashes
+git-stash-drop-all = Tüm Stash’leri Drop Et
 git-stash-drop-all-confirm =
     { $count ->
-        [one] Drop 1 stash?
-       *[other] Drop { $count } stashes?
+        [one] 1 stash drop edilsin mi?
+       *[other] { $count } stash drop edilsin mi?
     }
-git-stash-drop-all-confirm-detail = The changes in these stashes can’t be recovered after they’re dropped.
-git-stash-drop-confirm = Drop stash “{ $name }”?
-git-stash-gone = This stash no longer exists
-git-stash-drop-confirm-detail = The changes in this stash can’t be recovered after it’s dropped.
+git-stash-drop-all-confirm-detail = Bu stash’lerdeki değişiklikler drop edildikten sonra kurtarılamaz.
+git-stash-drop-confirm = “{ $name }” stash’i drop edilsin mi?
+git-stash-gone = Bu stash artık yok
+git-stash-drop-confirm-detail = Bu stash’teki değişiklikler drop edildikten sonra kurtarılamaz.
 git-stash-drop-confirm-button = Drop
 
 ## Background Git operations: what is running, and messages when it finishes
 
-git-op-fetch = fetching
-git-op-pull = pulling
-git-op-push = pushing
-git-op-pull-branch = pulling “{ $name }”
-git-op-push-branch = pushing “{ $name }”
-git-op-sync = syncing
-git-op-stash = stashing changes
-git-op-ignore = adding “{ $pattern }” to .gitignore
-git-op-exclude = adding “{ $pattern }” to .git/info/exclude
-git-ignore-tracked-folder = This folder contains tracked files and can’t be ignored as a whole
-git-op-stash-apply = applying stash “{ $name }”
-git-op-stash-pop = popping stash “{ $name }”
-git-op-continue-merge = continuing the merge
-git-op-continue-rebase = continuing the rebase
-git-op-continue-cherry-pick = continuing the cherry-pick
-git-op-continue-revert = continuing the revert
-git-op-abort-merge = aborting the merge
-git-op-abort-rebase = aborting the rebase
-git-op-abort-cherry-pick = aborting the cherry-pick
-git-op-abort-revert = aborting the revert
-git-op-skip = skipping the commit
-git-op-checkout = checking out “{ $name }”
-git-op-merge = merging “{ $name }”
-git-op-rebase-onto = rebasing onto “{ $name }”
-git-op-delete-branch = deleting branch “{ $name }”
-git-op-delete-remote-branch = deleting remote branch “{ $name }”
-git-op-new-branch = creating branch “{ $name }”
-git-op-new-tag = creating tag “{ $name }”
-git-op-pull-rebase = pulling with rebase
-git-op-pull-merge = pulling with merge
-git-op-rename-branch = renaming branch “{ $name }”
-git-op-init = initializing the repository
-git-op-clone = cloning “{ $name }”
-git-op-remote-add = adding remote “{ $name }”
-git-op-remote-edit = updating remote “{ $name }”
-git-op-remote-remove = removing remote “{ $name }”
-git-op-tag-push = pushing tag “{ $name }”
-git-op-tag-delete = deleting tag “{ $name }”
-git-op-tag-delete-remote = deleting tag “{ $name }” from the remote
-git-no-remote = No remote is configured
-git-branch-favorite = Add to Favorites
-git-branch-unfavorite = Remove from Favorites
-git-branch-rename = Rename Branch…
-git-branch-copy-name = Copy Branch Name
-git-branch-copied = Copied branch name “{ $name }”
-git-tag-new-title = New Tag
-git-tag-new-message = Message
-git-tag-new-message-placeholder = Optional. Leave empty for a lightweight tag
-git-tag-new-invalid = Tag names contain no spaces and don’t start with “-”
-git-tag-new-exists = A tag with this name already exists
-git-tag-new-branch = New Branch from This Tag…
-git-tag-push = Push to Remote
-git-tag-copy-name = Copy Tag Name
-git-tag-copied = Copied tag name “{ $name }”
-git-tag-delete = Delete Tag
-git-tag-delete-remote = Delete from Remote
-git-tag-delete-confirm = Delete tag “{ $name }”?
-git-tag-delete-confirm-detail = Only the local tag is deleted. The remote tag isn’t affected.
-git-tag-delete-remote-confirm = Delete tag “{ $name }” from the remote?
-git-tag-delete-remote-confirm-detail = Collaborators can no longer fetch this tag from the remote. The local tag isn’t affected.
-git-tag-delete-confirm-button = Delete
-git-remotes-menu = Remotes
-git-remote-add = Add Remote…
-git-remote-edit = Change URL…
-git-remote-remove = Remove
-git-remote-add-title = Add Remote
-git-remote-edit-title = Edit Remote
-git-remote-name = Name
+git-op-fetch = fetch işlemi
+git-op-pull = pull işlemi
+git-op-push = push işlemi
+git-op-pull-branch = “{ $name }” için pull işlemi
+git-op-push-branch = “{ $name }” için push işlemi
+git-op-sync = sync işlemi
+git-op-stash = değişiklikleri stash etme
+git-op-ignore = “{ $pattern }” desenini .gitignore dosyasına ekleme
+git-op-exclude = “{ $pattern }” desenini .git/info/exclude dosyasına ekleme
+git-ignore-tracked-folder = Bu klasör izlenen dosyalar içeriyor ve bütün olarak yok sayılamaz
+git-op-stash-apply = “{ $name }” stash’ini apply etme
+git-op-stash-pop = “{ $name }” stash’ini pop etme
+git-op-continue-merge = merge işlemini sürdürme
+git-op-continue-rebase = rebase işlemini sürdürme
+git-op-continue-cherry-pick = cherry-pick işlemini sürdürme
+git-op-continue-revert = revert işlemini sürdürme
+git-op-abort-merge = merge işlemini iptal etme
+git-op-abort-rebase = rebase işlemini iptal etme
+git-op-abort-cherry-pick = cherry-pick işlemini iptal etme
+git-op-abort-revert = revert işlemini iptal etme
+git-op-skip = commit’i atlama
+git-op-checkout = “{ $name }” için check out işlemi
+git-op-merge = “{ $name }” için merge işlemi
+git-op-rebase-onto = “{ $name }” üzerine rebase işlemi
+git-op-delete-branch = “{ $name }” branch’ini silme
+git-op-delete-remote-branch = remote “{ $name }” branch’ini silme
+git-op-new-branch = “{ $name }” branch’ini oluşturma
+git-op-new-tag = “{ $name }” tag’ini oluşturma
+git-op-pull-rebase = rebase ile pull işlemi
+git-op-pull-merge = merge ile pull işlemi
+git-op-rename-branch = “{ $name }” branch’ini yeniden adlandırma
+git-op-init = depoyu başlatma
+git-op-clone = “{ $name }” deposunu clone etme
+git-op-remote-add = “{ $name }” remote’unu ekleme
+git-op-remote-edit = “{ $name }” remote’unu güncelleme
+git-op-remote-remove = “{ $name }” remote’unu kaldırma
+git-op-tag-push = “{ $name }” tag’ini push etme
+git-op-tag-delete = “{ $name }” tag’ini silme
+git-op-tag-delete-remote = “{ $name }” tag’ini remote’tan silme
+git-no-remote = Yapılandırılmış remote yok
+git-branch-favorite = Favorilere Ekle
+git-branch-unfavorite = Favorilerden Kaldır
+git-branch-rename = Branch’i Yeniden Adlandır…
+git-branch-copy-name = Branch Adını Kopyala
+git-branch-copied = “{ $name }” branch adı kopyalandı
+git-tag-new-title = Yeni Tag
+git-tag-new-message = Mesaj
+git-tag-new-message-placeholder = İsteğe bağlı. Lightweight tag için boş bırakın
+git-tag-new-invalid = Tag adları boşluk içeremez ve “-” ile başlayamaz
+git-tag-new-exists = Bu ada sahip bir tag zaten var
+git-tag-new-branch = Bu Tag’den Yeni Branch…
+git-tag-push = Remote’a Push Et
+git-tag-copy-name = Tag Adını Kopyala
+git-tag-copied = “{ $name }” tag adı kopyalandı
+git-tag-delete = Tag’i Sil
+git-tag-delete-remote = Remote’tan Sil
+git-tag-delete-confirm = “{ $name }” tag’i silinsin mi?
+git-tag-delete-confirm-detail = Yalnızca yerel tag silinir. Remote tag etkilenmez.
+git-tag-delete-remote-confirm = “{ $name }” tag’i remote’tan silinsin mi?
+git-tag-delete-remote-confirm-detail = Ortak çalışanlar artık bu tag’i remote’tan fetch edemez. Yerel tag etkilenmez.
+git-tag-delete-confirm-button = Sil
+git-remotes-menu = Remote’lar
+git-remote-add = Remote Ekle…
+git-remote-edit = URL’yi Değiştir…
+git-remote-remove = Kaldır
+git-remote-add-title = Remote Ekle
+git-remote-edit-title = Remote’u Düzenle
+git-remote-name = Ad
 git-remote-url = URL
 git-remote-url-placeholder = https://example.com/repo.git
-git-remote-add-button = Add
-git-remote-save-button = Save
-git-remote-name-exists = A remote with this name already exists
-git-remote-url-invalid = Invalid URL
-git-remote-remove-confirm = Remove remote “{ $name }”?
-git-remote-remove-confirm-detail = This remote’s configuration and remote-tracking branches are deleted. Content on the server isn’t affected.
-git-remote-remove-confirm-button = Remove
-git-clone-title = Clone Repository
+git-remote-add-button = Ekle
+git-remote-save-button = Kaydet
+git-remote-name-exists = Bu ada sahip bir remote zaten var
+git-remote-url-invalid = Geçersiz URL
+git-remote-remove-confirm = “{ $name }” remote’u kaldırılsın mı?
+git-remote-remove-confirm-detail = Bu remote’un yapılandırması ve remote-tracking branch’leri silinir. Sunucudaki içerik etkilenmez.
+git-remote-remove-confirm-button = Kaldır
+git-clone-title = Depoyu Clone Et
 git-clone-url = URL
-git-clone-url-placeholder = https://example.com/repo.git or git@example.com:repo.git
-git-clone-name-placeholder = From the URL
-git-clone-button = Clone
-git-clone-running = Cloning…
-git-clone-progress = Cloning { $percent }%
-git-clone-invalid-url = Invalid URL
-git-clone-invalid-name = Invalid name
-git-clone-no-parent = The selected location doesn’t exist
-git-clone-occupied = The target folder already exists and isn’t empty
-git-repository-add-title = Add Repository
-git-repository-add-label = Location
-git-repository-add-placeholder = A folder in the repository, absolute or relative to the open folder
-git-repository-add-button = Add
-git-repository-add-needs-folder = Open a folder with Git turned on first
-git-repository-add-not-found = Couldn’t add repository: “{ $path }” isn’t in a Git repository
-git-repository-added = Added repository “{ $name }”
-git-repository-removed = Removed repository “{ $name }” from the list
-git-op-canceled = Canceled { $what }
-git-question-sign-in = Sign In to { $host }
-git-question-unlock-key = Unlock SSH Key
-git-question-host-key = Verify SSH Host
-git-question-host-key-message = This is the first connection to this host. Verify the fingerprint before connecting.
-git-question-input = Git Input Required
-git-question-confirm = Git Confirmation Required
-git-question-server = Server
-git-question-origin = Asked by
-git-question-account = Account
-git-question-username = Username
-git-question-password = Password
-git-question-remember = Remember password
-git-question-remember-passphrase = Remember passphrase
-git-question-password-placeholder = Password or access token
-git-question-key = Key
-git-question-passphrase = Passphrase
-git-question-host = Host
-git-question-key-type = Key Type
-git-question-fingerprint = Fingerprint
-git-question-response = Response
-git-question-sign-in-button = Sign In
-git-question-unlock-button = Unlock
-git-question-connect-button = Connect
-git-question-ok-button = OK
-git-output-title = Git Output
-git-output-empty = No Git operations have run yet
-git-output-exit-code = Exit code: { $code }
-git-output-no-exit-code = No exit code
-git-op-busy = Wait for the current Git operation to finish
-git-op-done = Finished { $what }
-git-op-done-summary = Finished { $what }: { $summary }
-git-op-done-in = Finished { $what } in “{ $name }”
-git-op-failed = Error { $what }: { $error }
-git-op-failed-in = Error { $what } in “{ $name }”: { $error }
+git-clone-url-placeholder = https://example.com/repo.git veya git@example.com:repo.git
+git-clone-name-placeholder = URL’den
+git-clone-button = Clone Et
+git-clone-running = Clone ediliyor…
+git-clone-progress = Clone ediliyor %{ $percent }
+git-clone-invalid-url = Geçersiz URL
+git-clone-invalid-name = Geçersiz ad
+git-clone-no-parent = Seçilen konum yok
+git-clone-occupied = Hedef klasör zaten var ve boş değil
+git-repository-add-title = Depo Ekle
+git-repository-add-label = Konum
+git-repository-add-placeholder = Depo içinde bir klasör; mutlak veya açık klasöre göreli
+git-repository-add-button = Ekle
+git-repository-add-needs-folder = Önce Git’in etkin olduğu bir klasör açın
+git-repository-add-not-found = Depo eklenemedi: “{ $path }” bir Git deposunda değil
+git-repository-added = “{ $name }” deposu eklendi
+git-repository-removed = “{ $name }” deposu listeden kaldırıldı
+git-op-canceled = İptal edildi: { $what }
+git-question-sign-in = { $host } Üzerinde Oturum Aç
+git-question-unlock-key = SSH Anahtarının Kilidini Aç
+git-question-host-key = SSH Ana Bilgisayarını Doğrula
+git-question-host-key-message = Bu ana bilgisayara ilk bağlantı. Bağlanmadan önce parmak izini doğrulayın.
+git-question-input = Git Girdisi Gerekiyor
+git-question-confirm = Git Onayı Gerekiyor
+git-question-server = Sunucu
+git-question-origin = İsteyen
+git-question-account = Hesap
+git-question-username = Kullanıcı Adı
+git-question-password = Parola
+git-question-remember = Parolayı hatırla
+git-question-remember-passphrase = Parola tümcesini hatırla
+git-question-password-placeholder = Parola veya erişim belirteci
+git-question-key = Anahtar
+git-question-passphrase = Parola Tümcesi
+git-question-host = Ana Bilgisayar
+git-question-key-type = Anahtar Türü
+git-question-fingerprint = Parmak İzi
+git-question-response = Yanıt
+git-question-sign-in-button = Oturum Aç
+git-question-unlock-button = Kilidi Aç
+git-question-connect-button = Bağlan
+git-question-ok-button = Tamam
+git-output-title = Git Çıktısı
+git-output-empty = Henüz Git işlemi çalıştırılmadı
+git-output-exit-code = Çıkış kodu: { $code }
+git-output-no-exit-code = Çıkış kodu yok
+git-op-busy = Geçerli Git işleminin bitmesini bekleyin
+git-op-done = Tamamlandı: { $what }
+git-op-done-summary = Tamamlandı ({ $what }): { $summary }
+git-op-done-in = “{ $name }” içinde tamamlandı: { $what }
+git-op-failed = Hata ({ $what }): { $error }
+git-op-failed-in = “{ $name }” içinde hata ({ $what }): { $error }
 
 ## Worktrees
-git-worktree-group = Worktrees
+git-worktree-group = Worktree’ler
 git-worktree-more = { $count ->
-    [one] 1 more worktree…
-   *[other] { $count } more worktrees…
+    [one] 1 worktree daha…
+   *[other] { $count } worktree daha…
 }
-git-worktree-merged = Merged
+git-worktree-merged = Merge edildi
 git-worktree-detached = { $oid } (detached HEAD)
-git-worktree-missing = Folder no longer exists
+git-worktree-missing = Klasör artık yok
 git-worktree-copied-ignored = { $count ->
-    [one] Copied { $count } ignored file
-   *[other] Copied { $count } ignored files
+    [one] Yok sayılan { $count } dosya kopyalandı
+   *[other] Yok sayılan { $count } dosya kopyalandı
 }
-git-worktree-open-ask = Open worktree “{ $name }” in which window?
-git-worktree-open-ask-detail = Opening it in this window closes the current tabs and terminals and replaces them with the worktree’s.
-git-worktree-open-new-window = New Window
-git-worktree-open-this-window = This Window
-git-worktree-open-remember = Don’t ask again
-git-worktree-open-elsewhere = Worktree “{ $name }” is open in another window
-git-worktree-open-elsewhere-detail = Close that window first, then remove this worktree.
-git-worktree-switch-to-window = Switch to Window
-git-worktree-close-window-first = Close the window showing worktree “{ $name }” first, then remove the worktree
-git-worktree-remove-confirm = Remove worktree “{ $name }”?
-git-worktree-remove-confirm-detail = The worktree folder will be moved to the { common-trash }, where you can restore it.
-git-worktree-remove-confirm-detail-remote = The worktree folder on the remote host will be deleted and can’t be restored.
+git-worktree-open-ask = “{ $name }” worktree’si hangi pencerede açılsın?
+git-worktree-open-ask-detail = Bu pencerede açmak geçerli sekmeleri ve terminalleri kapatıp worktree’ninkilerle değiştirir.
+git-worktree-open-new-window = Yeni Pencere
+git-worktree-open-this-window = Bu Pencere
+git-worktree-open-remember = Bir daha sorma
+git-worktree-open-elsewhere = “{ $name }” worktree’si başka bir pencerede açık
+git-worktree-open-elsewhere-detail = Bu worktree’yi kaldırmadan önce o pencereyi kapatın.
+git-worktree-switch-to-window = Pencereye Geç
+git-worktree-close-window-first = Worktree’yi kaldırmadan önce “{ $name }” worktree’sini gösteren pencereyi kapatın
+git-worktree-remove-confirm = “{ $name }” worktree’si kaldırılsın mı?
+git-worktree-remove-confirm-detail = Worktree klasörü { common-trash } konumuna taşınır; oradan geri yükleyebilirsiniz.
+git-worktree-remove-confirm-detail-remote = Uzak ana bilgisayardaki worktree klasörü silinir ve geri yüklenemez.
 git-worktree-remove-unreachable = { $count ->
-    [one] { $count } commit on the detached HEAD doesn’t belong to any branch and can’t be recovered after removal. To keep it, create a branch for it in this worktree first.
-   *[other] { $count } commits on the detached HEAD don’t belong to any branch and can’t be recovered after removal. To keep them, create a branch for them in this worktree first.
+    [one] Detached HEAD üzerindeki { $count } commit hiçbir branch’e ait değil ve kaldırıldıktan sonra kurtarılamaz. Saklamak için önce bu worktree’de bunun için bir branch oluşturun.
+   *[other] Detached HEAD üzerindeki { $count } commit hiçbir branch’e ait değil ve kaldırıldıktan sonra kurtarılamaz. Saklamak için önce bu worktree’de bunlar için bir branch oluşturun.
 }
 git-worktree-modified-files = { $count ->
-    [one] { $count } modified file
-   *[other] { $count } modified files
+    [one] değiştirilmiş { $count } dosya
+   *[other] değiştirilmiş { $count } dosya
 }
 git-worktree-untracked-files = { $count ->
-    [one] { $count } untracked file
-   *[other] { $count } untracked files
+    [one] izlenmeyen { $count } dosya
+   *[other] izlenmeyen { $count } dosya
 }
-git-worktree-files-separator = { " and " }
-git-worktree-remove-uncommitted = This worktree has uncommitted changes: { $files }.
-git-worktree-remove-button = Remove
-git-worktree-remove-delete-branch = Also delete branch “{ $branch }”
-git-worktree-close-dialog-first = Close the current dialog first, then remove the worktree
-git-worktree-trash-failed = Couldn’t remove worktree “{ $name }”: { $error }
-git-worktree-remove-record-failed = The folder was moved to the { common-trash }, but the worktree record couldn’t be removed from Git ({ $error }). Use “Prune Stale Worktrees” later
-git-worktree-branch-deleted = Deleted branch “{ $branch }”
-git-worktree-branch-delete-failed = The folder was moved to the { common-trash }, but branch “{ $branch }” couldn’t be deleted: { $error }
-git-op-checkout-new-worktree = checking out “{ $name }” in a new worktree
-git-op-checkout-commit-new-worktree = checking out { $commit } in a new worktree
-git-op-prune-worktrees = pruning stale worktrees
-git-op-check-worktree = checking worktree “{ $name }”
-git-op-remove-worktree = removing worktree “{ $name }”
+git-worktree-files-separator = { " ve " }
+git-worktree-remove-uncommitted = Bu worktree’de commit edilmemiş değişiklikler var: { $files }.
+git-worktree-remove-button = Kaldır
+git-worktree-remove-delete-branch = “{ $branch }” branch’ini de sil
+git-worktree-close-dialog-first = Worktree’yi kaldırmadan önce geçerli iletişim kutusunu kapatın
+git-worktree-trash-failed = “{ $name }” worktree’si kaldırılamadı: { $error }
+git-worktree-remove-record-failed = Klasör { common-trash } konumuna taşındı ancak worktree kaydı Git’ten kaldırılamadı ({ $error }). Daha sonra “Eski Worktree’leri Prune Et” seçeneğini kullanın
+git-worktree-branch-deleted = “{ $branch }” branch’i silindi
+git-worktree-branch-delete-failed = Klasör { common-trash } konumuna taşındı ancak “{ $branch }” branch’i silinemedi: { $error }
+git-op-checkout-new-worktree = yeni worktree’de “{ $name }” için check out işlemi
+git-op-checkout-commit-new-worktree = yeni worktree’de { $commit } için check out işlemi
+git-op-prune-worktrees = eski worktree’leri prune etme
+git-op-check-worktree = “{ $name }” worktree’sini denetleme
+git-op-remove-worktree = “{ $name }” worktree’sini kaldırma
 
 ## Log details pane
 
-git-log-no-selection = Select a Commit
-git-log-no-selection-detail = Select a commit on the left to see its message and changed files
+git-log-no-selection = Bir Commit Seçin
+git-log-no-selection-detail = Mesajını ve değişen dosyalarını görmek için soldan bir commit seçin
 git-log-details-commit = Commit
-git-log-details-collapse = Show less
-git-log-details-expand = Show { $count } more lines
+git-log-details-collapse = Daha az göster
+git-log-details-expand = { $count } satır daha göster
 git-log-details-parents = { $count ->
     [one] Parent
-   *[other] Parents
+   *[other] Parent’lar
 }
 git-log-details-children = { $count ->
     [one] Child
-   *[other] Children
+   *[other] Child’lar
 }
-git-log-local-diff-title = { $name } · { $rev } ↔ Local
-git-compare-branch-picker-placeholder = Search branches or tags to compare
-git-compare-branch-missing = “{ $name }” does not exist on “{ $branch }”
-git-compare-previous-missing = “{ $name }” has no previous version
-git-compare-branch-identical = “{ $name }” matches “{ $branch }”
+git-log-local-diff-title = { $name } · { $rev } ↔ Yerel
+git-compare-branch-picker-placeholder = Karşılaştırılacak branch veya tag’leri ara
+git-compare-branch-missing = “{ $name }”, “{ $branch }” üzerinde yok
+git-compare-previous-missing = “{ $name }” dosyasının önceki sürümü yok
+git-compare-branch-identical = “{ $name }”, “{ $branch }” ile aynı
 git-compare-branch-title = { $branch } ↔ { $name }
-git-patch-merge = Git doesn’t create patches for merge commits
-git-log-copied-patch = Copied the patch of commit { $commit }
-git-log-file-restored = Restored “{ $name }” from { $rev }
-git-log-file-restore-failed = Couldn’t restore the file: { $error }
-git-log-patch-failed = Couldn’t create the patch: { $error }
-git-log-details-branches = Branches
-git-log-details-branches-loading = Looking…
-git-log-details-branches-none = Not on any branch
-git-log-details-branches-more = and { $count } more
-git-log-details-loading-files = Loading changed files…
-git-log-refs-title = Refs ({ $count })
-git-log-refs-local = Local Branches
-git-log-refs-remote = Remote Branches
-git-log-refs-tags = Tags
-git-log-refs-hint = Double-click to check out · Right-click for more
-git-log-refresh = Refresh
-git-log-locate-head = Go to HEAD
-git-log-show-branches = Show Branches
-git-log-hide-branches = Hide Branches
-git-log-show-details = Show Commit Details
-git-log-hide-details = Hide Commit Details
-git-log-view-options = View Options
-git-log-first-parent = First-Parent Only
-git-log-expand-branches = Expand All Branches
-git-log-collapse-branches = Collapse All Branches
-git-compare-title = Compare Two Versions
-git-compare-range-title = Changes of { $count } Selected Commits
-git-log-path-placeholder = Search paths or enter a pattern, e.g. *.rs
-git-log-filter-date = Date
-git-log-filter-path = Path
-git-log-filter-branches = { $count } branches
-git-log-filter-authors = { $count } authors
-git-log-filter-paths = { $count } paths
-git-go-to-title = Go to Hash, Branch or Tag
-git-go-to-label = Target
-git-go-to-placeholder = Hash, branch or tag, such as a1b2c3d or main
-git-go-to-button = Go
-git-go-to-invalid = Hashes, branch names and tag names contain no spaces and don’t start with “-”
-git-go-to-unresolved = No matching commit, branch or tag
-git-go-to-failed = Couldn’t go to “{ $revision }”: { $error }
-git-compare-revision-title = Compare with Revision
+git-patch-merge = Git, merge commit’leri için patch oluşturmaz
+git-log-copied-patch = { $commit } commit’inin patch’i kopyalandı
+git-log-file-restored = “{ $name }”, { $rev } sürümünden geri yüklendi
+git-log-file-restore-failed = Dosya geri yüklenemedi: { $error }
+git-log-patch-failed = Patch oluşturulamadı: { $error }
+git-log-details-branches = Branch’ler
+git-log-details-branches-loading = Aranıyor…
+git-log-details-branches-none = Hiçbir branch’te değil
+git-log-details-branches-more = ve { $count } tane daha
+git-log-details-loading-files = Değişen dosyalar yükleniyor…
+git-log-refs-title = Ref’ler ({ $count })
+git-log-refs-local = Yerel Branch’ler
+git-log-refs-remote = Remote Branch’ler
+git-log-refs-tags = Tag’ler
+git-log-refs-hint = Check out için çift tıklayın · Daha fazlası için sağ tıklayın
+git-log-refresh = Yenile
+git-log-locate-head = HEAD’e Git
+git-log-show-branches = Branch’leri Göster
+git-log-hide-branches = Branch’leri Gizle
+git-log-show-details = Commit Ayrıntılarını Göster
+git-log-hide-details = Commit Ayrıntılarını Gizle
+git-log-view-options = Görünüm Seçenekleri
+git-log-first-parent = Yalnızca İlk Parent
+git-log-expand-branches = Tüm Branch’leri Genişlet
+git-log-collapse-branches = Tüm Branch’leri Daralt
+git-compare-title = İki Sürümü Karşılaştır
+git-compare-range-title = Seçili { $count } Commit’in Değişiklikleri
+git-log-path-placeholder = Yol ara veya desen girin, örn. *.rs
+git-log-filter-date = Tarih
+git-log-filter-path = Yol
+git-log-filter-branches = { $count } branch
+git-log-filter-authors = { $count } yazar
+git-log-filter-paths = { $count } yol
+git-go-to-title = Hash, Branch veya Tag’e Git
+git-go-to-label = Hedef
+git-go-to-placeholder = Hash, branch veya tag, örn. a1b2c3d ya da main
+git-go-to-button = Git
+git-go-to-invalid = Hash, branch ve tag adları boşluk içeremez ve “-” ile başlayamaz
+git-go-to-unresolved = Eşleşen commit, branch veya tag yok
+git-go-to-failed = “{ $revision }” konumuna gidilemedi: { $error }
+git-compare-revision-title = Revision ile Karşılaştır
 git-compare-commit = Commit
-git-compare-with = Compare with
-git-compare-button = Compare
-git-compare-failed = Couldn’t compare with “{ $revision }”: { $error }
-git-compare-old = Old
-git-compare-new = New
-git-compare-no-differences = No differences between the two versions
-git-compare-comparing = Comparing…
-git-compare-branches-title = Compare Branches
-git-compare-against = against
-git-compare-forked = Since the fork at { $commit }
-git-compare-branches-unchanged = No changes since the fork
-git-compare-swap = Swap Sides
-git-compare-no-fork = No fork point between the two branches was found
-git-log-hint-select-file = Select File
-git-log-hint-open-diff = Open Diff
-git-log-hint-return = Back
-git-log-hint-file-list = File List
-git-log-hint-exit-compare = Exit Compare
-git-log-hint-exit-multi = Exit Multi-Select
-git-log-hint-click = Click
-git-log-hint-view-commit = View Single Commit
-git-log-hint-double-click = Double-Click
-git-log-hint-cmd-click = { $key }-Click
-git-log-hint-multi-select = Select Multiple
-git-log-hint-go-back = Back
+git-compare-with = Karşılaştırılacak
+git-compare-button = Karşılaştır
+git-compare-failed = “{ $revision }” ile karşılaştırılamadı: { $error }
+git-compare-old = Eski
+git-compare-new = Yeni
+git-compare-no-differences = İki sürüm arasında fark yok
+git-compare-comparing = Karşılaştırılıyor…
+git-compare-branches-title = Branch’leri Karşılaştır
+git-compare-against = hedef:
+git-compare-forked = { $commit } fork noktasından beri
+git-compare-branches-unchanged = Fork noktasından beri değişiklik yok
+git-compare-swap = Tarafları Değiştir
+git-compare-no-fork = İki branch arasında fork noktası bulunamadı
+git-log-hint-select-file = Dosya Seç
+git-log-hint-open-diff = Diff’i Aç
+git-log-hint-return = Geri
+git-log-hint-file-list = Dosya Listesi
+git-log-hint-exit-compare = Karşılaştırmadan Çık
+git-log-hint-exit-multi = Çoklu Seçimden Çık
+git-log-hint-click = Tıkla
+git-log-hint-view-commit = Tek Commit Görüntüle
+git-log-hint-double-click = Çift Tıkla
+git-log-hint-cmd-click = { $key }+Tıkla
+git-log-hint-multi-select = Çoklu Seç
+git-log-hint-go-back = Geri
 
 ## Commit times
 
-git-time-just-now = Just now
+git-time-just-now = Az önce
 git-time-minutes-ago = { $count ->
-    [one] { $count } minute ago
-   *[other] { $count } minutes ago
+    [one] { $count } dakika önce
+   *[other] { $count } dakika önce
 }
-git-time-today = Today { $time }
-git-time-yesterday = Yesterday { $time }
-git-time-date = { $month ->
-    [1] Jan
-    [2] Feb
+git-time-today = Bugün { $time }
+git-time-yesterday = Dün { $time }
+git-time-date = { $day } { $month ->
+    [1] Oca
+    [2] Şub
     [3] Mar
-    [4] Apr
+    [4] Nis
     [5] May
-    [6] Jun
-    [7] Jul
-    [8] Aug
-    [9] Sep
-    [10] Oct
-    [11] Nov
-   *[12] Dec
-} { $day }
-git-time-date-year = { $month ->
-    [1] Jan
-    [2] Feb
+    [6] Haz
+    [7] Tem
+    [8] Ağu
+    [9] Eyl
+    [10] Eki
+    [11] Kas
+   *[12] Ara
+}
+git-time-date-year = { $day } { $month ->
+    [1] Oca
+    [2] Şub
     [3] Mar
-    [4] Apr
+    [4] Nis
     [5] May
-    [6] Jun
-    [7] Jul
-    [8] Aug
-    [9] Sep
-    [10] Oct
-    [11] Nov
-   *[12] Dec
-} { $day }, { $year }
+    [6] Haz
+    [7] Tem
+    [8] Ağu
+    [9] Eyl
+    [10] Eki
+    [11] Kas
+   *[12] Ara
+} { $year }
 
 ## Committing and rolling back
 
-git-commit-message-required = Enter a commit message first
+git-commit-message-required = Önce bir commit mesajı girin
 git-commit-unresolved-conflicts = { $count ->
-    [one] { $count } file still has unresolved conflicts. Resolve them first
-   *[other] { $count } files still have unresolved conflicts. Resolve them first
+    [one] { $count } dosyada hâlâ çözülmemiş conflict var. Önce çözün
+   *[other] { $count } dosyada hâlâ çözülmemiş conflict var. Önce çözün
 }
-git-commit-nothing-checked = Select the files to commit first
-git-commit-nothing-staged = Stage the files to commit first
-git-commit-done = Committed { $oid }: { $subject }
-git-commit-failed = Couldn’t commit: { $error }
-git-commit-done-in = Committed { $oid } in “{ $name }”
-git-commit-failed-in = Couldn’t commit in “{ $name }”: { $error }
+git-commit-nothing-checked = Önce commit edilecek dosyaları seçin
+git-commit-nothing-staged = Önce commit edilecek dosyaları stage edin
+git-commit-done = Commit edildi ({ $oid }): { $subject }
+git-commit-failed = Commit edilemedi: { $error }
+git-commit-done-in = “{ $name }” içinde commit edildi ({ $oid })
+git-commit-failed-in = “{ $name }” içinde commit edilemedi: { $error }
 git-commit-push-others = { $count ->
-    [one] Also pushes 1 repository: { $names }
-   *[other] Also pushes { $count } repositories: { $names }
+    [one] Ayrıca 1 depoyu push eder: { $names }
+   *[other] Ayrıca { $count } depoyu push eder: { $names }
 }
-git-push-others-failed = Pushed the current repository; other repositories failed: { $failed }
-git-commit-partial = committed in { $done }; { $name }: { $error }
-git-commit-others-left = Committed. { $count ->
-    [one] 1 checked file in other repositories was
-   *[other] { $count } checked files in other repositories were
-} not committed: amending, or a merge or rebase in that repository, commits the current repository only
-git-commit-hint-subject = Subject { $count }/{ $limit }
-git-commit-hint-blank-line = Blank line after subject
-git-generate = Generate Commit Message
-git-generate-stop = Stop Generating
-git-generate-off = Turn on “Generate Commit Messages” on the AI page of Settings first
-git-generate-unset = Enter a model on the AI page of Settings first
-git-generate-nothing = Select the changes to commit first
-git-generate-failed = Couldn’t generate the commit message: { $error }
-git-generate-empty = The model returned no commit message
+git-push-others-failed = Geçerli depo push edildi; diğer depolar başarısız oldu: { $failed }
+git-commit-partial = { $done } içinde commit edildi; { $name }: { $error }
+git-commit-others-left = Commit edildi. { $count ->
+    [one] Diğer depolardaki işaretli 1 dosya
+   *[other] Diğer depolardaki işaretli { $count } dosya
+} commit edilmedi: amend işlemi veya o depodaki merge ya da rebase yalnızca geçerli depoyu commit eder
+git-commit-hint-subject = Konu { $count }/{ $limit }
+git-commit-hint-blank-line = Konudan sonra boş satır
+git-generate = Commit Mesajı Oluştur
+git-generate-stop = Oluşturmayı Durdur
+git-generate-off = Önce Ayarlar’ın Yapay Zeka sayfasında “Commit Mesajı Oluştur” seçeneğini açın
+git-generate-unset = Önce Ayarlar’ın Yapay Zeka sayfasında bir model girin
+git-generate-nothing = Önce commit edilecek değişiklikleri seçin
+git-generate-failed = Commit mesajı oluşturulamadı: { $error }
+git-generate-empty = Model hiçbir commit mesajı döndürmedi
 git-commit-todo-confirm = { $count ->
-    [one] The new content has 1 TODO or FIXME
-   *[other] The new content has { $count } TODOs or FIXMEs
+    [one] Yeni içerikte 1 TODO veya FIXME var
+   *[other] Yeni içerikte { $count } TODO veya FIXME var
 }
-git-commit-todo-confirm-detail = Commit anyway?
-git-commit-todo-confirm-button = Commit Anyway
+git-commit-todo-confirm-detail = Yine de commit edilsin mi?
+git-commit-todo-confirm-button = Yine de Commit Et
 git-commit-reformatted = { $count ->
-    [one] Reformatted 1 file before committing
-   *[other] Reformatted { $count } files before committing
+    [one] Commit etmeden önce 1 dosya yeniden biçimlendirildi
+   *[other] Commit etmeden önce { $count } dosya yeniden biçimlendirildi
 }
 git-commit-reformat-failed = { $count ->
-    [one] Couldn’t reformat 1 file; committed it as is
-   *[other] Couldn’t reformat { $count } files; committed them as is
+    [one] 1 dosya yeniden biçimlendirilemedi; olduğu gibi commit edildi
+   *[other] { $count } dosya yeniden biçimlendirilemedi; oldukları gibi commit edildi
 }
 git-commit-fixed = { $count ->
-    [one] Fixed 1 file before committing
-   *[other] Fixed { $count } files before committing
+    [one] Commit etmeden önce 1 dosya düzeltildi
+   *[other] Commit etmeden önce { $count } dosya düzeltildi
 }
 git-commit-fix-failed = { $count ->
-    [one] Couldn’t fix 1 file; committed it as is
-   *[other] Couldn’t fix { $count } files; committed them as is
+    [one] 1 dosya düzeltilemedi; olduğu gibi commit edildi
+   *[other] { $count } dosya düzeltilemedi; oldukları gibi commit edildi
 }
 git-commit-fixed-reformatted = { $count ->
-    [one] Fixed and reformatted 1 file before committing
-   *[other] Fixed and reformatted { $count } files before committing
+    [one] Commit etmeden önce 1 dosya düzeltildi ve yeniden biçimlendirildi
+   *[other] Commit etmeden önce { $count } dosya düzeltildi ve yeniden biçimlendirildi
 }
 git-commit-fix-reformat-failed = { $count ->
-    [one] Couldn’t fix or reformat 1 file; committed it as is
-   *[other] Couldn’t fix or reformat { $count } files; committed them as is
+    [one] 1 dosya düzeltilemedi veya yeniden biçimlendirilemedi; olduğu gibi commit edildi
+   *[other] { $count } dosya düzeltilemedi veya yeniden biçimlendirilemedi; oldukları gibi commit edildi
 }
-git-undo-commit-confirm = Undo the last commit?
-git-undo-commit-confirm-detail = The changes in “{ $subject }” stay staged, and its message returns to the commit box.
-git-undo-commit-confirm-button = Undo Commit
-git-force-push-confirm = Force push “{ $branch }”?
+git-undo-commit-confirm = Son commit geri alınsın mı?
+git-undo-commit-confirm-detail = “{ $subject }” içindeki değişiklikler stage edilmiş olarak kalır ve mesajı commit kutusuna geri döner.
+git-undo-commit-confirm-button = Commit’i Geri Al
+git-force-push-confirm = “{ $branch }” branch’ine force push yapılsın mı?
 git-force-push-confirm-detail = { $count ->
-    [one] 1 upstream commit will be replaced with your rewritten local version. If others have pushed new commits since, the push is rejected.
-   *[other] { $count } upstream commits will be replaced with your rewritten local versions. If others have pushed new commits since, the push is rejected.
+    [one] Upstream’deki 1 commit yeniden yazılmış yerel sürümünüzle değiştirilecek. Bu sırada başkaları yeni commit push ettiyse push reddedilir.
+   *[other] Upstream’deki { $count } commit yeniden yazılmış yerel sürümlerinizle değiştirilecek. Bu sırada başkaları yeni commit push ettiyse push reddedilir.
 }
 git-force-push-confirm-button = Force Push
-git-force-push-to-confirm = Force push to “{ $remote }/{ $target }”?
+git-force-push-to-confirm = “{ $remote }/{ $target }” hedefine force push yapılsın mı?
 git-force-push-to-confirm-detail =
-    Replacing the remote branch with “{ $source }” may discard remote-only commits.
-    Git will reject the push if the branch differs from the preview.
+    Remote branch’i “{ $source }” ile değiştirmek yalnızca remote’ta bulunan commit’leri silebilir.
+    Branch ön izlemeden farklıysa Git push işlemini reddeder.
 git-force-push-create-detail =
-    Git will create the remote branch from “{ $source }”.
-    If the branch already exists, Git will reject the push.
-git-push-confirm-publish-button = Publish
-git-push-confirm-review = Review Commits
+    Git, remote branch’i “{ $source }” kaynağından oluşturacak.
+    Branch zaten varsa Git push işlemini reddeder.
+git-push-confirm-publish-button = Publish Et
+git-push-confirm-review = Commit’leri İncele
 git-push-confirm-more = { $count ->
-    [one] and 1 more commit
-   *[other] and { $count } more commits
+    [one] ve 1 commit daha
+   *[other] ve { $count } commit daha
 }
-git-push-confirm-push-button = Push
-git-push-confirm-sync = Sync with { $upstream }?
-git-push-confirm-sync-detail = Pulls { $behind } and pushes { $ahead } commits with { $target }.
-git-push-confirm-sync-detail-to = Pulls { $behind } commits from { $target } and pushes { $ahead } to { $destination }.
-git-push-confirm-sync-button = Sync
-git-push-form-title = Push { $branch }
-git-push-form-title-upto = Push { $branch } up to { $commit }
+git-push-confirm-push-button = Push Et
+git-push-confirm-sync = { $upstream } ile sync edilsin mi?
+git-push-confirm-sync-detail = { $target } ile { $behind } commit pull eder ve { $ahead } commit push eder.
+git-push-confirm-sync-detail-to = { $target } kaynağından { $behind } commit pull eder ve { $destination } hedefine { $ahead } commit push eder.
+git-push-confirm-sync-button = Sync Et
+git-push-form-title = { $branch } Branch’ini Push Et
+git-push-form-title-upto = { $branch } Branch’ini { $commit } Commit’ine Kadar Push Et
 git-push-form-remote = Remote
 git-push-form-branch = Branch
-git-push-form-commits = Commits
-git-push-form-tags = Push tags
-git-push-form-tags-hint = All local tags
+git-push-form-commits = Commit’ler
+git-push-form-tags = Tag’leri push et
+git-push-form-tags-hint = Tüm yerel tag’ler
 git-push-form-force = Force push
 git-push-form-force-hint = --force-with-lease
-git-push-form-pushing = Pushing…
-git-push-form-nothing = No new commits
-git-push-form-branch-invalid = Invalid branch name
-git-pull-form-title = Pull into { $branch }
-git-pull-form-button = Pull
+git-push-form-pushing = Push ediliyor…
+git-push-form-nothing = Yeni commit yok
+git-push-form-branch-invalid = Geçersiz branch adı
+git-pull-form-title = { $branch } Branch’ine Pull Et
+git-pull-form-button = Pull Et
 git-pull-form-rebase = Rebase
-git-pull-form-rebase-hint = Put local commits after the pulled ones
-git-pull-form-pulling = Pulling…
-git-pull-form-branch-missing = This remote branch isn’t here yet; fetch first
-git-commit-stage-all-confirm = Stage all changes and commit?
+git-pull-form-rebase-hint = Yerel commit’leri pull edilenlerin sonrasına yerleştir
+git-pull-form-pulling = Pull ediliyor…
+git-pull-form-branch-missing = Bu remote branch henüz burada yok; önce fetch edin
+git-commit-stage-all-confirm = Tüm değişiklikler stage edilip commit edilsin mi?
 git-commit-stage-all-detail = { $count ->
-    [one] Nothing is staged. 1 file will be staged and committed.
-   *[other] Nothing is staged. { $count } files will be staged and committed.
+    [one] Hiçbir şey stage edilmedi. 1 dosya stage edilip commit edilecek.
+   *[other] Hiçbir şey stage edilmedi. { $count } dosya stage edilip commit edilecek.
 }
 git-commit-stage-all-detail-untracked = { $count ->
-    [one] Nothing is staged. 1 untracked file will be staged and committed.
-   *[other] Nothing is staged. { $count } files ({ $untracked } untracked) will be staged and committed.
+    [one] Hiçbir şey stage edilmedi. Untracked 1 dosya stage edilip commit edilecek.
+   *[other] Hiçbir şey stage edilmedi. { $count } dosya ({ $untracked } tanesi untracked) stage edilip commit edilecek.
 }
-git-commit-stage-all-button = Stage and Commit
-git-commit-push-confirm = Commit and push?
+git-commit-stage-all-button = Stage Et ve Commit Et
+git-commit-push-confirm = Commit edilip push edilsin mi?
 git-commit-push-confirm-scope = { $count ->
-    [one] 1 file will be committed to “{ $branch }” and pushed to upstream.
-   *[other] { $count } files will be committed to “{ $branch }” and pushed to upstream.
+    [one] 1 dosya “{ $branch }” branch’ine commit edilip upstream’e push edilecek.
+   *[other] { $count } dosya “{ $branch }” branch’ine commit edilip upstream’e push edilecek.
 }
 git-commit-push-confirm-all = { $count ->
-    [one] Nothing is staged. 1 file will be staged, committed to “{ $branch }” and pushed to upstream.
-   *[other] Nothing is staged. All { $count } files will be staged, committed to “{ $branch }” and pushed to upstream.
+    [one] Hiçbir şey stage edilmedi. 1 dosya stage edilip “{ $branch }” branch’ine commit edilecek ve upstream’e push edilecek.
+   *[other] Hiçbir şey stage edilmedi. { $count } dosyanın tümü stage edilip “{ $branch }” branch’ine commit edilecek ve upstream’e push edilecek.
 }
-git-commit-push-confirm-detail = The commit will be pushed to the upstream branch.
-git-commit-push-confirm-button = Commit and Push
-git-commit-sync-confirm = Commit and sync?
+git-commit-push-confirm-detail = Commit, upstream branch’ine push edilecek.
+git-commit-push-confirm-button = Commit Et ve Push Et
+git-commit-sync-confirm = Commit edilip sync edilsin mi?
 git-commit-sync-confirm-scope = { $count ->
-    [one] 1 file will be committed to “{ $branch }”, then synced with the upstream: pull, then push.
-   *[other] { $count } files will be committed to “{ $branch }”, then synced with the upstream: pull, then push.
+    [one] 1 dosya “{ $branch }” branch’ine commit edilecek, ardından upstream ile sync edilecek: önce pull, sonra push.
+   *[other] { $count } dosya “{ $branch }” branch’ine commit edilecek, ardından upstream ile sync edilecek: önce pull, sonra push.
 }
 git-commit-sync-confirm-all = { $count ->
-    [one] Nothing is staged. 1 file will be staged and committed to “{ $branch }”, then synced with the upstream: pull, then push.
-   *[other] Nothing is staged. All { $count } files will be staged and committed to “{ $branch }”, then synced with the upstream: pull, then push.
+    [one] Hiçbir şey stage edilmedi. 1 dosya stage edilip “{ $branch }” branch’ine commit edilecek, ardından upstream ile sync edilecek: önce pull, sonra push.
+   *[other] Hiçbir şey stage edilmedi. { $count } dosyanın tümü stage edilip “{ $branch }” branch’ine commit edilecek, ardından upstream ile sync edilecek: önce pull, sonra push.
 }
-git-commit-sync-confirm-detail = After committing, sync with the upstream: pull, then push.
-git-commit-sync-confirm-button = Commit and Sync
-git-undo-commit-done = Undid commit { $oid }; its changes are staged
-git-undo-commit-done-in = Undid commit { $oid } in “{ $name }”
-git-undo-commit-failed = Couldn’t undo the commit: { $error }
-git-commit-partial-not-utf8 = “{ $name }” isn’t UTF-8 text, so its changes can’t be partially committed
-git-discard-partial-not-utf8 = “{ $name }” isn’t UTF-8 text, so its changes can’t be partially discarded
-git-rollback-nothing-unstaged = No unstaged changes to roll back
-git-stage-partial-not-utf8 = “{ $name }” isn’t UTF-8 text, so its changes can’t be partially staged
-git-stage-failed = Couldn’t update the staging area: { $error }
-git-stage-nothing = The current file has no unstaged changes
-git-skip-confirm = Skip this commit?
-git-skip-confirm-detail = Its changes and any conflicts you have resolved will be discarded, then the remaining commits continue.
-git-skip-confirm-button = Skip Commit
-git-abort-confirm = Abort { $operation }?
-git-abort-confirm-detail = The working tree returns to its state before the operation began, and resolved conflicts are discarded.
-git-abort-confirm-button = Abort { $operation }
-git-rollback-confirm-one = Roll back changes to “{ $name }”?
-git-rollback-confirm-many = Roll back changes to { $count } files?
-git-rollback-confirm-detail = Tracked files are restored to the last commit, and untracked files are moved to the { common-trash }.
-git-rollback-confirm-detail-remote = Tracked files are restored to the last commit, and untracked files are deleted and can’t be restored.
-git-rollback-confirm-detail-index = Unstaged changes in tracked files are discarded and staged changes are kept; untracked files are moved to the { common-trash }.
-git-rollback-confirm-detail-index-remote = Unstaged changes in tracked files are discarded and staged changes are kept; untracked files are deleted and can’t be restored.
-git-discard-checked-detail = Checked changes are discarded and unchecked changes are kept; untracked files are moved to the { common-trash }.
-git-discard-checked-detail-remote = Checked changes are discarded and unchecked changes are kept; untracked files are deleted and can’t be restored.
-git-rollback-confirm-button = Roll Back
-git-rollback-file-failed = Couldn’t roll back “{ $name }”: { $error }
+git-commit-sync-confirm-detail = Commit ettikten sonra upstream ile sync et: önce pull, sonra push.
+git-commit-sync-confirm-button = Commit Et ve Sync Et
+git-undo-commit-done = { $oid } commit’i geri alındı; değişiklikleri stage edilmiş durumda
+git-undo-commit-done-in = “{ $name }” içinde { $oid } commit’i geri alındı
+git-undo-commit-failed = Commit geri alınamadı: { $error }
+git-commit-partial-not-utf8 = “{ $name }” UTF-8 metin değil; bu yüzden değişiklikleri kısmen commit edilemez
+git-discard-partial-not-utf8 = “{ $name }” UTF-8 metin değil; bu yüzden değişiklikleri kısmen atılamaz
+git-rollback-nothing-unstaged = Geri alınacak stage edilmemiş değişiklik yok
+git-stage-partial-not-utf8 = “{ $name }” UTF-8 metin değil; bu yüzden değişiklikleri kısmen stage edilemez
+git-stage-failed = Staging alanı güncellenemedi: { $error }
+git-stage-nothing = Geçerli dosyada stage edilmemiş değişiklik yok
+git-skip-confirm = Bu commit atlansın mı?
+git-skip-confirm-detail = Değişiklikleri ve çözdüğünüz conflict’ler atılır, ardından kalan commit’lerle devam edilir.
+git-skip-confirm-button = Commit’i Atla
+git-abort-confirm = { $operation } iptal edilsin mi?
+git-abort-confirm-detail = Working tree işlem başlamadan önceki durumuna döner ve çözülen conflict’ler atılır.
+git-abort-confirm-button = { $operation } İşlemini İptal Et
+git-rollback-confirm-one = “{ $name }” dosyasındaki değişiklikler geri alınsın mı?
+git-rollback-confirm-many = { $count } dosyadaki değişiklikler geri alınsın mı?
+git-rollback-confirm-detail = İzlenen dosyalar son commit’e geri döndürülür ve untracked dosyalar { common-trash } konumuna taşınır.
+git-rollback-confirm-detail-remote = İzlenen dosyalar son commit’e geri döndürülür ve untracked dosyalar silinir; geri yüklenemez.
+git-rollback-confirm-detail-index = İzlenen dosyalardaki stage edilmemiş değişiklikler atılır ve stage edilmiş değişiklikler korunur; untracked dosyalar { common-trash } konumuna taşınır.
+git-rollback-confirm-detail-index-remote = İzlenen dosyalardaki stage edilmemiş değişiklikler atılır ve stage edilmiş değişiklikler korunur; untracked dosyalar silinir ve geri yüklenemez.
+git-discard-checked-detail = İşaretli değişiklikler atılır ve işaretsiz değişiklikler korunur; untracked dosyalar { common-trash } konumuna taşınır.
+git-discard-checked-detail-remote = İşaretli değişiklikler atılır ve işaretsiz değişiklikler korunur; untracked dosyalar silinir ve geri yüklenemez.
+git-rollback-confirm-button = Geri Al
+git-rollback-file-failed = “{ $name }” geri alınamadı: { $error }
 git-rollback-done = { $count ->
-    [one] Rolled back { $count } file
-   *[other] Rolled back { $count } files
+    [one] { $count } dosya geri alındı
+    *[other] { $count } dosya geri alındı
 }
-git-rollback-failed = Couldn’t roll back: { $error }
-git-rollback-done-in = { $count ->
-    [one] Rolled back { $count } file in “{ $name }”
-   *[other] Rolled back { $count } files in “{ $name }”
-}
-git-rollback-failed-in = Couldn’t roll back in “{ $name }”: { $error }
-git-read-file-failed = Couldn’t read “{ $name }”: { $error }
+git-rollback-failed = Geri alınamadı: { $error }
+git-rollback-done-in = “{ $name }” içinde { $count } dosya geri alındı
+git-rollback-failed-in = “{ $name }” içinde geri alınamadı: { $error }
+git-read-file-failed = “{ $name }” okunamadı: { $error }
 
 ## Repository status and file diffs
 
-git-unusable = Can’t use Git: { $error }
-git-no-repository-detail = Initialize one to review changes, commit and sync here
-git-no-repository-clone = Clone Repository…
-git-not-a-repository = The current folder isn’t a Git repository
-git-not-on-branch = You’re not on a branch. Check out a branch first
-git-no-file-in-tab = The current tab has no file
+git-unusable = Git kullanılamıyor: { $error }
+git-no-repository-detail = Değişiklikleri incelemek, commit ve sync etmek için bir depo başlatın
+git-no-repository-clone = Depoyu Clone Et…
+git-not-a-repository = Geçerli klasör bir Git deposu değil
+git-not-on-branch = Bir branch üzerinde değilsiniz. Önce bir branch’e check out yapın
+git-no-file-in-tab = Geçerli sekmede dosya yok
 git-diff-title = { $name } · Diff
-git-diff-title-changes = { $name } · Changes
-git-diff-title-staged = { $name } · Staged Changes
-git-diff-submodule = “{ $name }” is a submodule; no diff is shown
-git-diff-head-unreadable = Couldn’t read the last committed version of “{ $name }”: { $error }
-git-diff-index-unreadable = Couldn’t read the staged version of “{ $name }”: { $error }
-git-diff-too-large = “{ $name }” is too large; no diff is shown
-git-diff-binary = “{ $name }” is a binary file; no diff is shown
-git-image-diff-missing = Not present in this version
-git-image-diff-read-failed = Can’t read image: { $error }
-git-image-diff-zoom = Switch between fit and original size
-git-diff-identical = “{ $name }” is the same as in the last commit; no changes
-git-diff-line-endings-only = “{ $name }” differs from the last commit only in line endings
-git-diff-side-worktree-deleted = Working Tree · Deleted
-git-diff-side-head-missing = HEAD · File Doesn’t Exist
+git-diff-title-changes = { $name } · Değişiklikler
+git-diff-title-staged = { $name } · Stage Edilen Değişiklikler
+git-diff-submodule = “{ $name }” bir submodule; diff gösterilmiyor
+git-diff-head-unreadable = “{ $name }” dosyasının son commit edilen sürümü okunamadı: { $error }
+git-diff-index-unreadable = “{ $name }” dosyasının stage edilen sürümü okunamadı: { $error }
+git-diff-too-large = “{ $name }” çok büyük; diff gösterilmiyor
+git-diff-binary = “{ $name }” ikili bir dosyadır; diff gösterilmiyor
+git-image-diff-missing = Bu sürümde yok
+git-image-diff-read-failed = Görsel okunamıyor: { $error }
+git-image-diff-zoom = Sığdırma ve özgün boyut arasında geçiş yap
+git-diff-identical = “{ $name }” son commit ile aynı; değişiklik yok
+git-diff-line-endings-only = “{ $name }” son commit’ten yalnızca satır sonlarında ayrılıyor
+git-diff-side-worktree-deleted = Working Tree · Silindi
+git-diff-side-head-missing = HEAD · Dosya Yok
 git-diff-side-index = Staging Area
-git-diff-side-index-missing = Staging Area · File Doesn’t Exist
+git-diff-side-index-missing = Staging Area · Dosya Yok
 
 ## Trusting repository configuration
 
-git-trust-confirm = Do you trust the repository “{ $name }”?
-git-trust-confirm-detail = This repository runs the programs below automatically during Git operations such as committing and pushing. Trust only repositories from sources you know. If you don’t trust it, change status is still shown, but actions that run these programs, such as committing and switching branches, are unavailable. To stop asking, turn on “Trust All Repositories” in Settings › Git.
+git-trust-confirm = “{ $name }” deposuna güveniyor musunuz?
+git-trust-confirm-detail = Bu depo commit ve push gibi Git işlemleri sırasında aşağıdaki programları otomatik çalıştırır. Yalnızca bildiğiniz kaynaklardaki depolara güvenin. Güvenmezseniz değişiklik durumu gösterilmeye devam eder ancak commit etme ve branch değiştirme gibi bu programları çalıştıran eylemler kullanılamaz. Bir daha sorulmamasını isterseniz Ayarlar › Git içinde “Tüm Depolara Güven” seçeneğini açın.
 git-trust-more = { $count ->
-    [one] …{ $count } item in total
-   *[other] …{ $count } items in total
+    [one] …toplam { $count } öğe
+   *[other] …toplam { $count } öğe
 }
-git-trust-deny = Don’t Trust
-git-trust-allow = Trust
+git-trust-deny = Güvenme
+git-trust-allow = Güven
 
 ## Commit view
 
-git-commit-view-problem = { $problem }. Click Refresh to try again
-git-commit-view-loading = Reading repository status…
-git-commit-view-empty = Nothing to Commit
-git-commit-repository-current = Current
-git-commit-group-quiet = Repositories Without Changes
-git-commit-empty-in-sync = Up to date with the upstream branch
+git-commit-view-problem = { $problem }. Tekrar denemek için Yenile’ye tıklayın
+git-commit-view-loading = Depo durumu okunuyor…
+git-commit-view-empty = Commit Edilecek Bir Şey Yok
+git-commit-repository-current = Geçerli
+git-commit-group-quiet = Değişiklik Olmayan Depolar
+git-commit-empty-in-sync = Upstream branch ile güncel
 git-commit-empty-ahead = { $count ->
-    [one] 1 commit ahead of the upstream branch
-   *[other] { $count } commits ahead of the upstream branch
+    [one] Upstream branch’in 1 commit önünde
+   *[other] Upstream branch’in { $count } commit önünde
 }
 git-commit-empty-behind = { $count ->
-    [one] 1 commit behind the upstream branch
-   *[other] { $count } commits behind the upstream branch
+    [one] Upstream branch’in 1 commit gerisinde
+   *[other] Upstream branch’in { $count } commit gerisinde
 }
-git-commit-empty-diverged = { $ahead } ahead and { $behind } behind the upstream branch
-git-commit-empty-unpublished = This branch hasn’t been published yet
-git-operation-banner = { $operation } in progress
-git-operation-banner-resolved = { $operation } in progress · Conflicts resolved
+git-commit-empty-diverged = Upstream branch’in { $ahead } önünde ve { $behind } gerisinde
+git-commit-empty-unpublished = Bu branch henüz publish edilmedi
+git-operation-banner = { $operation } sürüyor
+git-operation-banner-resolved = { $operation } sürüyor · Conflict’ler çözüldü
 git-operation-banner-conflicts = { $count ->
-    [one] { $operation } in progress · { $count } file has conflicts
-   *[other] { $operation } in progress · { $count } files have conflicts
+    [one] { $operation } sürüyor · { $count } dosyada conflict var
+   *[other] { $operation } sürüyor · { $count } dosyada conflict var
 }
-git-operation-abort = Abort
-git-commit-message-placeholder = Commit message ({ $key } to commit)
-git-commit-message-amend-placeholder = Amended commit message
-git-branch-picker-placeholder = Search or create a branch
-git-branch-picker-new = New Branch
-git-branch-picker-new-worktree = New Worktree
-git-branch-picker-create-row = Create branch “{ $name }”
-git-branch-picker-current = Current
-git-location-picker-placeholder = Search repositories
-git-location-picker-empty = No matching repositories
-git-worktree-picker-placeholder = Search worktrees
-git-worktree-picker-empty = No matching worktrees
-git-location-main-worktree = Main worktree
-git-location-only-one = This folder has only one repository and worktree
-git-location-this-window = Open in This Window
-git-location-new-window = Open in New Window
-git-location-remove = Remove Worktree…
-git-location-prune = Prune Stale Worktrees
-git-location-forget = Remove from List
+git-operation-abort = İptal Et
+git-commit-message-placeholder = Commit mesajı (commit etmek için { $key })
+git-commit-message-amend-placeholder = Amend edilmiş commit mesajı
+git-branch-picker-placeholder = Branch ara veya oluştur
+git-branch-picker-new = Yeni Branch
+git-branch-picker-new-worktree = Yeni Worktree
+git-branch-picker-create-row = “{ $name }” branch’ini oluştur
+git-branch-picker-current = Geçerli
+git-location-picker-placeholder = Depo ara
+git-location-picker-empty = Eşleşen depo yok
+git-worktree-picker-placeholder = Worktree ara
+git-worktree-picker-empty = Eşleşen worktree yok
+git-location-main-worktree = Ana worktree
+git-location-only-one = Bu klasörde yalnızca bir depo ve worktree var
+git-location-this-window = Bu Pencerede Aç
+git-location-new-window = Yeni Pencerede Aç
+git-location-remove = Worktree’yi Kaldır…
+git-location-prune = Eski Worktree’leri Prune Et
+git-location-forget = Listeden Kaldır
 git-tip-other-worktrees = { $count ->
-    [one] 1 other worktree has uncommitted changes
-   *[other] { $count } other worktrees have uncommitted changes
+    [one] Diğer 1 worktree’de commit edilmemiş değişiklik var
+   *[other] Diğer { $count } worktree’de commit edilmemiş değişiklik var
 }
-git-tip-fetch = Fetch from remotes
-git-tip-in-sync = Fetch from remotes (in sync with { $upstream })
-git-tip-push = { $count ->
-    [one] Push 1 commit
-   *[other] Push { $count } commits
-} to { $target }
-git-tip-pull = { $count ->
-    [one] Pull 1 commit
-   *[other] Pull { $count } commits
-} from { $upstream }
-git-tip-both = Sync with { $upstream }: pull { $behind }, push { $ahead }
-git-tip-publish = Publish Branch: push to a remote and set the upstream
-git-tip-publish-to = Publish Branch: push to { $target }
-git-tip-both-to = Pull { $behind } from { $upstream }, push { $ahead } to { $target }
-git-switch-dirty = Check out “{ $branch }” with uncommitted changes?
+git-tip-fetch = Remote’lardan fetch et
+git-tip-in-sync = Remote’lardan fetch et ({ $upstream } ile sync durumunda)
+git-tip-push = { $target } hedefine { $count ->
+    [one] 1 commit push et
+   *[other] { $count } commit push et
+}
+git-tip-pull = { $upstream } kaynağından { $count ->
+    [one] 1 commit pull et
+   *[other] { $count } commit pull et
+}
+git-tip-both = { $upstream } ile sync et: { $behind } pull, { $ahead } push
+git-tip-publish = Branch’i Publish Et: remote’a push et ve upstream’i ayarla
+git-tip-publish-to = Branch’i Publish Et: { $target } hedefine push et
+git-tip-both-to = { $upstream } kaynağından { $behind } pull, { $target } hedefine { $ahead } push
+git-switch-dirty = Commit edilmemiş değişikliklerle “{ $branch }” branch’ine check out yapılsın mı?
 git-switch-dirty-detail = { $count ->
-    [one] 1 file on “{ $current }” has uncommitted changes.
-   *[other] { $count } files on “{ $current }” have uncommitted changes.
+    [one] “{ $current }” branch’indeki 1 dosyada commit edilmemiş değişiklik var.
+   *[other] “{ $current }” branch’indeki { $count } dosyada commit edilmemiş değişiklik var.
 }
-git-switch-carry = Migrate Changes
-git-switch-stash = Stash and Check Out
-git-switch-carry-conflict = Checked out “{ $branch }”; some changes conflict and are marked in the working tree. The original changes remain in the stash
-git-switch-carry-unapplied = Checked out “{ $branch }”, but the changes couldn’t be applied and remain in the stash: { $error }
-git-carry-conflict = Finished { $what }; some uncommitted changes conflict with the pulled changes and are marked in the working tree. The original changes remain in the stash
-git-carry-kept = Finished { $what }, but the uncommitted changes couldn’t be restored and remain in the stash
-git-switch-failed-restored = { $error } (your uncommitted changes were restored)
-git-switch-failed-stashed = { $error } (your uncommitted changes are stashed and can be restored from the stash list)
-git-switch-stash-message = Changes on “{ $branch }” before switching branches
-git-commit-button-nothing = No Changes to Commit
-git-branch-picker-empty = No matching branches
-git-branch-picker-recent = Recent
-git-branch-picker-favorites = Favorites
-git-branch-picker-other = Local
+git-switch-carry = Değişiklikleri Taşı
+git-switch-stash = Stash Et ve Check Out Yap
+git-switch-carry-conflict = “{ $branch }” branch’ine check out yapıldı; bazı değişikliklerde conflict oluştu ve working tree’de işaretlendi. Özgün değişiklikler stash’te kaldı
+git-switch-carry-unapplied = “{ $branch }” branch’ine check out yapıldı ancak değişiklikler apply edilemedi ve stash’te kaldı: { $error }
+git-carry-conflict = Tamamlandı ({ $what }); commit edilmemiş bazı değişiklikler pull edilen değişikliklerle conflict oluşturdu ve working tree’de işaretlendi. Özgün değişiklikler stash’te kaldı
+git-carry-kept = Tamamlandı ({ $what }) ancak commit edilmemiş değişiklikler geri yüklenemedi ve stash’te kaldı
+git-switch-failed-restored = { $error } (commit edilmemiş değişiklikleriniz geri yüklendi)
+git-switch-failed-stashed = { $error } (commit edilmemiş değişiklikleriniz stash edildi ve stash listesinden geri yüklenebilir)
+git-switch-stash-message = Branch değiştirmeden önce “{ $branch }” branch’indeki değişiklikler
+git-commit-button-nothing = Commit Edilecek Değişiklik Yok
+git-branch-picker-empty = Eşleşen branch yok
+git-branch-picker-recent = Son Kullanılanlar
+git-branch-picker-favorites = Favoriler
+git-branch-picker-other = Yerel
 git-branch-picker-remote = Remote
-git-commit-button = Commit
+git-commit-button = Commit Et
 git-commit-button-files = { $count ->
-    [one] Commit 1 File
-   *[other] Commit { $count } Files
+    [one] 1 Dosyayı Commit Et
+   *[other] { $count } Dosyayı Commit Et
 }
-git-commit-button-all = Commit All
-git-commit-push-button = Commit and Push…
-git-commit-amend = Amend Last Commit
-git-commit-into-fixup = Fixup into { $commit }
-git-commit-into-squash = Squash into { $commit }
-git-commit-into-pushed = Needs force push
-git-commit-undo = Undo
+git-commit-button-all = Tümünü Commit Et
+git-commit-push-button = Commit Et ve Push Et…
+git-commit-amend = Son Commit’i Amend Et
+git-commit-into-fixup = { $commit } içine fixup
+git-commit-into-squash = { $commit } içine squash
+git-commit-into-pushed = Force push gerekir
+git-commit-undo = Geri Al
 git-commit-next-push = Push
 git-commit-next-pull = Pull
 git-commit-next-both = Sync
-git-commit-next-publish = Publish Branch
-git-commit-button-amend = Amend Commit
-git-commit-button-rebase = Commit and Rebase
-git-commit-button-committing = Committing…
-git-commit-button-committed = Committed { $oid }
-git-commit-button-continue-rebase = Continue Rebase
-git-commit-button-finish-merge = Finish Merge
-git-commit-button-finish-cherry-pick = Finish Cherry-Pick
-git-commit-button-finish-revert = Finish Revert
+git-commit-next-publish = Branch’i Publish Et
+git-commit-button-amend = Commit’i Amend Et
+git-commit-button-rebase = Commit Et ve Rebase Et
+git-commit-button-committing = Commit ediliyor…
+git-commit-button-committed = Commit edildi ({ $oid })
+git-commit-button-continue-rebase = Rebase’i Sürdür
+git-commit-button-finish-merge = Merge’ü Bitir
+git-commit-button-finish-cherry-pick = Cherry-Pick’i Bitir
+git-commit-button-finish-revert = Revert’ü Bitir
 
 ## Log
 
-git-log-filter-placeholder = Filter by message or hash
-git-log-filter-placeholder-key = Filter by message or hash ({ $key })
-git-log-branch-search-placeholder = Branch or tag
-git-log-all-branches = All Branches
-git-log-local-branches = Local Branches
-git-log-remote-branches = Remote Branches
-git-log-favorite-branches = Favorite Branches
-git-log-filter-local = Local
+git-log-filter-placeholder = Mesaj veya hash’e göre filtrele
+git-log-filter-placeholder-key = Mesaj veya hash’e göre filtrele ({ $key })
+git-log-branch-search-placeholder = Branch veya tag
+git-log-all-branches = Tüm Branch’ler
+git-log-local-branches = Yerel Branch’ler
+git-log-remote-branches = Remote Branch’ler
+git-log-favorite-branches = Favori Branch’ler
+git-log-filter-local = Yerel
 git-log-filter-remote = Remote
-git-log-filter-all = All
-git-log-filter-repo = Repository
+git-log-filter-all = Tümü
+git-log-filter-repo = Depo
 git-log-filter-branch = Branch
-git-log-select-hint = to toggle
-git-log-select-clear = Clear
-git-log-select-apply = Apply
-git-log-select-empty = No matches
-git-log-branch-picker-placeholder = Search branches by name
-git-log-filter-author = Author
-git-log-filter-file = File { $path }
-git-log-clear-filter = Clear Filter
-git-log-refreshing = Refreshing…
-git-log-refreshed = Log refreshed
-git-log-loading = Loading…
+git-log-select-hint = değiştirmek için
+git-log-select-clear = Temizle
+git-log-select-apply = Uygula
+git-log-select-empty = Eşleşme yok
+git-log-branch-picker-placeholder = Ada göre branch ara
+git-log-filter-author = Yazar
+git-log-filter-file = Dosya { $path }
+git-log-clear-filter = Filtreyi Temizle
+git-log-refreshing = Yenileniyor…
+git-log-refreshed = Log yenilendi
+git-log-loading = Yükleniyor…
 git-log-commit-count = { $count ->
     [one] { $count }{ $more } commit
-   *[other] { $count }{ $more } commits
+   *[other] { $count }{ $more } commit
 }
-git-log-uncommitted = Uncommitted Changes
+git-log-uncommitted = Commit Edilmemiş Değişiklikler
 git-log-uncommitted-files = { $count ->
-    [one] { $count } file
-   *[other] { $count } files
+    [one] { $count } dosya
+   *[other] { $count } dosya
 }
-git-log-error = Couldn’t Read Commits
-git-log-loading-commits = Loading commits…
-git-log-no-matches = No Matching Commits
-git-log-no-matches-detail = Try a different branch, author, or keyword
-git-log-empty = No Commits Yet
-git-log-empty-detail = Commits will appear here
+git-log-error = Commit’ler Okunamadı
+git-log-loading-commits = Commit’ler yükleniyor…
+git-log-no-matches = Eşleşen Commit Yok
+git-log-no-matches-detail = Farklı bir branch, yazar veya anahtar sözcük deneyin
+git-log-empty = Henüz Commit Yok
+git-log-empty-detail = Commit’ler burada görünür
 
 ## Conflicts when another app modifies a file
 
-git-disk-conflict-compare = Compare
-git-disk-conflict-take-disk = Use Version on Disk
-git-disk-conflict-keep-mine = Keep My Changes
-git-disk-conflict-kept-mine = Kept your changes; the next save will overwrite the version on disk
-git-disk-conflict-side-disk = Version on Disk
-git-disk-conflict-side-unsaved = Unsaved Changes
-git-disk-conflict-identical = “{ $name }” matches the version on disk; the conflict is resolved
-git-disk-conflict-compare-title = Compare: { $name }
-git-disk-conflict-took-disk-key = “{ $name }” now uses the version on disk. Press { $key } to restore your unsaved changes
-git-disk-conflict-took-disk = “{ $name }” now uses the version on disk. Undo to restore your unsaved changes
-git-disk-conflict-reloaded = Reloaded “{ $name }”; unsaved changes were discarded
-git-disk-conflict-overwrite = Overwrite
-git-disk-conflict-modified = “{ $name }” was modified by another app
-git-disk-conflict-modified-detail = Saving will overwrite the version on disk with the contents of this window. Consider comparing the two first.
-git-disk-conflict-choose-first = “{ $name }” was modified by another app. First choose which version to keep in the conflict notice at the top right
+git-disk-conflict-compare = Karşılaştır
+git-disk-conflict-take-disk = Diskteki Sürümü Kullan
+git-disk-conflict-keep-mine = Değişikliklerimi Koru
+git-disk-conflict-kept-mine = Değişiklikleriniz korundu; bir sonraki kayıt diskteki sürümün üzerine yazar
+git-disk-conflict-side-disk = Diskteki Sürüm
+git-disk-conflict-side-unsaved = Kaydedilmemiş Değişiklikler
+git-disk-conflict-identical = “{ $name }” diskteki sürümle aynı; conflict çözüldü
+git-disk-conflict-compare-title = Karşılaştır: { $name }
+git-disk-conflict-took-disk-key = “{ $name }” artık diskteki sürümü kullanıyor. Kaydedilmemiş değişikliklerinizi geri yüklemek için { $key } tuşlarına basın
+git-disk-conflict-took-disk = “{ $name }” artık diskteki sürümü kullanıyor. Kaydedilmemiş değişikliklerinizi geri yüklemek için Geri Al’ı kullanın
+git-disk-conflict-reloaded = “{ $name }” yeniden yüklendi; kaydedilmemiş değişiklikler atıldı
+git-disk-conflict-overwrite = Üzerine Yaz
+git-disk-conflict-modified = “{ $name }” başka bir uygulama tarafından değiştirildi
+git-disk-conflict-modified-detail = Kaydetmek, diskteki sürümün üzerine bu penceredeki içeriği yazar. Önce ikisini karşılaştırmayı düşünebilirsiniz.
+git-disk-conflict-choose-first = “{ $name }” başka bir uygulama tarafından değiştirildi. Önce sağ üstteki conflict bildiriminde hangi sürümün korunacağını seçin
 
 ## New Branch and New Worktree dialogs
 
-git-form-base-current-branch = { $name } (current branch)
-git-form-base-current-commit = Current commit
+git-form-base-current-branch = { $name } (geçerli branch)
+git-form-base-current-commit = Geçerli commit
 git-form-base-commit = Commit { $commit }
-git-form-base-existing-branch = Existing branch
-git-form-base-current = Current branch
-git-form-name-leading-dash = Branch names can’t start with “-”
-git-form-name-exists = A branch with this name already exists
-git-form-current-branch-held = The current branch can’t be checked out in another worktree
-git-form-stale-worktree = Checked out by a stale worktree; prune it first
-git-form-other-system = The selected location isn’t on the same system as the repository
-git-form-create = Create
-git-form-open = Open
-git-op-new-worktree = creating worktree “{ $name }”
+git-form-base-existing-branch = Mevcut branch
+git-form-base-current = Geçerli branch
+git-form-name-leading-dash = Branch adları “-” ile başlayamaz
+git-form-name-exists = Bu ada sahip bir branch zaten var
+git-form-current-branch-held = Geçerli branch başka bir worktree’de check out edilemez
+git-form-stale-worktree = Eski bir worktree tarafından check out edilmiş; önce prune edin
+git-form-other-system = Seçilen konum depoyla aynı sistemde değil
+git-form-create = Oluştur
+git-form-open = Aç
+git-op-new-worktree = “{ $name }” worktree’sini oluşturma
 
 ## Commit actions in the log
 
-git-op-checkout-commit = checking out { $commit }
-git-op-cherry-pick = cherry-picking { $commit }
-git-op-cherry-pick-commits = cherry-picking { $count } commits
-git-op-revert = reverting { $commit }
-git-op-reset = resetting “{ $branch }” to { $commit }
-git-op-reset-hard = hard resetting “{ $branch }” to { $commit }
-git-op-stash-drop = dropping stash “{ $name }”
-git-op-stash-drop-all = dropping stashes
-git-log-copied-oid = Copied commit hash { $commit }
-git-log-copied-short-oid = Copied short commit hash { $commit }
-git-log-copied-message = Copied commit message
-git-log-copied-ref = Copied “{ $name }”
-git-log-detach-confirm = Check out commit { $commit }?
-git-tag-checkout-confirm = Check out tag “{ $name }”?
-git-branch-picker-tags = Tags
-git-log-detach-confirm-detail = You’ll be in a detached HEAD state, not on any branch. To keep commits made in this state, create a branch for them.
-git-log-detach-confirm-button = Check Out
-git-log-cherry-pick-confirm = Cherry-pick { $commit } onto “{ $branch }”?
-git-log-cherry-pick-confirm-detail = Applies the changes from this commit as a new commit on “{ $branch }”.
+git-op-checkout-commit = { $commit } commit’ine check out yapma
+git-op-cherry-pick = { $commit } commit’ini cherry-pick etme
+git-op-cherry-pick-commits = { $count } commit’i cherry-pick etme
+git-op-revert = { $commit } commit’ini revert etme
+git-op-reset = “{ $branch }” branch’ini { $commit } commit’ine resetleme
+git-op-reset-hard = “{ $branch }” branch’ini { $commit } commit’ine hard resetleme
+git-op-stash-drop = “{ $name }” stash’ini drop etme
+git-op-stash-drop-all = stash’leri drop etme
+git-log-copied-oid = { $commit } commit hash’i kopyalandı
+git-log-copied-short-oid = { $commit } kısa commit hash’i kopyalandı
+git-log-copied-message = Commit mesajı kopyalandı
+git-log-copied-ref = “{ $name }” kopyalandı
+git-log-detach-confirm = { $commit } commit’ine check out yapılsın mı?
+git-tag-checkout-confirm = “{ $name }” tag’ine check out yapılsın mı?
+git-branch-picker-tags = Tag’ler
+git-log-detach-confirm-detail = Herhangi bir branch üzerinde değil, detached HEAD durumunda olacaksınız. Bu durumda yapılan commit’leri saklamak için bir branch oluşturun.
+git-log-detach-confirm-button = Check Out Yap
+git-log-cherry-pick-confirm = { $commit }, “{ $branch }” branch’ine cherry-pick edilsin mi?
+git-log-cherry-pick-confirm-detail = Bu commit’teki değişiklikleri “{ $branch }” üzerinde yeni bir commit olarak uygular.
 git-log-cherry-pick-confirm-button = Cherry-Pick
-git-log-reset-hard-confirm = Hard reset “{ $branch }” to { $commit }?
-git-log-reset-hard-confirm-detail = All uncommitted changes in the working tree and staging area will be discarded, and commits on “{ $branch }” after this commit will no longer belong to the branch. This can’t be undone.
+git-log-reset-hard-confirm = “{ $branch }” branch’i { $commit } commit’ine hard reset edilsin mi?
+git-log-reset-hard-confirm-detail = Working tree ve staging area içindeki commit edilmemiş tüm değişiklikler atılır ve “{ $branch }” üzerindeki bu commit’ten sonraki commit’ler artık branch’e ait olmaz. Bu işlem geri alınamaz.
 git-log-reset-hard-confirm-button = Hard Reset
 
 ## Log tab and file history
 
 git-log-title = Git Log
-git-panel-move-to-editor = Move log to editor area
-git-panel-move-to-panel = Move log to panel
-git-panel-show = Show Git panel
-git-panel-hide = Hide Git panel
-git-history-title = { $name } · History
-git-lines-history-title = { $name }:{ $start }–{ $end } · History
-git-log-target-not-loaded = The target commit hasn’t loaded yet. Scroll down the list and try again
-git-log-parent-not-loaded = The parent commit hasn’t loaded yet. Scroll down the list and try again
-git-log-loading-target = Loading more history… ({ $count })
-git-log-no-parent = This is the first commit, so it has no parent
-git-log-no-child = No child commit in the list
-git-log-diff-back = Back to Log
-git-log-diff-hide-files = Hide Files
-git-log-diff-show-files = Show Files
-git-next-file = Switched to the next file: { $name } ({ $index }/{ $total })
-git-previous-file = Switched to the previous file: { $name } ({ $index }/{ $total })
-git-press-again-next-file = This is the last change. Repeat to switch to the next file: { $name }
-git-press-again-previous-file = This is the first change. Repeat to switch to the previous file: { $name }
-git-older-commit = Showing the older commit: { $name }
-git-newer-commit = Showing the newer commit: { $name }
-git-press-again-older-commit = Last change. Run again to see the older commit: { $name }
-git-press-again-newer-commit = First change. Run again to see the newer commit: { $name }
-git-diff-side-commit-missing = { $commit } · File Doesn’t Exist
-git-diff-side-before-root = Empty · Before Root Commit
+git-panel-move-to-editor = Log’u editör alanına taşı
+git-panel-move-to-panel = Log’u panele taşı
+git-panel-show = Git panelini göster
+git-panel-hide = Git panelini gizle
+git-history-title = { $name } · Geçmiş
+git-lines-history-title = { $name }:{ $start }–{ $end } · Geçmiş
+git-log-target-not-loaded = Hedef commit henüz yüklenmedi. Listeyi aşağı kaydırıp tekrar deneyin
+git-log-parent-not-loaded = Parent commit henüz yüklenmedi. Listeyi aşağı kaydırıp tekrar deneyin
+git-log-loading-target = Daha fazla geçmiş yükleniyor… ({ $count })
+git-log-no-parent = Bu ilk commit olduğu için parent’ı yok
+git-log-no-child = Listede child commit yok
+git-log-diff-back = Log’a Dön
+git-log-diff-hide-files = Dosyaları Gizle
+git-log-diff-show-files = Dosyaları Göster
+git-next-file = Sonraki dosyaya geçildi: { $name } ({ $index }/{ $total })
+git-previous-file = Önceki dosyaya geçildi: { $name } ({ $index }/{ $total })
+git-press-again-next-file = Bu son değişiklik. Sonraki dosyaya geçmek için tekrarlayın: { $name }
+git-press-again-previous-file = Bu ilk değişiklik. Önceki dosyaya geçmek için tekrarlayın: { $name }
+git-older-commit = Daha eski commit gösteriliyor: { $name }
+git-newer-commit = Daha yeni commit gösteriliyor: { $name }
+git-press-again-older-commit = Son değişiklik. Daha eski commit’i görmek için tekrar çalıştırın: { $name }
+git-press-again-newer-commit = İlk değişiklik. Daha yeni commit’i görmek için tekrar çalıştırın: { $name }
+git-diff-side-commit-missing = { $commit } · Dosya Yok
+git-diff-side-before-root = Boş · Root Commit’ten Önce
 
 ## Resolving merge conflicts
 
-git-merge-side-current = Current
-git-merge-side-incoming = Incoming
-git-merge-side-base = Common Ancestor
-git-merge-compare = Compare
-git-merge-previous = Previous
-git-merge-next = Next
-git-merge-mark-resolved = Mark as Resolved
-git-merge-complete = Complete Merge
-git-merge-ready = All conflicts resolved; the merge can be completed
-git-merge-not-utf8 = Can’t merge “{ $name }”: the files aren’t UTF-8
-git-merge-accept-all-current = Accept All Current
-git-merge-accept-all-incoming = Accept All Incoming
+git-merge-side-current = Geçerli
+git-merge-side-incoming = Gelen
+git-merge-side-base = Ortak Ata
+git-merge-compare = Karşılaştır
+git-merge-previous = Önceki
+git-merge-next = Sonraki
+git-merge-mark-resolved = Çözüldü Olarak İşaretle
+git-merge-complete = Merge’ü Tamamla
+git-merge-ready = Tüm conflict’ler çözüldü; merge tamamlanabilir
+git-merge-not-utf8 = “{ $name }” merge edilemiyor: dosyalar UTF-8 değil
+git-merge-accept-all-current = Tüm Geçerlileri Kabul Et
+git-merge-accept-all-incoming = Tüm Gelenleri Kabul Et
 git-merge-card-conflicts = { $count ->
     [one] { $count } conflict
-   *[other] { $count } conflicts
+   *[other] { $count } conflict
 }
-git-merge-card-resolved = All conflicts resolved
+git-merge-card-resolved = Tüm conflict’ler çözüldü
 git-merge-compare-title = { $name } · Conflict { $index }
-git-merge-all-resolved = All conflicts resolved; the file will be marked as resolved when saved
+git-merge-all-resolved = Tüm conflict’ler çözüldü; kaydedildiğinde dosya çözüldü olarak işaretlenecek
 git-merge-picked-current = { $count ->
-    [one] Accepted current; { $count } conflict left
-   *[other] Accepted current; { $count } conflicts left
+    [one] Geçerli kabul edildi; { $count } conflict kaldı
+   *[other] Geçerli kabul edildi; { $count } conflict kaldı
 }
 git-merge-picked-incoming = { $count ->
-    [one] Accepted incoming; { $count } conflict left
-   *[other] Accepted incoming; { $count } conflicts left
+    [one] Gelen kabul edildi; { $count } conflict kaldı
+   *[other] Gelen kabul edildi; { $count } conflict kaldı
 }
 git-merge-picked-both = { $count ->
-    [one] Kept both; { $count } conflict left
-   *[other] Kept both; { $count } conflicts left
+    [one] İkisi de korundu; { $count } conflict kaldı
+   *[other] İkisi de korundu; { $count } conflict kaldı
 }
 git-merge-picked-all-current = { $count ->
-    [one] Accepted current in { $count } conflict
-   *[other] Accepted current in all { $count } conflicts
+    [one] { $count } conflict’te geçerli kabul edildi
+   *[other] { $count } conflict’in tümünde geçerli kabul edildi
 }
 git-merge-picked-all-incoming = { $count ->
-    [one] Accepted incoming in { $count } conflict
-   *[other] Accepted incoming in all { $count } conflicts
+    [one] { $count } conflict’te gelen kabul edildi
+   *[other] { $count } conflict’in tümünde gelen kabul edildi
 }
 git-merge-picked-all-both = { $count ->
-    [one] Kept both in { $count } conflict
-   *[other] Kept both in all { $count } conflicts
+    [one] { $count } conflict’te ikisi de korundu
+   *[other] { $count } conflict’in tümünde ikisi de korundu
 }
-git-merge-no-next = Already at the last conflict
-git-merge-no-previous = Already at the first conflict
-git-merge-unresolved-left = There are still unresolved conflicts
-git-op-mark-resolved = marking “{ $name }” as resolved
+git-merge-no-next = Zaten son conflict’tesiniz
+git-merge-no-previous = Zaten ilk conflict’tesiniz
+git-merge-unresolved-left = Hâlâ çözülmemiş conflict’ler var
+git-op-mark-resolved = “{ $name }” dosyasını çözüldü olarak işaretleme
 
 ## Line changes in the editor
 
-git-change-line = Line { $line }
-git-change-lines = Lines { $start }–{ $end }
-git-change-added = Added · { $lines }
-git-change-modified = Modified · { $lines }
+git-change-line = Satır { $line }
+git-change-lines = Satır { $start }–{ $end }
+git-change-added = Eklendi · { $lines }
+git-change-modified = Değiştirildi · { $lines }
 git-change-deleted-at-start = { $count ->
-    [one] Deleted { $count } line · Start of file
-   *[other] Deleted { $count } lines · Start of file
+    [one] { $count } satır silindi · Dosya başı
+   *[other] { $count } satır silindi · Dosya başı
 }
 git-change-deleted-after = { $count ->
-    [one] Deleted { $count } line · After line { $line }
-   *[other] Deleted { $count } lines · After line { $line }
+    [one] { $count } satır silindi · { $line }. satırdan sonra
+   *[other] { $count } satır silindi · { $line }. satırdan sonra
 }
-git-change-reverted = Rolled back the change
-git-change-no-next = Already at the last change
-git-no-next-file = Already at the last file
-git-no-previous-file = Already at the first file
-git-change-no-previous = Already at the first change
-git-change-none-at-caret = No change on the current line
+git-change-reverted = Değişiklik geri alındı
+git-change-no-next = Zaten son değişikliktesiniz
+git-no-next-file = Zaten son dosyadasınız
+git-no-previous-file = Zaten ilk dosyadasınız
+git-change-no-previous = Zaten ilk değişikliktesiniz
+git-change-none-at-caret = Geçerli satırda değişiklik yok
 
 ## Diff view
 
 git-diff-side-worktree = Working Tree
-git-diff-side-worktree-unsaved = Working Tree · Unsaved
-git-diff-identical-sides = Both sides are identical
-git-diff-none-at-caret = No change at the cursor
-git-diff-revert-failed = Couldn’t roll back the change: { $error }
+git-diff-side-worktree-unsaved = Working Tree · Kaydedilmemiş
+git-diff-identical-sides = İki taraf da aynı
+git-diff-none-at-caret = İmleçte değişiklik yok
+git-diff-revert-failed = Değişiklik geri alınamadı: { $error }
 
 ## Change popup
 
 git-change-popup-added = { $count ->
-    [one] Added { $count } line
-   *[other] Added { $count } lines
+    [one] { $count } satır eklendi
+   *[other] { $count } satır eklendi
 }
 git-change-popup-deleted = { $count ->
-    [one] Deleted { $count } line
-   *[other] Deleted { $count } lines
+    [one] { $count } satır silindi
+   *[other] { $count } satır silindi
 }
 git-change-popup-modified = { $count ->
-    [one] Modified { $count } line
-   *[other] Modified { $count } lines
+    [one] { $count } satır değiştirildi
+   *[other] { $count } satır değiştirildi
 }
-git-change-popup-not-in-head = New file, not in the last commit
-git-change-popup-saved = Saved version
-git-change-popup-not-saved = Not in the saved version
+git-change-popup-not-in-head = Yeni dosya, son commit’te yok
+git-change-popup-saved = Kaydedilen sürüm
+git-change-popup-not-saved = Kaydedilen sürümde yok
 git-change-popup-more-lines = { $count ->
-    [one] { $count } more line not shown
-   *[other] { $count } more lines not shown
+    [one] { $count } satır daha gösterilmiyor
+   *[other] { $count } satır daha gösterilmiyor
 }
 
 ## Commit view file list
 
-git-commit-group-changes = Changes
-git-changelist-active = Active
-git-changelist-new = New Changelist…
-git-changelist-rename = Rename Changelist…
-git-changelist-delete = Delete Changelist
-git-changelist-set-active = Set Active Changelist
-git-changelist-move-to = Move to Changelist
-git-changelist-new-title = New Changelist
-git-changelist-new-placeholder = Changelist name
-git-changelist-new-hint = Stored locally only
-git-changelist-rename-title = Rename Changelist
-git-changelist-rename-placeholder = New changelist name
-git-changelist-rename-hint = Enter to rename
-git-changelist-name-empty = Changelist name cannot be empty
-git-changelist-name-duplicate = A changelist with that name already exists
-git-commit-group-staged = Staged Changes
-git-commit-group-conflicts = Conflicts
-git-commit-group-untracked = Untracked Files
-git-commit-revert-group = Roll Back All Unstaged Changes
-git-commit-revert-all = Roll Back All Changes
-git-commit-revert-folder = Roll Back Changes in This Folder
-git-commit-stage-group = Stage All Changes
-git-commit-unstage-group = Unstage All Changes
-git-commit-open-deleted = The file was deleted and can’t be opened
+git-commit-group-changes = Değişiklikler
+git-changelist-active = Etkin
+git-changelist-new = Yeni Changelist…
+git-changelist-rename = Changelist’i Yeniden Adlandır…
+git-changelist-delete = Changelist’i Sil
+git-changelist-set-active = Etkin Changelist Yap
+git-changelist-move-to = Changelist’e Taşı
+git-changelist-new-title = Yeni Changelist
+git-changelist-new-placeholder = Changelist adı
+git-changelist-new-hint = Yalnızca yerelde saklanır
+git-changelist-rename-title = Changelist’i Yeniden Adlandır
+git-changelist-rename-placeholder = Yeni changelist adı
+git-changelist-rename-hint = Yeniden adlandırmak için Enter
+git-changelist-name-empty = Changelist adı boş olamaz
+git-changelist-name-duplicate = Bu ada sahip bir changelist zaten var
+git-commit-group-staged = Stage Edilen Değişiklikler
+git-commit-group-conflicts = Conflict’ler
+git-commit-group-untracked = Untracked Dosyalar
+git-commit-revert-group = Stage Edilmemiş Tüm Değişiklikleri Geri Al
+git-commit-revert-all = Tüm Değişiklikleri Geri Al
+git-commit-revert-folder = Bu Klasördeki Değişiklikleri Geri Al
+git-commit-stage-group = Tüm Değişiklikleri Stage Et
+git-commit-unstage-group = Tüm Değişiklikleri Unstage Et
+git-commit-open-deleted = Dosya silindiği için açılamıyor
 git-commit-blocker-conflicts = { $count ->
-    [one] { $count } file still has unresolved conflicts
-   *[other] { $count } files still have unresolved conflicts
+    [one] { $count } dosyada hâlâ çözülmemiş conflict var
+   *[other] { $count } dosyada hâlâ çözülmemiş conflict var
 }
 git-log-files-changed = { $count ->
-    [one] { $count } file changed
-   *[other] { $count } files changed
+    [one] { $count } dosya değişti
+   *[other] { $count } dosya değişti
 }
 git-log-file-binary = Binary
 
 ## Blame
 
-git-blame-not-in-repository = The current file isn’t in a Git repository, so blame isn’t available
-git-blame-diff-unavailable = This diff isn’t between Git versions, so blame isn’t available
-git-blame-failed = Couldn’t load blame: { $error }
-git-blame-uncommitted = Uncommitted changes
-git-blame-line-uncommitted = This line hasn’t been committed
-git-blame-preview-added = Added lines
-git-blame-preview-modified = Changed lines
-git-blame-open-commit = Show Commit
-git-blame-open-hint = { $key }-Click the annotation
-git-rebase-not-on-branch = This commit isn’t on the current branch
-git-rebase-has-merges = There are merge commits after this commit, so its history can’t be rewritten
-git-rebase-moved = The current branch changed in the meantime; try again
-git-op-rebase = rebasing interactively
-git-op-fixup = fixing up { $commit }
-git-op-squash-into = squashing into { $commit }
-git-op-rebase-load = reading commits
-git-rebase-title = Interactive Rebase
+git-blame-not-in-repository = Geçerli dosya bir Git deposunda değil; bu yüzden blame kullanılamıyor
+git-blame-diff-unavailable = Bu diff Git sürümleri arasında değil; bu yüzden blame kullanılamıyor
+git-blame-failed = Blame yüklenemedi: { $error }
+git-blame-uncommitted = Commit edilmemiş değişiklikler
+git-blame-line-uncommitted = Bu satır commit edilmedi
+git-blame-preview-added = Eklenen satırlar
+git-blame-preview-modified = Değişen satırlar
+git-blame-open-commit = Commit’i Göster
+git-blame-open-hint = Açıklamaya { $key }+Tıklayın
+git-rebase-not-on-branch = Bu commit geçerli branch’te değil
+git-rebase-has-merges = Bu commit’ten sonra merge commit’leri var; bu yüzden geçmişi yeniden yazılamaz
+git-rebase-moved = Geçerli branch bu arada değişti; tekrar deneyin
+git-op-rebase = etkileşimli rebase işlemi
+git-op-fixup = { $commit } için fixup işlemi
+git-op-squash-into = { $commit } içine squash işlemi
+git-op-rebase-load = commit’leri okuma
+git-rebase-title = Etkileşimli Rebase
 git-rebase-pick = Pick
 git-rebase-reword = Reword
 git-rebase-edit = Edit
@@ -1018,62 +1015,62 @@ git-rebase-squash = Squash
 git-rebase-fixup = Fixup
 git-rebase-drop = Drop
 git-rebase-button = Rebase
-git-rebase-first-squash = The first kept commit can’t be squashed or fixed up
-git-rebase-all-dropped = Keep at least one commit
-git-rebase-empty-message = A reworded commit needs a message
-git-rebase-stopped = Rebase paused. Click Continue Rebase when you’re done
+git-rebase-first-squash = Korunan ilk commit squash veya fixup yapılamaz
+git-rebase-all-dropped = En az bir commit koruyun
+git-rebase-empty-message = Reword edilen commit için bir mesaj gerekir
+git-rebase-stopped = Rebase duraklatıldı. İşiniz bittiğinde Rebase’i Sürdür’e tıklayın
 git-rebase-pushed-warning = { $count ->
-    [one] 1 of these commits is already pushed; you’ll need to force push afterward
-   *[other] { $count } of these commits are already pushed; you’ll need to force push afterward
+    [one] Bu commit’lerden 1 tanesi zaten push edilmiş; sonrasında force push yapmanız gerekir
+   *[other] Bu commit’lerden { $count } tanesi zaten push edilmiş; sonrasında force push yapmanız gerekir
 }
-git-rebase-message-placeholder = Set a commit to Reword to edit its message here
-git-reword-title = Edit Commit Message
+git-rebase-message-placeholder = Mesajını burada düzenlemek için bir commit’i Reword olarak ayarlayın
+git-reword-title = Commit Mesajını Düzenle
 git-reword-commit = Commit
-git-reword-message = Message
-git-reword-button = Save
-git-reword-pushed-warning = This commit is already pushed; you’ll need to force push after saving
-git-squash-title = Squash Commits
-git-squash-count = { $count } commits
+git-reword-message = Mesaj
+git-reword-button = Kaydet
+git-reword-pushed-warning = Bu commit zaten push edilmiş; kaydettikten sonra force push yapmanız gerekir
+git-squash-title = Commit’leri Squash Et
+git-squash-count = { $count } commit
 git-squash-button = Squash
-git-squash-pushed-warning = Some of these commits are already pushed; you’ll need to force push after squashing
-git-squash-not-consecutive = Only consecutive commits on the current branch can be squashed
-git-op-squash = squashing commits
-git-op-reword = editing the commit message
-git-op-drop-commit = dropping commit { $commit }
-git-drop-commit-confirm = Drop “{ $subject }”?
-git-drop-commit-confirm-detail = Its changes will be removed from the current branch.
+git-squash-pushed-warning = Bu commit’lerden bazıları zaten push edilmiş; squash ettikten sonra force push yapmanız gerekir
+git-squash-not-consecutive = Yalnızca geçerli branch’teki ardışık commit’ler squash edilebilir
+git-op-squash = commit’leri squash etme
+git-op-reword = commit mesajını düzenleme
+git-op-drop-commit = { $commit } commit’ini drop etme
+git-drop-commit-confirm = “{ $subject }” drop edilsin mi?
+git-drop-commit-confirm-detail = Değişiklikleri geçerli branch’ten kaldırılır.
 git-drop-commit-confirm-later = { $count ->
-    [one] 1 later commit will be reapplied.
-   *[other] { $count } later commits will be reapplied.
+    [one] Sonraki 1 commit yeniden uygulanacak.
+   *[other] Sonraki { $count } commit yeniden uygulanacak.
 }
-git-drop-commit-confirm-pushed = This commit is already pushed; you’ll need to force push afterward.
-git-drop-commit-confirm-button = Drop Commit
-git-merge-three-pane = Three-Way
-git-merge-panes-not-utf8 = Can’t show a three-way merge for “{ $name }”: the file isn’t UTF-8
-git-merge-close-three-pane = Exit Three-Way
-git-merge-side-result = Result
+git-drop-commit-confirm-pushed = Bu commit zaten push edilmiş; sonrasında force push yapmanız gerekir.
+git-drop-commit-confirm-button = Commit’i Drop Et
+git-merge-three-pane = Üç Yönlü
+git-merge-panes-not-utf8 = “{ $name }” için üç yönlü merge gösterilemiyor: dosya UTF-8 değil
+git-merge-close-three-pane = Üç Yönlü Görünümden Çık
+git-merge-side-result = Sonuç
 git-merge-review-parent = Parent · { $commit }
-git-merge-review-result = Merge Result
-git-rebase-hint = ↑↓ select · { $alt }↑↓ move · P R E S F D set action
-git-merge-conflict-title = Conflict { $index } of { $count }
-git-merge-edit-conflict = Edit Manually
-git-combined-title = Uncommitted Changes
-git-combined-select-file = Select a file in the diff first
-git-combined-no-text-change = No text changes
-git-combined-no-image-change = No image changes
-git-combined-comparing = Comparing…
-git-combined-empty = No uncommitted changes
+git-merge-review-result = Merge Sonucu
+git-rebase-hint = ↑↓ seç · { $alt }↑↓ taşı · P R E S F D eylem ata
+git-merge-conflict-title = Conflict { $index } / { $count }
+git-merge-edit-conflict = Elle Düzenle
+git-combined-title = Commit Edilmemiş Değişiklikler
+git-combined-select-file = Önce diff’te bir dosya seçin
+git-combined-no-text-change = Metin değişikliği yok
+git-combined-no-image-change = Görsel değişikliği yok
+git-combined-comparing = Karşılaştırılıyor…
+git-combined-empty = Commit edilmemiş değişiklik yok
 git-combined-files = { $count ->
-    [one] { $count } file
-   *[other] { $count } files
+    [one] { $count } dosya
+   *[other] { $count } dosya
 }
-git-combined-open-file = Open File
-git-combined-open-diff = Open in Diff Tab
-git-combined-previous = Previous Change
-git-combined-next = Next Change
-git-combined-collapse-files = Collapse All Files
-git-combined-expand-files = Expand All Files
-git-generate-prompt-failed = Cannot access the commit message prompt: { $error }
+git-combined-open-file = Dosyayı Aç
+git-combined-open-diff = Diff Sekmesinde Aç
+git-combined-previous = Önceki Değişiklik
+git-combined-next = Sonraki Değişiklik
+git-combined-collapse-files = Tüm Dosyaları Daralt
+git-combined-expand-files = Tüm Dosyaları Genişlet
+git-generate-prompt-failed = Commit mesajı istemine erişilemiyor: { $error }
 
-git-log-repositories-all = All repositories
-git-log-repositories-count = { $count } repositories
+git-log-repositories-all = Tüm depolar
+git-log-repositories-count = { $count } depo

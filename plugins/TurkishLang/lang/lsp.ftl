@@ -1,117 +1,117 @@
 ## Status bar. Items read “name · state”; the name is “Language server” until a server is found.
 
-lsp-idle = Language server · Not started
-lsp-idle-name = { $server } · Not started
-lsp-status-searching = Language server · Searching…
-lsp-status-missing = Language server · Not found
-lsp-unavailable-short = Language server · Unavailable
+lsp-idle = Dil sunucusu · Başlatılmadı
+lsp-idle-name = { $server } · Başlatılmadı
+lsp-status-searching = Dil sunucusu · Aranıyor…
+lsp-status-missing = Dil sunucusu · Bulunamadı
+lsp-unavailable-short = Dil sunucusu · Kullanılamıyor
 lsp-ready-more = { $server } +{ $count }
-lsp-starting = { $server } · Starting…
-lsp-stopping = { $server } · Stopping…
-lsp-progress = { $server } · Working…
-lsp-progress-percent = { $server } · { $percent }%
-lsp-failed = { $server } · Could not start
-lsp-elsewhere-short = { $server } · Another window
+lsp-starting = { $server } · Başlatılıyor…
+lsp-stopping = { $server } · Durduruluyor…
+lsp-progress = { $server } · Çalışıyor…
+lsp-progress-percent = { $server } · %{ $percent }
+lsp-failed = { $server } · Başlatılamadı
+lsp-elsewhere-short = { $server } · Başka pencere
 
 ## Status item tooltips and search results.
 
-lsp-searching = Finding a language server…
-lsp-missing = Language server not found
-lsp-project-selection-unknown = The project selected “{ $server }” in lsp.select, but it isn’t an available server for { $language }; using the default server instead
-lsp-large-file = Language servers don’t support large files
-lsp-unavailable = Language servers can’t be used with this document
+lsp-searching = Dil sunucusu aranıyor…
+lsp-missing = Dil sunucusu bulunamadı
+lsp-project-selection-unknown = Proje lsp.select içinde “{ $server }” sunucusunu seçti ancak bu, { $language } için kullanılabilir bir sunucu değil; yerine varsayılan sunucu kullanılıyor
+lsp-large-file = Dil sunucuları büyük dosyaları desteklemez
+lsp-unavailable = Dil sunucuları bu belgeyle kullanılamaz
 lsp-ready = { $server } · { $errors ->
-    [one] { $errors } error
-   *[other] { $errors } errors
+    [one] { $errors } hata
+   *[other] { $errors } hata
 }, { $warnings ->
-    [one] { $warnings } warning
-   *[other] { $warnings } warnings
+    [one] { $warnings } uyarı
+   *[other] { $warnings } uyarı
 }
 lsp-progress-title = { $server } · { $title }
-lsp-progress-title-percent = { $server } · { $title } · { $percent }%
-lsp-elsewhere = Language server features for this file are provided in another window
-lsp-origin-project = Using the language server from { $project }
+lsp-progress-title-percent = { $server } · { $title } · %{ $percent }
+lsp-elsewhere = Bu dosya için dil sunucusu özellikleri başka bir pencerede sağlanıyor
+lsp-origin-project = { $project } içindeki dil sunucusu kullanılıyor
 
 ## Status bar menu and problem list.
 
-lsp-menu = Language Server
-lsp-log = Show Server Log
-lsp-log-name = “{ $server }” Log
-lsp-problems = Show Problems
-lsp-no-problems = No problems reported by language servers
-lsp-problem-line = Line { $line }
+lsp-menu = Dil Sunucusu
+lsp-log = Sunucu Log’unu Göster
+lsp-log-name = “{ $server }” Log’u
+lsp-problems = Sorunları Göster
+lsp-no-problems = Dil sunucuları tarafından bildirilen sorun yok
+lsp-problem-line = Satır { $line }
 lsp-problems-hidden = { $count ->
-    [one] { $count } more problem not listed
-   *[other] { $count } more problems not listed
+    [one] { $count } sorun daha listelenmedi
+   *[other] { $count } sorun daha listelenmedi
 }
-lsp-revoke = Disable Language Server for This Project
-lsp-silence = Don’t Ask for This Project
+lsp-revoke = Bu Proje İçin Dil Sunucusunu Devre Dışı Bırak
+lsp-silence = Bu Proje İçin Sorma
 
 ## Enable prompt.
 
-lsp-offer = Enable “{ $server }” for “{ $project }”?
-lsp-offer-project-options = This project sets server options. Language servers may run code from this project.
-lsp-offer-trust = Language servers may run code from this project
-lsp-enable = Enable
+lsp-offer = “{ $project }” için “{ $server }” etkinleştirilsin mi?
+lsp-offer-project-options = Bu proje sunucu seçeneklerini ayarlar. Dil sunucuları bu projeden kod çalıştırabilir.
+lsp-offer-trust = Dil sunucuları bu projeden kod çalıştırabilir
+lsp-enable = Etkinleştir
 
 ## Server start failures and exits.
 
-lsp-exited = The language server exited
-lsp-command-empty = The language server command is empty
-lsp-command-relative = The language server command must be an absolute path or a program name
-lsp-command-invalid = Invalid language server command: { $error }
-lsp-command-not-found = No executable at “{ $command }” on this machine
-lsp-host-unavailable = Cannot query the language server’s host
-lsp-install-window-unavailable = Open an editor window on the selected host and try installing again.
-lsp-start-failed = Could not start “{ $server }”
-lsp-fell-back = “{ $from }” could not start: { $reason }. “{ $to }” is available instead
-lsp-typescript-no-tsserver = TypeScript 7 no longer includes the tsserver.js that “typescript-language-server” needs. Install typescript 7 in the project or globally to use its own language server (“tsc --lsp --stdio”), or install typescript 5.x or 6.x
-lsp-vue-typescript-missing = Vue script features need “typescript-language-server”; install it first
-lsp-vue-typescript-7 = Vue script features need “typescript-language-server” with typescript 5.x or 6.x. TypeScript 7’s language server can’t load the Vue plugin
-lsp-vue-plugin-missing = Couldn’t find “@vue/typescript-plugin”; reinstall “@vue/language-server”
+lsp-exited = Dil sunucusu sonlandı
+lsp-command-empty = Dil sunucusu komutu boş
+lsp-command-relative = Dil sunucusu komutu mutlak bir yol veya program adı olmalıdır
+lsp-command-invalid = Geçersiz dil sunucusu komutu: { $error }
+lsp-command-not-found = Bu makinede “{ $command }” konumunda çalıştırılabilir dosya yok
+lsp-host-unavailable = Dil sunucusunun ana bilgisayarı sorgulanamıyor
+lsp-install-window-unavailable = Seçili ana bilgisayarda bir editör penceresi açın ve kurulumu tekrar deneyin.
+lsp-start-failed = “{ $server }” başlatılamadı
+lsp-fell-back = “{ $from }” başlatılamadı: { $reason }. Yerine “{ $to }” kullanılabilir
+lsp-typescript-no-tsserver = TypeScript 7 artık “typescript-language-server” için gereken tsserver.js dosyasını içermiyor. Kendi dil sunucusunu (“tsc --lsp --stdio”) kullanmak için projeye veya genel olarak typescript 7 kurun ya da typescript 5.x veya 6.x kurun
+lsp-vue-typescript-missing = Vue betik özellikleri için “typescript-language-server” gerekir; önce onu kurun
+lsp-vue-typescript-7 = Vue betik özellikleri için typescript 5.x veya 6.x ile “typescript-language-server” gerekir. TypeScript 7’nin dil sunucusu Vue eklentisini yükleyemez
+lsp-vue-plugin-missing = “@vue/typescript-plugin” bulunamadı; “@vue/language-server” paketini yeniden kurun
 
 ## Command status on the settings page.
 
-lsp-cannot-run = Cannot run
-lsp-command-missing = Command not found
+lsp-cannot-run = Çalıştırılamıyor
+lsp-command-missing = Komut bulunamadı
 lsp-server-detail = { $path } · { $detail }
 
 ## Formatting, code actions, and renaming.
 
-lsp-format-failed = The language server could not format this text
-lsp-no-actions = No code actions available at this position
-lsp-quick-fix = Quick Fix
-lsp-diagnostic-copied = Copied the diagnostic
+lsp-format-failed = Dil sunucusu bu metni biçimlendiremedi
+lsp-no-actions = Bu konumda kullanılabilir kod eylemi yok
+lsp-quick-fix = Hızlı Düzeltme
+lsp-diagnostic-copied = Tanılama kopyalandı
 lsp-actions-refactor = Refactor
-lsp-actions-other = Other
-lsp-rename-hint = { common-key-enter } Rename · Esc Cancel
-lsp-renaming = Renaming…
-lsp-rename-unavailable = The language server can’t rename the symbol at this position
-lsp-edit-failed = Could not apply the edits from the language server
+lsp-actions-other = Diğer
+lsp-rename-hint = { common-key-enter } Yeniden Adlandır · Esc İptal
+lsp-renaming = Yeniden adlandırılıyor…
+lsp-rename-unavailable = Dil sunucusu bu konumdaki sembolü yeniden adlandıramıyor
+lsp-edit-failed = Dil sunucusundan gelen düzenlemeler uygulanamadı
 
-lsp-missing-local = Not found on this machine’s login PATH · { $servers }
-lsp-missing-wsl = Not found in WSL distribution “{ $distro }” · { $servers }
-lsp-missing-ssh = Not found on SSH host “{ $host }” · { $servers }
-lsp-status-crashed = { $server } · Stopped
-lsp-crashed = “{ $server }” stopped unexpectedly
-lsp-launch-error = Check the executable path and permission to run it.
-lsp-timeout-command = Server timed out. Run “{ $command }” in a terminal to check for a toolchain or version mismatch.
-lsp-timeout = Server timed out. Run the server’s version command in a terminal to check for a toolchain or version mismatch.
-lsp-invalid-capabilities = Invalid server capabilities. Try updating the server.
-lsp-protocol-error = Invalid language server response. Try updating the server.
-lsp-rejected = The server rejected the request. Check its settings and log.
-lsp-transport-error = Lost communication with the server. Check the log.
-lsp-exited-early = The server stopped before it was ready.
-lsp-exit-code = Exit code { $code }
-lsp-show-log = Show Log
-lsp-retry = Restart
+lsp-missing-local = Bu makinenin oturum açma PATH değişkeninde bulunamadı · { $servers }
+lsp-missing-wsl = “{ $distro }” WSL dağıtımında bulunamadı · { $servers }
+lsp-missing-ssh = “{ $host }” SSH ana bilgisayarında bulunamadı · { $servers }
+lsp-status-crashed = { $server } · Durduruldu
+lsp-crashed = “{ $server }” beklenmedik şekilde durdu
+lsp-launch-error = Çalıştırılabilir dosya yolunu ve çalıştırma iznini kontrol edin.
+lsp-timeout-command = Sunucu zaman aşımına uğradı. Araç zinciri veya sürüm uyuşmazlığını kontrol etmek için terminalde “{ $command }” komutunu çalıştırın.
+lsp-timeout = Sunucu zaman aşımına uğradı. Araç zinciri veya sürüm uyuşmazlığını kontrol etmek için terminalde sunucunun sürüm komutunu çalıştırın.
+lsp-invalid-capabilities = Geçersiz sunucu yetenekleri. Sunucuyu güncellemeyi deneyin.
+lsp-protocol-error = Geçersiz dil sunucusu yanıtı. Sunucuyu güncellemeyi deneyin.
+lsp-rejected = Sunucu isteği reddetti. Ayarlarını ve log’unu kontrol edin.
+lsp-transport-error = Sunucuyla iletişim kesildi. Log’u kontrol edin.
+lsp-exited-early = Sunucu hazır olmadan durdu.
+lsp-exit-code = Çıkış kodu { $code }
+lsp-show-log = Log’u Göster
+lsp-retry = Yeniden Başlat
 
 ## Language server installation.
 
-lsp-install = Install
-lsp-install-server = Install { $server }
-lsp-install-enable-terminal = Enable Terminal and install { $server }
-lsp-install-requires = Requires { $tool } to run “{ $command }”
-lsp-install-typescript-guide = For TypeScript 7, select “tsc --lsp --stdio”. For the legacy server, use TypeScript 5 or 6 in the project, then run “{ $command }”.
-lsp-install-path = The installer finished, but Winc could not find “{ $server }”. Check that its directory is on PATH.
-lsp-install-with-terminal = Enable Terminal and install
+lsp-install = Kur
+lsp-install-server = { $server } Kur
+lsp-install-enable-terminal = Terminali etkinleştir ve { $server } kur
+lsp-install-requires = “{ $command }” komutunu çalıştırmak için { $tool } gerekir
+lsp-install-typescript-guide = TypeScript 7 için “tsc --lsp --stdio” seçin. Eski sunucu için projede TypeScript 5 veya 6 kullanın, ardından “{ $command }” komutunu çalıştırın.
+lsp-install-path = Kurulum tamamlandı ancak Winc “{ $server }” sunucusunu bulamadı. Dizininin PATH üzerinde olduğunu kontrol edin.
+lsp-install-with-terminal = Terminali etkinleştir ve kur

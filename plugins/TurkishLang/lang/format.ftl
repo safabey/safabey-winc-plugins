@@ -1,197 +1,197 @@
 ## Task names.
 
-format-task-format = Format
-format-task-fix = Fix
-format-cancelled = Cancelled
+format-task-format = Biçimlendir
+format-task-fix = Düzelt
+format-cancelled = İptal Edildi
 
 ## Formatter rows in Settings.
 
-format-tool-custom = Custom
-format-tool-from-project = Specified by project settings (.winc/config.json)
-format-tool-auto = Auto
-format-tool-auto-reason = Auto · based on { $reason }
-format-tool-auto-installed = Auto · installed
+format-tool-custom = Özel
+format-tool-from-project = Proje ayarlarıyla belirtildi (.winc/config.json)
+format-tool-auto = Otomatik
+format-tool-auto-reason = Otomatik · { $reason } temel alınarak
+format-tool-auto-installed = Otomatik · kurulu
 format-tool-auto-with-reason = { $name } ({ $reason })
-format-tool-unset = Not Set
-format-tool-off = Disabled
-format-tool-off-project = Disabled by the project settings
+format-tool-unset = Ayarlanmadı
+format-tool-off = Devre Dışı
+format-tool-off-project = Proje ayarlarıyla devre dışı bırakıldı.
 format-tool-off-detail = { $task ->
-        [fix] No fixer runs for this language; choose a tool to enable it again
-       *[other] No formatter runs for this language; choose a tool to enable it again
+        [fix] Bu dil için hiçbir düzeltici çalışmıyor; yeniden etkinleştirmek için bir araç seçin.
+       *[other] Bu dil için hiçbir biçimlendirici çalışmıyor; yeniden etkinleştirmek için bir araç seçin.
     }
-format-tool-fix-unset = The project has no fixer configured; choose a tool to use
-format-tool-no-auto = No tool is chosen automatically; choose a tool to use
-format-tool-no-preset = No preset tools; choose “Custom Command…”
-format-tool-searching = Looking for available tools…
-format-tool-status-unknown = Installation status unknown
-format-tool-not-installed = Not installed
-format-tool-not-installed-names = { $names } not installed
+format-tool-fix-unset = Projede yapılandırılmış bir düzeltici yok; kullanmak için bir araç seçin.
+format-tool-no-auto = Otomatik olarak seçilen bir araç yok; kullanmak için bir araç seçin.
+format-tool-no-preset = Hazır ayar aracı yok; “Özel Komut…” seçeneğini seçin.
+format-tool-searching = Kullanılabilir araçlar aranıyor…
+format-tool-status-unknown = Kurulum durumu bilinmiyor.
+format-tool-not-installed = Kurulu değil
+format-tool-not-installed-names = { $names } kurulu değil
 format-tool-list-comma = { ", " }
-format-tool-list-separator = { " or " }
-format-tool-reads-disk = This command reads the file on disk, without unsaved changes
-format-tool-not-found = “{ $tool }” not found
-format-install-link = How to Install…
-format-tool-custom-command = Custom Command…
-format-tool-remove = Remove
-format-tool-disable = Disable
+format-tool-list-separator = { " veya " }
+format-tool-reads-disk = Bu komut, kaydedilmemiş değişiklikler olmadan diskteki dosyayı okur.
+format-tool-not-found = “{ $tool }” bulunamadı
+format-install-link = Nasıl Kurulur…
+format-tool-custom-command = Özel Komut…
+format-tool-remove = Kaldır
+format-tool-disable = Devre Dışı Bırak
 
 ## Confirmation before running.
 
-format-approval-on-save-what = the project’s “{ $task ->
-        [fix] Fix
-       *[other] Format
-    } on Save” setting
-format-approval-on-save-detail = This project’s .winc/config.json asks to { $task ->
-        [fix] fix problems
-       *[other] format files
-    } before every save. The { $task ->
-        [fix] fixer
-       *[other] formatter
-    } reads and runs the project’s configuration, so allow it only if you trust this project.
-format-approval-project-command = the { $task ->
-        [fix] fix
-       *[other] format
-    } command in project settings
-format-approval-project-command-detail = Command from .winc/config.json: { $command }
-format-approval-project-tool = “{ $tool }” in the project
-format-approval-project-tool-detail = { $path } is provided by this project. Run it only if you trust this project.
-format-approval-allow-question = Allow { $what }?
-format-approval-run-question = Allow { $what } to run?
-format-approval-allow = Allow
-format-approval-run = Run
-format-approval-use-system = Use Installed Version
-format-approval-deny = Don’t Allow
-format-approval-declined = You chose not to run { $what }
-format-approval-needed = Confirm whether { $what } may run first
+format-approval-on-save-what = projenin “Kaydederken { $task ->
+        [fix] Düzelt
+       *[other] Biçimlendir
+    }” ayarı
+format-approval-on-save-detail = Bu projenin .winc/config.json dosyası, her kayıttan önce { $task ->
+        [fix] sorunların düzeltilmesini
+       *[other] dosyaların biçimlendirilmesini
+    } istiyor. { $task ->
+        [fix] Düzeltici
+       *[other] Biçimlendirici
+    } projenin yapılandırmasını okur ve çalıştırır; bu yüzden yalnızca bu projeye güveniyorsanız izin verin.
+format-approval-project-command = proje ayarlarındaki { $task ->
+        [fix] düzeltme
+       *[other] biçimlendirme
+    } komutu
+format-approval-project-command-detail = .winc/config.json içindeki komut: { $command }
+format-approval-project-tool = projedeki “{ $tool }”
+format-approval-project-tool-detail = { $path } bu proje tarafından sağlanıyor. Yalnızca bu projeye güveniyorsanız çalıştırın.
+format-approval-allow-question = { $what } için izin verilsin mi?
+format-approval-run-question = { $what } çalıştırılsın mı?
+format-approval-allow = İzin Ver
+format-approval-run = Çalıştır
+format-approval-use-system = Kurulu Sürümü Kullan
+format-approval-deny = İzin Verme
+format-approval-declined = { $what } çalıştırılmamasına karar verdiniz
+format-approval-needed = Önce { $what } öğesinin çalıştırılıp çalıştırılamayacağını onaylayın
 
 ## Formatting results.
 
-format-unsaved-no-language = The file isn’t saved, so its language is unknown; choose a language in the status bar
-format-unsaved-reads-disk = The file isn’t saved; the { $language } { $task ->
-        [fix] fix
-       *[other] format
-    } command needs to read the file on disk
-format-save-note = { $task ->
-        [fix] fixed
-       *[other] formatted
-    } { $count ->
-        [one] { $count } line
-       *[other] { $count } lines
-    } with { $tool }
-format-save-step-failed = didn’t { $task ->
-        [fix] fix
-       *[other] format
+format-unsaved-no-language = Dosya kaydedilmediği için dili bilinmiyor; durum çubuğundan bir dil seçin
+format-unsaved-reads-disk = Dosya kaydedilmedi; { $language } { $task ->
+        [fix] düzeltme
+       *[other] biçimlendirme
+    } komutunun diskteki dosyayı okuması gerekiyor
+format-save-note = { $tool } ile { $count ->
+        [one] { $count } satır
+       *[other] { $count } satır
+    } { $task ->
+        [fix] düzeltildi
+       *[other] biçimlendirildi
+    }
+format-save-step-failed = { $task ->
+        [fix] düzeltilemedi
+       *[other] biçimlendirilemedi
     }: { $error }
-format-saved-with-notes = Saved { $name }; { $notes }
+format-saved-with-notes = { $name } kaydedildi; { $notes }
 format-note-separator = { "; " }
-format-clean = Already formatted; no changes needed
-format-clean-selection = Selection already formatted; no changes needed
-format-clean-named = “{ $name }” is already formatted; no changes needed
-format-fix-clean = No problems to fix
-format-fix-clean-named = “{ $name }” has no problems to fix
-format-modified-during = The file changed while { $task ->
-        [fix] fixing
-       *[other] formatting
-    }; the result wasn’t applied
-format-modified-during-named = “{ $name }” changed while { $task ->
-        [fix] fixing
-       *[other] formatting
-    }; the result wasn’t applied
-format-applied = { $task ->
-        [fix] Fixed
-       *[other] Formatted
-    } with { $tool }; changed { $count ->
-        [one] { $count } line
-       *[other] { $count } lines
-    }
-format-applied-selection = { $task ->
-        [fix] Fixed
-       *[other] Formatted
-    } the selection with { $tool }; changed { $count ->
-        [one] { $count } line
-       *[other] { $count } lines
-    }
-format-applied-named = { $task ->
-        [fix] Fixed
-       *[other] Formatted
-    } “{ $name }” with { $tool }; changed { $count ->
-        [one] { $count } line
-       *[other] { $count } lines
-    }
-format-failed = Couldn’t { $task ->
-        [fix] fix
-       *[other] format
+format-clean = Zaten biçimlendirilmiş; değişiklik gerekmiyor
+format-clean-selection = Seçim zaten biçimlendirilmiş; değişiklik gerekmiyor
+format-clean-named = “{ $name }” zaten biçimlendirilmiş; değişiklik gerekmiyor
+format-fix-clean = Düzeltilecek sorun yok
+format-fix-clean-named = “{ $name }” içinde düzeltilecek sorun yok
+format-modified-during = { $task ->
+        [fix] Düzeltme
+       *[other] Biçimlendirme
+    } sırasında dosya değişti; sonuç uygulanmadı
+format-modified-during-named = { $task ->
+        [fix] Düzeltme
+       *[other] Biçimlendirme
+    } sırasında “{ $name }” değişti; sonuç uygulanmadı
+format-applied = { $tool } ile { $task ->
+        [fix] düzeltildi
+       *[other] biçimlendirildi
+    }; { $count ->
+        [one] { $count } satır
+       *[other] { $count } satır
+    } değişti
+format-applied-selection = Seçim { $tool } ile { $task ->
+        [fix] düzeltildi
+       *[other] biçimlendirildi
+    }; { $count ->
+        [one] { $count } satır
+       *[other] { $count } satır
+    } değişti
+format-applied-named = “{ $name }” { $tool } ile { $task ->
+        [fix] düzeltildi
+       *[other] biçimlendirildi
+    }; { $count ->
+        [one] { $count } satır
+       *[other] { $count } satır
+    } değişti
+format-failed = { $task ->
+        [fix] Düzeltilemedi
+       *[other] Biçimlendirilemedi
     }: { $error }
-format-failed-named = Couldn’t { $task ->
-        [fix] fix
-       *[other] format
-    } “{ $name }”: { $error }
+format-failed-named = “{ $name }” { $task ->
+        [fix] düzeltilemedi
+       *[other] biçimlendirilemedi
+    }: { $error }
 
 ## Errors while running tools.
 
-format-unknown-language = Couldn’t recognize the file’s language
-format-no-fixer-configured = The project has no { $language } fixer configured ({ $names }); you can specify one in Settings
-format-no-auto-tool = { $language } has no { $task ->
-        [fix] fixer
-       *[other] formatter
-    } that can be used automatically; specify a command in Settings
-format-tool-turned-off = { $task ->
-        [fix] Fixing
-       *[other] Formatting
-    } is disabled for { $language } in Settings
-format-command-empty = The command is empty
-format-command-unclosed-single-quote = Unclosed single quote in the command
-format-command-unclosed-double-quote = Unclosed double quote in the command
-format-no-formatter-installed = No { $language } formatter installed ({ $names })
-format-no-range = “{ $tool }” can’t format a selection
-format-range-reads-file = “{ $tool }” works on the whole file and can’t format a selection
-format-preset-tool-not-found = The project uses { $preset } ({ $reason }), but “{ $tool }” wasn’t found
-format-no-permission = “{ $tool }” isn’t executable
-format-spawn-failed = “{ $tool }” failed to start ({ $error })
-format-timeout = “{ $tool }” didn’t finish within { $count ->
-        [one] { $count } second
-       *[other] { $count } seconds
-    }. Newly installed tools can be slow the first time; try again
-format-output-too-large = Output from “{ $tool }” exceeds { $size } MB
-format-exit-code = exit code { $code }
-format-killed-by-signal = terminated by a signal
-format-transcript-note = (Working directory: the file’s folder; { $status })
-format-tool-error = “{ $tool }” failed (exit code { $code })
-format-tool-exited = “{ $tool }” quit unexpectedly
-format-no-output = “{ $tool }” returned no output
-format-tool-edited-file = “{ $tool }” modified the file on disk; use { "{temp-file}" } instead of { "{file}" } in the command
-format-temp-file-local-only = The command for “{ $tool }” uses { "{temp-file}" }, which works only for local files
-format-temp-file-failed = Couldn’t use a temporary file: { $error }
-format-output-not-utf8 = Output from “{ $tool }” isn’t UTF-8 text
-format-eslint-unreadable = Couldn’t read the result from “{ $tool }”
-format-eslint-parse-error = Parsing error
+format-unknown-language = Dosyanın dili tanınamadı
+format-no-fixer-configured = Projede yapılandırılmış { $language } düzelticisi yok ({ $names }); Ayarlar’dan belirtebilirsiniz
+format-no-auto-tool = { $language } için otomatik kullanılabilecek bir { $task ->
+        [fix] düzeltici
+       *[other] biçimlendirici
+    } yok; Ayarlar’dan bir komut belirtin
+format-tool-turned-off = Ayarlar’da { $language } için { $task ->
+        [fix] düzeltme
+       *[other] biçimlendirme
+    } devre dışı
+format-command-empty = Komut boş
+format-command-unclosed-single-quote = Komutta kapatılmamış tek tırnak var.
+format-command-unclosed-double-quote = Komutta kapatılmamış çift tırnak var.
+format-no-formatter-installed = Kurulu { $language } biçimlendiricisi yok ({ $names })
+format-no-range = “{ $tool }” bir seçimi biçimlendiremez.
+format-range-reads-file = “{ $tool }” dosyanın tamamı üzerinde çalışır ve bir seçimi biçimlendiremez.
+format-preset-tool-not-found = Proje { $preset } ({ $reason }) kullanıyor ancak “{ $tool }” bulunamadı.
+format-no-permission = “{ $tool }” çalıştırılabilir değil
+format-spawn-failed = “{ $tool }” başlatılamadı ({ $error })
+format-timeout = “{ $tool }” { $count ->
+        [one] { $count } saniye
+       *[other] { $count } saniye
+    } içinde tamamlanmadı. Yeni kurulan araçlar ilk seferde yavaş olabilir; tekrar deneyin...
+format-output-too-large = “{ $tool }” çıktısı { $size } MB sınırını aşıyor!
+format-exit-code = çıkış kodu { $code }
+format-killed-by-signal = bir sinyalle sonlandırıldı.
+format-transcript-note = (Çalışma dizini: dosyanın klasörü; { $status })
+format-tool-error = “{ $tool }” başarısız oldu (çıkış kodu { $code })
+format-tool-exited = “{ $tool }” beklenmedik şekilde sonlandı!
+format-no-output = “{ $tool }” hiç çıktı döndürmedi.
+format-tool-edited-file = “{ $tool }” diskteki dosyayı değiştirdi; komutta { "{file}" } yerine { "{temp-file}" } kullanın.
+format-temp-file-local-only = “{ $tool }” komutu yalnızca yerel dosyalarda çalışan { "{temp-file}" } yer tutucusunu kullanıyor.
+format-temp-file-failed = Geçici dosya kullanılamadı: { $error }
+format-output-not-utf8 = “{ $tool }” çıktısı UTF-8 metin değil!
+format-eslint-unreadable = “{ $tool }” sonucu okunamadı.
+format-eslint-parse-error = Ayrıştırma hatası!
 format-eslint-fatal = { $message } ({ $line }:{ $column })
 format-error-position = { " " }({ $line }:{ $column })
-format-file-too-large = The file is too large
-format-json-syntax-error = Invalid JSON at line { $line }, column { $column }
-format-json-depth-limit = JSON nesting is too deep
-format-json-builtin = built-in JSON
+format-file-too-large = Dosya çok büyük!
+format-json-syntax-error = { $line }. satır, { $column }. sütunda geçersiz JSON.
+format-json-depth-limit = JSON iç içe geçme düzeyi çok derin!
+format-json-builtin = yerleşik JSON
 
 ## Installation guide.
 
-format-install-title = Install Formatter
-format-install-not-found-one = “{ $tool }” wasn’t found.
-format-install-not-found-many = No formatter found. Install any of the following; Winc uses the first one installed: { $tools }.
+format-install-title = Biçimlendirici Kur
+format-install-not-found-one = “{ $tool }” bulunamadı.
+format-install-not-found-many = Biçimlendirici bulunamadı. Aşağıdakilerden herhangi birini kurun; Winc kurulu olan ilk aracı kullanır: { $tools }.
 format-install-quoted = “{ $name }”
 format-install-list-separator = { ", " }
 format-install-intro =
-    Winc has no built-in formatters or fixers; it uses tools installed
-    on your system or in the project. After installing, just try again;
-    there’s no need to restart Winc.
-format-install-run-any = Run any of these commands in Terminal (install the package manager first):
-format-install-run-here = Run in Terminal (available on this computer):
-format-install-other = Other ways:
-format-install-docs = Documentation: { $url }
-format-install-project-declared = The project’s package.json already declares this dependency; install the project’s dependencies:
-format-install-add-to-project = Add it as a dev dependency of the project (same version as your team):
-format-install-note-rustfmt = rustfmt comes with the Rust toolchain; if it’s missing, install it with rustup.
-format-install-note-gofmt = gofmt comes with Go.
-format-install-note-eslint = ESLint is usually installed in the project; this command installs ESLint and creates a configuration file.
-format-install-note-clang-format = Xcode and the Command Line Developer Tools on macOS include clang-format.
-format-install-note-swift-format = Xcode 16 or later and the Command Line Developer Tools include swift-format.
-format-install-note-xmllint = xmllint comes preinstalled on macOS.
+    Winc yerleşik biçimlendirici veya düzeltici içermez; sisteminizde veya
+    projede kurulu araçları kullanır. Kurulumdan sonra tekrar deneyin;
+    Winc’i yeniden başlatmanız gerekmez.
+format-install-run-any = Terminal’de şu komutlardan herhangi birini çalıştırın (önce paket yöneticisini kurun):
+format-install-run-here = Terminal’de çalıştırın (bu bilgisayarda kullanılabilir):
+format-install-other = Diğer yollar:
+format-install-docs = Belgelendirme: { $url }
+format-install-project-declared = Projenin package.json dosyası bu bağımlılığı zaten bildiriyor; proje bağımlılıklarını kurun:
+format-install-add-to-project = Projeye geliştirme bağımlılığı olarak ekleyin (ekibinizle aynı sürüm):
+format-install-note-rustfmt = rustfmt, Rust araç zinciriyle birlikte gelir; eksikse rustup ile kurun.
+format-install-note-gofmt = gofmt, Go ile birlikte gelir.
+format-install-note-eslint = ESLint genellikle projede kurulu olur; bu komut ESLint’i kurar ve bir yapılandırma dosyası oluşturur.
+format-install-note-clang-format = macOS’taki Xcode ve Command Line Developer Tools, clang-format içerir.
+format-install-note-swift-format = Xcode 16 veya üzeri ve Command Line Developer Tools, swift-format içerir.
+format-install-note-xmllint = xmllint, macOS’ta önceden kurulu gelir.

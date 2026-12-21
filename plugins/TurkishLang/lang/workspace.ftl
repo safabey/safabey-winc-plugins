@@ -1,698 +1,698 @@
 ## Common
 
-workspace-open-folder-first = Open a folder first
-workspace-no-open-file = No file is open
-workspace-file-outside-folders = The current file isn’t in the open folders
+workspace-open-folder-first = Önce bir klasör açın
+workspace-no-open-file = Açık dosya yok
+workspace-file-outside-folders = Geçerli dosya açık klasörlerin içinde değil
 workspace-list-separator = { ", " }
 workspace-quoted-name = “{ $name }”
 
 ## File tree and sidebar
 
-workspace-tree-expand-limit = Too many folders. Only the first { $count } were expanded.
-workspace-tree-invalid-name = Invalid name
-workspace-tree-name-taken = An item with this name already exists
-workspace-tree-cannot-rename = This item can’t be renamed
-workspace-tree-cannot-move = This item can’t be moved
-workspace-tree-move-into-itself = Can’t move an item into itself
-workspace-tree-name-taken-in = “{ $folder }” already contains an item with this name
-workspace-tree-target-outside = The destination isn’t in the current folder
-workspace-tree-copy-into-itself = Can’t copy an item into itself
-workspace-tree-cannot-copy = This item can’t be copied
-workspace-tree-tool-new-file = New file
-workspace-tree-tool-new-folder = New folder
-workspace-tree-tool-refresh = Refresh
-workspace-reloaded-from-disk = Reloaded from disk
-workspace-tree-tool-collapse-all = Collapse all folders
-workspace-tree-tool-locate = Reveal active file
-workspace-sidebar-files = Files
-workspace-sidebar-search = Search
-workspace-outline-title = Outline
-workspace-aux-move-bottom = Move to Bottom Panel
-workspace-aux-move-right = Move to Right Panel
-workspace-aux-show-bottom = Show Bottom Panel
-workspace-aux-hide-bottom = Hide Bottom Panel
-workspace-aux-show-right = Show Right Panel
-workspace-aux-hide-right = Hide Right Panel
-workspace-outline-move-sidebar = Return Below File Tree
-workspace-outline-tool-expand-all = Expand All
-workspace-outline-tool-collapse-all = Collapse All
-workspace-outline-off = The outline is turned off in Settings
-workspace-outline-no-file = Open a file to see its outline
-workspace-outline-unsupported = The current tab has no outline
-workspace-outline-too-large = The file is too large to show an outline
-workspace-outline-reading = Reading the table of contents…
-workspace-outline-no-bookmarks = This PDF has no bookmarks
-workspace-outline-no-contents = This book has no table of contents
-workspace-outline-no-symbols = No symbols found in this file
+workspace-tree-expand-limit = Çok fazla klasör var. Yalnızca ilk { $count } klasör genişletildi.
+workspace-tree-invalid-name = Geçersiz ad
+workspace-tree-name-taken = Bu ada sahip bir öğe zaten var
+workspace-tree-cannot-rename = Bu öğe yeniden adlandırılamaz
+workspace-tree-cannot-move = Bu öğe taşınamaz
+workspace-tree-move-into-itself = Bir öğe kendi içine taşınamaz
+workspace-tree-name-taken-in = “{ $folder }” zaten bu ada sahip bir öğe içeriyor
+workspace-tree-target-outside = Hedef geçerli klasörün içinde değil
+workspace-tree-copy-into-itself = Bir öğe kendi içine kopyalanamaz
+workspace-tree-cannot-copy = Bu öğe kopyalanamaz
+workspace-tree-tool-new-file = Yeni dosya
+workspace-tree-tool-new-folder = Yeni klasör
+workspace-tree-tool-refresh = Yenile
+workspace-reloaded-from-disk = Diskten yeniden yüklendi
+workspace-tree-tool-collapse-all = Tüm klasörleri daralt
+workspace-tree-tool-locate = Etkin dosyayı göster
+workspace-sidebar-files = Dosyalar
+workspace-sidebar-search = Ara
+workspace-outline-title = Ana Hat
+workspace-aux-move-bottom = Alt Panele Taşı
+workspace-aux-move-right = Sağ Panele Taşı
+workspace-aux-show-bottom = Alt Paneli Göster
+workspace-aux-hide-bottom = Alt Paneli Gizle
+workspace-aux-show-right = Sağ Paneli Göster
+workspace-aux-hide-right = Sağ Paneli Gizle
+workspace-outline-move-sidebar = Dosya Ağacının Altına Döndür
+workspace-outline-tool-expand-all = Tümünü Genişlet
+workspace-outline-tool-collapse-all = Tümünü Daralt
+workspace-outline-off = Ana hat Ayarlar’da kapalı
+workspace-outline-no-file = Ana hattını görmek için bir dosya açın
+workspace-outline-unsupported = Geçerli sekmenin ana hattı yok
+workspace-outline-too-large = Dosya ana hat göstermek için çok büyük
+workspace-outline-reading = İçindekiler okunuyor…
+workspace-outline-no-bookmarks = Bu PDF’te yer imi yok
+workspace-outline-no-contents = Bu kitapta içindekiler tablosu yok
+workspace-outline-no-symbols = Bu dosyada sembol bulunamadı
 workspace-sidebar-commit = Commit
-workspace-sidebar-no-folder = No Folder Open
-workspace-tree-open-hint-key = { $key } to open a file or folder
-workspace-tree-open-hint = Open a file or folder
-workspace-tree-open-folder-hint-key = { $key } to open a folder
-workspace-tree-open-folder-hint = Open a folder
-workspace-tree-empty = This folder is empty
-workspace-tree-empty-hint = Double-click here to create a file
-workspace-tree-filter-placeholder = Filter by name
-workspace-tree-filter = Filter the tree by name
-workspace-tree-filter-capped = Too many matches; opened the folders of the first { $count }
-workspace-tree-visual = Visual selection
-workspace-tree-no-match = No matching files
-workspace-tree-no-match-hint = Ignored files are searched only in expanded folders
-workspace-tree-rename-placeholder = New name
-workspace-tree-create-placeholder = Name (use / to create subfolders)
-workspace-tree-copy-failed = Couldn’t copy “{ $name }”: { $error }
-workspace-tree-copying-file = Copying “{ $name }”… { $done } of { $total }
-workspace-tree-copying-folder = Copying “{ $name }”… { $done } copied
-workspace-tree-copy-canceled = Copy canceled
-workspace-download-done-one = Downloaded “{ $name }”
-workspace-download-done-many = Downloaded { $count } items
-workspace-download-failed = Couldn’t download “{ $name }”: { $error }
-workspace-download-skipped = { $downloaded }, skipping { $count ->
-        [one] { $count } item
-       *[other] { $count } items
-    } that can’t be downloaded: { $paths }
-workspace-download-failed-skipped = { $failed }. Skipped before the error: { $paths }
+workspace-sidebar-no-folder = Açık Klasör Yok
+workspace-tree-open-hint-key = Dosya veya klasör açmak için { $key }
+workspace-tree-open-hint = Bir dosya veya klasör açın
+workspace-tree-open-folder-hint-key = Klasör açmak için { $key }
+workspace-tree-open-folder-hint = Bir klasör açın
+workspace-tree-empty = Bu klasör boş
+workspace-tree-empty-hint = Dosya oluşturmak için buraya çift tıklayın
+workspace-tree-filter-placeholder = Ada göre filtrele
+workspace-tree-filter = Ağacı ada göre filtrele
+workspace-tree-filter-capped = Çok fazla eşleşme; ilk { $count } eşleşmenin klasörleri açıldı
+workspace-tree-visual = Görsel seçim
+workspace-tree-no-match = Eşleşen dosya yok
+workspace-tree-no-match-hint = Yok sayılan dosyalar yalnızca genişletilmiş klasörlerde aranır
+workspace-tree-rename-placeholder = Yeni ad
+workspace-tree-create-placeholder = Ad (alt klasör oluşturmak için / kullanın)
+workspace-tree-copy-failed = “{ $name }” kopyalanamadı: { $error }
+workspace-tree-copying-file = “{ $name }” kopyalanıyor… { $done } / { $total }
+workspace-tree-copying-folder = “{ $name }” kopyalanıyor… { $done } kopyalandı
+workspace-tree-copy-canceled = Kopyalama iptal edildi
+workspace-download-done-one = “{ $name }” indirildi
+workspace-download-done-many = { $count } öğe indirildi
+workspace-download-failed = “{ $name }” indirilemedi: { $error }
+workspace-download-skipped = { $downloaded }; indirilemeyen { $count ->
+        [one] { $count } öğe
+       *[other] { $count } öğe
+    } atlandı: { $paths }
+workspace-download-failed-skipped = { $failed }. Hatadan önce atlananlar: { $paths }
 workspace-download-skipped-item = { $name } ({ $reason })
-workspace-download-skipped-more = { $paths } and { $rest } more
-workspace-download-file = Downloading “{ $name }”… { $done } of { $total }
-workspace-download-folder = Downloading “{ $name }”… { $done } downloaded
-workspace-download-canceled = Download canceled
-workspace-tree-move-confirm-one = Move “{ $name }” to “{ $folder }”?
+workspace-download-skipped-more = { $paths } ve { $rest } tane daha
+workspace-download-file = “{ $name }” indiriliyor… { $done } / { $total }
+workspace-download-folder = “{ $name }” indiriliyor… { $done } indirildi
+workspace-download-canceled = İndirme iptal edildi
+workspace-tree-move-confirm-one = “{ $name }” öğesi “{ $folder }” klasörüne taşınsın mı?
 workspace-tree-move-confirm-many = { $count ->
-        [one] Move { $count } item to “{ $folder }”?
-       *[other] Move { $count } items to “{ $folder }”?
+        [one] { $count } öğe “{ $folder }” klasörüne taşınsın mı?
+       *[other] { $count } öğe “{ $folder }” klasörüne taşınsın mı?
     }
-workspace-tree-move = Move
-workspace-tree-dont-ask = Don’t ask again
-workspace-tree-move-failed = Couldn’t move “{ $name }”: { $error }
+workspace-tree-move = Taşı
+workspace-tree-dont-ask = Bir daha sorma
+workspace-tree-move-failed = “{ $name }” taşınamadı: { $error }
 workspace-tree-drag-items = { $count ->
-        [one] { $count } item
-       *[other] { $count } items
+        [one] { $count } öğe
+       *[other] { $count } öğe
     }
-workspace-tree-drag-copy = Copy { $name }
+workspace-tree-drag-copy = { $name } Kopyala
 
 ## Open folder
 
-workspace-open-folder-where = Where do you want to open “{ $name }”?
-workspace-open-folder-where-detail = Opening it in this window closes “{ $current }” and its tabs and terminals.
-workspace-open-folder-this-window = This Window
-workspace-open-folder-new-window = New Window
-workspace-open-folder-attach = Add to This Project
+workspace-open-folder-where = “{ $name }” nerede açılsın?
+workspace-open-folder-where-detail = Bu pencerede açmak “{ $current }” klasörünü, sekmelerini ve terminallerini kapatır.
+workspace-open-folder-this-window = Bu Pencere
+workspace-open-folder-new-window = Yeni Pencere
+workspace-open-folder-attach = Bu Projeye Ekle
 workspace-move-untitled = { $count ->
-        [one] Do you want to move the untitled document into “{ $name }”?
-       *[other] Do you want to move the { $count } untitled documents into “{ $name }”?
+        [one] Adsız belge “{ $name }” içine taşınsın mı?
+       *[other] { $count } adsız belge “{ $name }” içine taşınsın mı?
     }
-workspace-move-untitled-detail = If you don’t move them, “{ $name }” opens in a new window and they stay in this window.
-workspace-move-untitled-move = Move
+workspace-move-untitled-detail = Taşımazsanız “{ $name }” yeni bir pencerede açılır ve bu pencerede kalırlar.
+workspace-move-untitled-move = Taşı
 
 ## Start page
 
-workspace-start-settings = Settings
-workspace-start-new-file = New File
-workspace-start-open = Open File or Folder
-workspace-start-open-file = Open File
-workspace-start-open-folder = Open Folder
-workspace-start-clone = Clone Repository
-workspace-start-version = Version { $version }
-workspace-start-module-remote = SSH Remote
-workspace-start-theme = Theme
-workspace-start-setup-intro = Your personal workspace starts here.
-workspace-start-setup-done = Done
-workspace-start-setup-next = Continue
-workspace-start-setup-back = Back
-workspace-start-keymap-title = Shortcuts
-workspace-start-keymap-intro = Choose a keymap, or import your shortcuts from another editor
-workspace-start-keymap-import = Import from an editor on this computer
-workspace-start-keymap-default = Default
-workspace-start-section-start = Start
-workspace-start-section-recent = Recent
+workspace-start-settings = Ayarlar
+workspace-start-new-file = Yeni Dosya
+workspace-start-open = Dosya veya Klasör Aç
+workspace-start-open-file = Dosya Aç
+workspace-start-open-folder = Klasör Aç
+workspace-start-clone = Depoyu Clone Et
+workspace-start-version = Sürüm { $version }
+workspace-start-module-remote = SSH Uzak Bağlantı
+workspace-start-theme = Tema
+workspace-start-setup-intro = Kişisel çalışma alanınız burada başlıyor.
+workspace-start-setup-done = Bitti
+workspace-start-setup-next = Devam Et
+workspace-start-setup-back = Geri
+workspace-start-keymap-title = Kısayollar
+workspace-start-keymap-intro = Bir tuş eşlemesi seçin veya kısayollarınızı başka bir editörden içe aktarın
+workspace-start-keymap-import = Bu bilgisayardaki bir editörden içe aktar
+workspace-start-keymap-default = Varsayılan
+workspace-start-section-start = Başlangıç
+workspace-start-section-recent = Son Kullanılanlar
 
 ## Global search
 
-workspace-search-placeholder = Search
-workspace-search-replace-placeholder = Replace
-workspace-search-include = Include
-workspace-search-include-example = e.g. src, *.rs
-workspace-search-exclude = Exclude
-workspace-search-include-ignored = Search Ignored Files (excluded by .gitignore and similar rules)
-workspace-search-open-only = Search Only in Open Files
-workspace-search-mask-apply = Apply file mask
-workspace-search-mask-pause = Pause file mask
-workspace-search-exclude-example = e.g. *.min.js, docs
-workspace-search-searching = Searching…
-workspace-search-scope-project = In Project
-workspace-search-scope-directory = Directory
-workspace-search-scope-file = Current File
-workspace-search-dock-bottom = Show in Bottom Panel
-workspace-search-dock-right = Show in Right Panel
-workspace-search-dock-tab = Search
-workspace-search-empty = Type to find in files
-workspace-search-no-folder = Open a folder to search all of its files
-workspace-search-hint-select = Select
-workspace-search-hint-open = Open
-workspace-search-summary = { $total ->
-        [one] { $total }{ $more } result
-       *[other] { $total }{ $more } results
-    } in { $files ->
-        [one] { $files } file
-       *[other] { $files } files
+workspace-search-placeholder = Ara
+workspace-search-replace-placeholder = Değiştir
+workspace-search-include = Dahil Et
+workspace-search-include-example = örn. src, *.rs
+workspace-search-exclude = Hariç Tut
+workspace-search-include-ignored = Yok Sayılan Dosyaları Ara (.gitignore ve benzeri kurallarla hariç tutulanlar)
+workspace-search-open-only = Yalnızca Açık Dosyalarda Ara
+workspace-search-mask-apply = Dosya maskesini uygula
+workspace-search-mask-pause = Dosya maskesini duraklat
+workspace-search-exclude-example = örn. *.min.js, docs
+workspace-search-searching = Aranıyor…
+workspace-search-scope-project = Projede
+workspace-search-scope-directory = Dizin
+workspace-search-scope-file = Geçerli Dosya
+workspace-search-dock-bottom = Alt Panelde Göster
+workspace-search-dock-right = Sağ Panelde Göster
+workspace-search-dock-tab = Ara
+workspace-search-empty = Dosyalarda bulmak için yazın
+workspace-search-no-folder = Tüm dosyalarında aramak için bir klasör açın
+workspace-search-hint-select = Seç
+workspace-search-hint-open = Aç
+workspace-search-summary = { $files ->
+        [one] { $files } dosyada
+       *[other] { $files } dosyada
+    } { $total ->
+        [one] { $total }{ $more } sonuç
+       *[other] { $total }{ $more } sonuç
     }
-workspace-search-summary-searching = { $total ->
-        [one] { $total }{ $more } result
-       *[other] { $total }{ $more } results
-    } in { $files ->
-        [one] { $files } file
-       *[other] { $files } files
-    }, searching…
-workspace-search-no-results = No results found
-workspace-search-no-results-hint = Try different keywords, or adjust the match options and filters
-workspace-search-no-results-hint-ignored = Try other keywords or match options. Ignored files aren’t searched; turn them on next to Exclude.
-workspace-search-no-results-hint-open = Try other keywords or match options. Only open files are searched; turn this off next to Include.
-workspace-search-no-results-hint-no-folder = Try other keywords or match options. Without a folder, only open files are searched.
-workspace-search-remote-failed = The search on the remote host didn’t finish
-workspace-search-remote-failed-hint = The results are incomplete; search again
-workspace-search-not-utf8 = Not UTF-8 encoded; can’t replace
-workspace-search-tool-refresh = Search again
-workspace-search-tool-clear = Clear search results
-workspace-search-tool-open-in-editor = Open results in editor
-workspace-search-tool-copy-all = Copy all matching lines
-workspace-search-editor-title = Search: { $query }
-workspace-search-tool-open-dialog = Open in a dialog
-workspace-search-tool-expand-all = Expand all
-workspace-search-tool-collapse-all = Collapse all
-workspace-search-hide-filters = Hide filters
-workspace-search-filter-files = Filter files
-workspace-search-row-replace-all = Replace all
-workspace-search-row-replace = Replace
-workspace-search-row-dismiss = Remove from results
-workspace-search-regex-error = Invalid regular expression: { $error }
-workspace-search-include-error = Invalid include pattern: { $error }
-workspace-search-exclude-error = Invalid exclude pattern: { $error }
-workspace-search-line-copied = Line copied
+workspace-search-summary-searching = { $files ->
+        [one] { $files } dosyada
+       *[other] { $files } dosyada
+    } { $total ->
+        [one] { $total }{ $more } sonuç
+       *[other] { $total }{ $more } sonuç
+    }, aranıyor…
+workspace-search-no-results = Sonuç bulunamadı
+workspace-search-no-results-hint = Farklı anahtar sözcükler deneyin veya eşleşme seçenekleriyle filtreleri ayarlayın
+workspace-search-no-results-hint-ignored = Başka anahtar sözcükler veya eşleşme seçenekleri deneyin. Yok sayılan dosyalar aranmıyor; Hariç Tut yanından açabilirsiniz.
+workspace-search-no-results-hint-open = Başka anahtar sözcükler veya eşleşme seçenekleri deneyin. Yalnızca açık dosyalar aranıyor; bunu Dahil Et yanından kapatabilirsiniz.
+workspace-search-no-results-hint-no-folder = Başka anahtar sözcükler veya eşleşme seçenekleri deneyin. Klasör olmadan yalnızca açık dosyalar aranır.
+workspace-search-remote-failed = Uzak ana bilgisayardaki arama tamamlanamadı
+workspace-search-remote-failed-hint = Sonuçlar eksik; tekrar arayın
+workspace-search-not-utf8 = UTF-8 kodlamalı değil; değiştirilemiyor
+workspace-search-tool-refresh = Yeniden ara
+workspace-search-tool-clear = Arama sonuçlarını temizle
+workspace-search-tool-open-in-editor = Sonuçları editörde aç
+workspace-search-tool-copy-all = Eşleşen tüm satırları kopyala
+workspace-search-editor-title = Arama: { $query }
+workspace-search-tool-open-dialog = İletişim kutusunda aç
+workspace-search-tool-expand-all = Tümünü genişlet
+workspace-search-tool-collapse-all = Tümünü daralt
+workspace-search-hide-filters = Filtreleri gizle
+workspace-search-filter-files = Dosyaları filtrele
+workspace-search-row-replace-all = Tümünü değiştir
+workspace-search-row-replace = Değiştir
+workspace-search-row-dismiss = Sonuçlardan kaldır
+workspace-search-regex-error = Geçersiz düzenli ifade: { $error }
+workspace-search-include-error = Geçersiz dahil etme deseni: { $error }
+workspace-search-exclude-error = Geçersiz hariç tutma deseni: { $error }
+workspace-search-line-copied = Satır kopyalandı
 
 ## Global replace
 
-workspace-replace-all-busy = The previous Replace All hasn’t finished; try again later
-workspace-replace-all-searching = The search hasn’t finished; try Replace All again later
-workspace-replace-all-too-many = More than { $max } results; narrow the search before replacing all
-workspace-replace-all-remote-failed = The search on the remote host didn’t finish, so the results are incomplete; can’t replace all
-workspace-replace-all-nothing = No results to replace
-workspace-replace-all-confirm-delete = Delete { $total ->
-        [one] { $total } match
-       *[other] { $total } matches
-    } in { $files ->
-        [one] { $files } file
-       *[other] { $files } files
-    }?
-workspace-replace-all-confirm = Replace { $total ->
-        [one] { $total } match
-       *[other] { $total } matches
-    } in { $files ->
-        [one] { $files } file
-       *[other] { $files } files
-    } with “{ $replacement }”?
-workspace-replace-all-button = Replace
-workspace-replace-all-warning = Files that aren’t open will be modified directly. This can’t be undone.
-workspace-replace-all-changed = The search results have changed; run Replace All again
-workspace-replace-all-done = Replaced { $count ->
-        [one] { $count } occurrence
-       *[other] { $count } occurrences
-    } in { $files ->
-        [one] { $files } file
-       *[other] { $files } files
-    }
-workspace-replace-all-unsaved = , { $opened } of them open and not yet saved
+workspace-replace-all-busy = Önceki Tümünü Değiştir işlemi henüz bitmedi; daha sonra tekrar deneyin
+workspace-replace-all-searching = Arama henüz bitmedi; Tümünü Değiştir işlemini daha sonra tekrar deneyin
+workspace-replace-all-too-many = { $max } sonuçtan fazla; tümünü değiştirmeden önce aramayı daraltın
+workspace-replace-all-remote-failed = Uzak ana bilgisayardaki arama tamamlanamadığı için sonuçlar eksik; tümü değiştirilemiyor
+workspace-replace-all-nothing = Değiştirilecek sonuç yok
+workspace-replace-all-confirm-delete = { $files ->
+        [one] { $files } dosyadaki
+       *[other] { $files } dosyadaki
+    } { $total ->
+        [one] { $total } eşleşme
+       *[other] { $total } eşleşme
+    } silinsin mi?
+workspace-replace-all-confirm = { $files ->
+        [one] { $files } dosyadaki
+       *[other] { $files } dosyadaki
+    } { $total ->
+        [one] { $total } eşleşme
+       *[other] { $total } eşleşme
+    } “{ $replacement }” ile değiştirilsin mi?
+workspace-replace-all-button = Değiştir
+workspace-replace-all-warning = Açık olmayan dosyalar doğrudan değiştirilir. Bu işlem geri alınamaz.
+workspace-replace-all-changed = Arama sonuçları değişti; Tümünü Değiştir işlemini yeniden çalıştırın
+workspace-replace-all-done = { $files ->
+        [one] { $files } dosyada
+       *[other] { $files } dosyada
+    } { $count ->
+        [one] { $count } eşleşme
+       *[other] { $count } eşleşme
+    } değiştirildi
+workspace-replace-all-unsaved = , bunlardan { $opened } tanesi açık ve henüz kaydedilmedi
 workspace-replace-all-stale = { $stale ->
-        [one] ; { $stale } changed after the search and wasn’t replaced
-       *[other] ; { $stale } changed after the search and weren’t replaced
+        [one] ; { $stale } tanesi aramadan sonra değişti ve değiştirilmedi
+       *[other] ; { $stale } tanesi aramadan sonra değişti ve değiştirilmedi
     }
 workspace-replace-all-failed = { $count ->
-        [one] ; { $count } file wasn’t replaced ({ $error })
-       *[other] ; { $count } files weren’t replaced ({ $error })
+        [one] ; { $count } dosya değiştirilemedi ({ $error })
+       *[other] ; { $count } dosya değiştirilemedi ({ $error })
     }
-workspace-replace-stale = The file changed after the search and this no longer matches; search again
-workspace-replace-failed = Couldn’t replace: { $error }
+workspace-replace-stale = Dosya aramadan sonra değişti ve bu artık eşleşmiyor; tekrar arayın
+workspace-replace-failed = Değiştirilemedi: { $error }
 workspace-replace-failed-file = { $name }: { $error }
 
 ## Find bar and prompt bar
 
-workspace-find-regex-invalid = Invalid regex
-workspace-find-searching = Searching…
-workspace-find-no-results = No results
+workspace-find-regex-invalid = Geçersiz regex
+workspace-find-searching = Aranıyor…
+workspace-find-no-results = Sonuç yok
 workspace-find-count = { $count ->
-        [one] { $count }{ $more } match
-       *[other] { $count }{ $more } matches
+        [one] { $count }{ $more } eşleşme
+       *[other] { $count }{ $more } eşleşme
     }
-workspace-find-placeholder = Find
-workspace-find-replace-placeholder = Replace
-workspace-find-toggle-replace = Toggle replace
-workspace-find-history = Search history (↑↓)
-workspace-find-history-empty = No search history
-workspace-find-history-clear = Clear search history
-workspace-find-match-case = Match case
-workspace-find-whole-word = Match whole word
-workspace-find-use-regex = Use regular expression
-workspace-find-previous = Previous match
-workspace-find-next = Next match
-workspace-find-filter-lines = Show only matching lines
-workspace-find-close = Close
-workspace-find-replace = Replace
-workspace-find-replace-all = Replace all
-workspace-goto-title = Go to Line
-workspace-goto-placeholder = line:column
+workspace-find-placeholder = Bul
+workspace-find-replace-placeholder = Değiştir
+workspace-find-toggle-replace = Değiştirmeyi aç/kapat
+workspace-find-history = Arama geçmişi (↑↓)
+workspace-find-history-empty = Arama geçmişi yok
+workspace-find-history-clear = Arama geçmişini temizle
+workspace-find-match-case = Büyük/küçük harf eşleştir
+workspace-find-whole-word = Tam sözcük eşleştir
+workspace-find-use-regex = Düzenli ifade kullan
+workspace-find-previous = Önceki eşleşme
+workspace-find-next = Sonraki eşleşme
+workspace-find-filter-lines = Yalnızca eşleşen satırları göster
+workspace-find-close = Kapat
+workspace-find-replace = Değiştir
+workspace-find-replace-all = Tümünü değiştir
+workspace-goto-title = Satıra Git
+workspace-goto-placeholder = satır:sütun
 workspace-goto-total = { $count ->
-        [one] { $count } line
-       *[other] { $count } lines
+        [one] { $count } satır
+       *[other] { $count } satır
     }
-workspace-stash-title = Stash Changes
-workspace-stash-placeholder = Message (optional)
-workspace-stash-hint = Includes untracked files · { common-key-enter } Stash
-workspace-picker-remote-hosts-placeholder = Select a host, or type user@host or host:folder
-workspace-picker-remote-terminal-placeholder = Select a host, or type user@host
-workspace-picker-remote-folders-placeholder = Type to filter folders, / to enter; paths work too
-workspace-picker-remote-connected = Connected
-workspace-picker-remote-connect = Connect to { $host }
-workspace-picker-remote-open-here = Open This Folder
-workspace-picker-remote-hint-open = { common-key-enter } Open
-workspace-picker-remote-add-here = Add This Folder
-workspace-picker-remote-hint-add = { common-key-enter } Add
+workspace-stash-title = Değişiklikleri Stash Et
+workspace-stash-placeholder = Mesaj (isteğe bağlı)
+workspace-stash-hint = Untracked dosyaları içerir · { common-key-enter } Stash Et
+workspace-picker-remote-hosts-placeholder = Bir ana bilgisayar seçin veya user@host ya da host:folder yazın
+workspace-picker-remote-terminal-placeholder = Bir ana bilgisayar seçin veya user@host yazın
+workspace-picker-remote-folders-placeholder = Klasörleri filtrelemek için yazın, girmek için / kullanın; yollar da çalışır
+workspace-picker-remote-connected = Bağlı
+workspace-picker-remote-connect = { $host } ana bilgisayarına bağlan
+workspace-picker-remote-open-here = Bu Klasörü Aç
+workspace-picker-remote-hint-open = { common-key-enter } Aç
+workspace-picker-remote-add-here = Bu Klasörü Ekle
+workspace-picker-remote-hint-add = { common-key-enter } Ekle
 workspace-picker-remote-hint-enter = { $platform ->
-    [macos] ⇥ Enter Folder · ⌘↩ Open
-   *[other] Tab Enter Folder · Ctrl+Enter Open
+    [macos] ⇥ Klasöre Gir · ⌘↩ Aç
+   *[other] Tab Klasöre Gir · Ctrl+Enter Aç
 }
 workspace-picker-remote-hint-enter-add = { $platform ->
-    [macos] ⇥ Enter Folder · ⌘↩ Add
-   *[other] Tab Enter Folder · Ctrl+Enter Add
+    [macos] ⇥ Klasöre Gir · ⌘↩ Ekle
+   *[other] Tab Klasöre Gir · Ctrl+Enter Ekle
 }
-workspace-picker-remote-select-here = Select This Folder
-workspace-picker-remote-hint-select = { common-key-enter } Select
+workspace-picker-remote-select-here = Bu Klasörü Seç
+workspace-picker-remote-hint-select = { common-key-enter } Seç
 workspace-picker-remote-hint-enter-select = { $platform ->
-    [macos] ⇥ Enter Folder · ⌘↩ Select
-   *[other] Tab Enter Folder · Ctrl+Enter Select
+    [macos] ⇥ Klasöre Gir · ⌘↩ Seç
+   *[other] Tab Klasöre Gir · Ctrl+Enter Seç
 }
 workspace-picker-remote-hint-edit = { $platform ->
-    [macos] ↩ Connect · ⇥ Edit
-   *[other] Enter Connect · Tab Edit
+    [macos] ↩ Bağlan · ⇥ Düzenle
+   *[other] Enter Bağlan · Tab Düzenle
 }
-workspace-picker-remote-config = Edit SSH Config File…
-workspace-picker-remote-local = Open Local Folder…
-workspace-remote-config-failed = Couldn’t create the SSH config file: { $error }
-workspace-picker-remote-loading = Loading…
-workspace-picker-remote-failed = Couldn’t read: { $error }
-workspace-picker-remote-no-folders = No matching folders
-workspace-picker-remote-no-hosts = No hosts yet: type user@host to connect, or add hosts to ~/.ssh/config
-workspace-picker-remote-invalid-host = No matching hosts, and the text isn’t a valid host name
-workspace-remote-dialog-title = Connect to SSH Host
-workspace-remote-dialog-host = Host
+workspace-picker-remote-config = SSH Yapılandırma Dosyasını Düzenle…
+workspace-picker-remote-local = Yerel Klasör Aç…
+workspace-remote-config-failed = SSH yapılandırma dosyası oluşturulamadı: { $error }
+workspace-picker-remote-loading = Yükleniyor…
+workspace-picker-remote-failed = Okunamadı: { $error }
+workspace-picker-remote-no-folders = Eşleşen klasör yok
+workspace-picker-remote-no-hosts = Henüz ana bilgisayar yok: bağlanmak için user@host yazın veya ~/.ssh/config dosyasına ana bilgisayar ekleyin
+workspace-picker-remote-invalid-host = Eşleşen ana bilgisayar yok ve metin geçerli bir ana bilgisayar adı değil
+workspace-remote-dialog-title = SSH Ana Bilgisayarına Bağlan
+workspace-remote-dialog-host = Ana Bilgisayar
 workspace-remote-dialog-host-placeholder = user@host
 workspace-remote-dialog-port = Port
-workspace-remote-dialog-key = Key File
-workspace-remote-dialog-key-placeholder = Optional; otherwise ssh config, agent or password
-workspace-remote-dialog-key-choose = Choose Key File
-workspace-remote-dialog-missing-key = Key file not found
-workspace-remote-dialog-connect = Connect
-workspace-remote-dialog-connecting = Connecting…
-workspace-remote-dialog-preparing = Preparing Server…
-workspace-remote-dialog-installing = Installing Server…
-workspace-remote-dialog-starting = Starting Server…
-workspace-remote-dialog-invalid-host = Invalid host name
-workspace-remote-dialog-invalid-port = Invalid port
-workspace-remote-connection-failed = SSH connection failed
-workspace-remote-key-permissions = SSH ignored the key due to open permissions.
-workspace-remote-publickey-failed = Public key rejected. Check username and key.
-workspace-remote-auth-failed = SSH authentication failed.
-workspace-remote-host-key-changed = Host key changed. Verify the host first.
-workspace-remote-host-key-failed = Host key verification failed.
-workspace-picker-remote-new = New Host…
-workspace-remote-menu = Connect to SSH Host…
-workspace-remote-submenu = Connect to SSH Host
-workspace-remote-other = Other Host…
-workspace-remote-disconnect = Disconnect from SSH Host
-workspace-start-remote = Connect to SSH Host
+workspace-remote-dialog-key = Anahtar Dosyası
+workspace-remote-dialog-key-placeholder = İsteğe bağlı; aksi hâlde ssh config, agent veya parola
+workspace-remote-dialog-key-choose = Anahtar Dosyası Seç
+workspace-remote-dialog-missing-key = Anahtar dosyası bulunamadı
+workspace-remote-dialog-connect = Bağlan
+workspace-remote-dialog-connecting = Bağlanıyor…
+workspace-remote-dialog-preparing = Sunucu Hazırlanıyor…
+workspace-remote-dialog-installing = Sunucu Kuruluyor…
+workspace-remote-dialog-starting = Sunucu Başlatılıyor…
+workspace-remote-dialog-invalid-host = Geçersiz ana bilgisayar adı
+workspace-remote-dialog-invalid-port = Geçersiz port
+workspace-remote-connection-failed = SSH bağlantısı başarısız
+workspace-remote-key-permissions = SSH, açık izinler nedeniyle anahtarı yok saydı.
+workspace-remote-publickey-failed = Açık anahtar reddedildi. Kullanıcı adını ve anahtarı kontrol edin.
+workspace-remote-auth-failed = SSH kimlik doğrulaması başarısız.
+workspace-remote-host-key-changed = Ana bilgisayar anahtarı değişti. Önce ana bilgisayarı doğrulayın.
+workspace-remote-host-key-failed = Ana bilgisayar anahtarı doğrulaması başarısız.
+workspace-picker-remote-new = Yeni Ana Bilgisayar…
+workspace-remote-menu = SSH Ana Bilgisayarına Bağlan…
+workspace-remote-submenu = SSH Ana Bilgisayarına Bağlan
+workspace-remote-other = Diğer Ana Bilgisayar…
+workspace-remote-disconnect = SSH Ana Bilgisayarından Bağlantıyı Kes
+workspace-start-remote = SSH Ana Bilgisayarına Bağlan
 workspace-remote-status-connected = SSH: { $host }
-workspace-remote-status-lost = SSH: { $host } (disconnected)
-workspace-remote-status-stalled = SSH: { $host } (not responding)
-workspace-port-forward = Forward a Port…
-workspace-port-open = Open in Browser
-workspace-port-copy = Copy Local Address
-workspace-port-stop = Stop Forwarding
-workspace-port-retry = Forward Again
-workspace-port-forget = Don’t Remember
-workspace-port-entry-manual = { $remote } → { $local } (Manual)
-workspace-port-entry-link = { $remote } → { $local } (Terminal Link)
-workspace-port-entry-failed = { $remote } (Not Forwarded)
-workspace-port-dialog-title = Forward a Port
-workspace-port-dialog-host = Host
-workspace-port-dialog-remote = Remote Port
-workspace-port-dialog-remote-placeholder = 5432 or db.internal:5432
-workspace-port-dialog-local = Local Port
-workspace-port-dialog-local-placeholder = Optional, the remote port when it is free
-workspace-port-dialog-forward = Forward
-workspace-port-dialog-invalid-remote = Invalid port or host
-workspace-port-dialog-invalid-local = Invalid port
-workspace-port-local-busy = local port { $local } is in use
-workspace-port-forwarded = Forwarded { $remote } on { $host } to { $local }
-workspace-port-stopped = Stopped forwarding { $remote }
-workspace-port-forgotten = { $remote } is no longer remembered for { $host }
-workspace-remote-connecting = Connecting to { $host }…
-workspace-remote-preparing = Preparing the server for { $host }…
-workspace-remote-installing = Installing the server program on { $host }…
-workspace-remote-starting = Starting the server program on { $host }…
-workspace-remote-canceled = Connection canceled
-workspace-remote-failed = Couldn’t connect to { $host }: { $error }
-workspace-remote-not-project = “{ $name }” isn’t a folder or project file
-workspace-remote-no-server = the installation is missing the remote server program; reinstall Winc
-workspace-remote-server-offline = Cannot get the remote server program: { $reason }. On a computer with internet access, download { $url }, rename it to { $name } and put it in { $dir }, then connect again.
-workspace-remote-unsupported-system = the host’s system ({ $system }) is not supported
-workspace-remote-install-timed-out = installing the server program timed out
-workspace-remote-download-failed = Couldn’t download the server: { $error }
-workspace-remote-disabled = Couldn’t open: the SSH Remote module is turned off
-workspace-remote-lost = The connection to { $host } was lost
-workspace-remote-error-lost = the connection to the remote host was lost
-workspace-remote-error-not-connected = not connected to the remote host
-workspace-remote-reconnecting = The connection to { $host } was lost. Reconnecting…
-workspace-notice-reconnect = Reconnect
-workspace-notice-cancel = Cancel
-workspace-notice-release-notes = View Release Notes
-workspace-release-notes-title = Release Notes
-workspace-release-notes-missing = There are no release notes for { $version } yet. Earlier releases are shown below.
-workspace-release-notes-updated = Winc was updated to { $version }
-workspace-rename-branch-title = Rename Branch
-workspace-rename-branch-placeholder = Branch name
-workspace-rename-branch-hint = { common-key-enter } Rename
+workspace-remote-status-lost = SSH: { $host } (bağlantı kesildi)
+workspace-remote-status-stalled = SSH: { $host } (yanıt vermiyor)
+workspace-port-forward = Port Yönlendir…
+workspace-port-open = Tarayıcıda Aç
+workspace-port-copy = Yerel Adresi Kopyala
+workspace-port-stop = Yönlendirmeyi Durdur
+workspace-port-retry = Yeniden Yönlendir
+workspace-port-forget = Hatırlama
+workspace-port-entry-manual = { $remote } → { $local } (Elle)
+workspace-port-entry-link = { $remote } → { $local } (Terminal Bağlantısı)
+workspace-port-entry-failed = { $remote } (Yönlendirilmedi)
+workspace-port-dialog-title = Port Yönlendir
+workspace-port-dialog-host = Ana Bilgisayar
+workspace-port-dialog-remote = Uzak Port
+workspace-port-dialog-remote-placeholder = 5432 veya db.internal:5432
+workspace-port-dialog-local = Yerel Port
+workspace-port-dialog-local-placeholder = İsteğe bağlı, boşsa uzak port
+workspace-port-dialog-forward = Yönlendir
+workspace-port-dialog-invalid-remote = Geçersiz port veya ana bilgisayar
+workspace-port-dialog-invalid-local = Geçersiz port
+workspace-port-local-busy = yerel { $local } portu kullanımda
+workspace-port-forwarded = { $remote } portu { $host } üzerinde { $local } portuna yönlendirildi
+workspace-port-stopped = { $remote } yönlendirmesi durduruldu
+workspace-port-forgotten = { $remote } artık { $host } için hatırlanmıyor
+workspace-remote-connecting = { $host } ana bilgisayarına bağlanıyor…
+workspace-remote-preparing = { $host } için sunucu hazırlanıyor…
+workspace-remote-installing = Sunucu programı { $host } ana bilgisayarına kuruluyor…
+workspace-remote-starting = Sunucu programı { $host } ana bilgisayarında başlatılıyor…
+workspace-remote-canceled = Bağlantı iptal edildi
+workspace-remote-failed = { $host } ana bilgisayarına bağlanılamadı: { $error }
+workspace-remote-not-project = “{ $name }” bir klasör veya proje dosyası değil
+workspace-remote-no-server = kurulumda uzak sunucu programı eksik; Winc’i yeniden kurun
+workspace-remote-server-offline = Uzak sunucu programını alamadı: { $reason }. İnternet erişimi olan bir bilgisayardan { $url } adresini indirip adını { $name } olarak değiştirin ve { $dir } dizinine koyun, ardından yeniden bağlanın.
+workspace-remote-unsupported-system = ana bilgisayarın sistemi ({ $system }) desteklenmiyor
+workspace-remote-install-timed-out = sunucu programını kurma zaman aşımına uğradı
+workspace-remote-download-failed = Sunucu indirilemedi: { $error }
+workspace-remote-disabled = Açılıp kullanılamadı: SSH Uzak Bağlantı modülü kapalı
+workspace-remote-lost = { $host } bağlantısı kesildi
+workspace-remote-error-lost = uzak ana bilgisayarla bağlantı kesildi
+workspace-remote-error-not-connected = uzak ana bilgisayara bağlı değil
+workspace-remote-reconnecting = { $host } bağlantısı kesildi. Yeniden bağlanılıyor…
+workspace-notice-reconnect = Yeniden Bağlan
+workspace-notice-cancel = İptal
+workspace-notice-release-notes = Sürüm Notlarını Görüntüle
+workspace-release-notes-title = Sürüm Notları
+workspace-release-notes-missing = { $version } için henüz sürüm notu yok. Önceki sürümler aşağıda gösteriliyor.
+workspace-release-notes-updated = Winc { $version } sürümüne güncellendi
+workspace-rename-branch-title = Branch’i Yeniden Adlandır
+workspace-rename-branch-placeholder = Branch adı
+workspace-rename-branch-hint = { common-key-enter } Yeniden Adlandır
 
 ## Quick open
 
 workspace-picker-languages = { $count ->
-        [one] { $count } language
-       *[other] { $count } languages
+        [one] { $count } dil
+       *[other] { $count } dil
     }
 workspace-picker-wsl = { $count ->
-        [one] { $count } distribution
-       *[other] { $count } distributions
+        [one] { $count } dağıtım
+       *[other] { $count } dağıtım
     }
 workspace-picker-notices = { $count ->
-        [one] { $count } notice
-       *[other] { $count } notices
+        [one] { $count } bildirim
+       *[other] { $count } bildirim
     }
 workspace-picker-commands = { $count ->
-        [one] { $count } command
-       *[other] { $count } commands
+        [one] { $count } komut
+       *[other] { $count } komut
     }
 workspace-picker-symbols = { $count ->
-        [one] { $count } symbol
-       *[other] { $count } symbols
+        [one] { $count } sembol
+       *[other] { $count } sembol
     }
 workspace-picker-files-matched = { $total ->
-        [one] { $matched } / { $total } file
-       *[other] { $matched } / { $total } files
+        [one] { $matched } / { $total } dosya
+       *[other] { $matched } / { $total } dosya
     }
 workspace-picker-files = { $count ->
-        [one] { $count } file
-       *[other] { $count } files
+        [one] { $count } dosya
+       *[other] { $count } dosya
     }
-workspace-picker-placeholder = Search files by name…
+workspace-picker-placeholder = Dosyaları ada göre ara…
 workspace-picker-recent-files = { $count ->
-        [one] { $count } recent file
-       *[other] { $count } recent files
+        [one] { $count } son kullanılan dosya
+       *[other] { $count } son kullanılan dosya
     }
-workspace-picker-recent-files-placeholder = Filter recent files…
-workspace-picker-no-folder = Enter a full path to open a file, or > for commands
-workspace-picker-indexing = Indexing files…
-workspace-restoring-tabs = Restoring tabs…
-workspace-picker-goto-line-column = Go to line { $line }, column { $column }
-workspace-picker-goto-line = Go to line { $line }
-workspace-picker-goto-last-line = Go to line { $line } from the end
-workspace-picker-goto-range = Select from { $start } to { $end }
-workspace-picker-goto-hint = Type a line number, optionally with a column or range
-workspace-picker-place-line = line { $line }
-workspace-picker-place-line-column = line { $line }, column { $column }
-workspace-picker-folder-empty = No files in this folder
-workspace-picker-unlisted = The remote host couldn’t list its files; reopen this panel to retry
-workspace-picker-no-matching-files = No matching files. Ignored files are listed only after you open them in this window.
-workspace-picker-no-recent-files = No recently opened files
-workspace-picker-no-matching-recent-files = No matching recent files
-workspace-picker-recently-opened = Recently opened
-workspace-picker-no-matching-commands = No matching commands
-workspace-picker-no-matching-languages = No matching languages
-workspace-picker-no-matching-wsl = No matching WSL distributions
-workspace-picker-no-notices = No notices yet
-workspace-picker-no-matching-notices = No matching notices
-workspace-picker-recently-used = Recently used
-workspace-picker-symbols-too-large = File too large to list symbols
-workspace-picker-no-symbols = No symbols found in this file
-workspace-picker-no-matching-symbols = No matching symbols
-workspace-picker-no-workspace-symbols = No running language server offers workspace symbols
-workspace-picker-folders-placeholder = Search by name or path…
-workspace-picker-languages-placeholder = Select a language…
-workspace-picker-wsl-placeholder = Select a WSL distribution…
-workspace-picker-notices-placeholder = Filter notices…
+workspace-picker-recent-files-placeholder = Son kullanılan dosyaları filtrele…
+workspace-picker-no-folder = Dosya açmak için tam yol veya komutlar için > girin
+workspace-picker-indexing = Dosyalar dizinleniyor…
+workspace-restoring-tabs = Sekmeler geri yükleniyor…
+workspace-picker-goto-line-column = { $line }. satır, { $column }. sütuna git
+workspace-picker-goto-line = { $line }. satıra git
+workspace-picker-goto-last-line = Sondan { $line }. satıra git
+workspace-picker-goto-range = { $start } ile { $end } arasını seç
+workspace-picker-goto-hint = Bir satır numarası ve isteğe bağlı olarak sütun veya aralık yazın
+workspace-picker-place-line = satır { $line }
+workspace-picker-place-line-column = satır { $line }, sütun { $column }
+workspace-picker-folder-empty = Bu klasörde dosya yok
+workspace-picker-unlisted = Uzak ana bilgisayar dosyalarını listeleyemedi; yeniden denemek için bu paneli tekrar açın
+workspace-picker-no-matching-files = Eşleşen dosya yok. Yok sayılan dosyalar yalnızca bu pencerede açıldıktan sonra listelenir.
+workspace-picker-no-recent-files = Son açılan dosya yok
+workspace-picker-no-matching-recent-files = Eşleşen son açılan dosya yok
+workspace-picker-recently-opened = Son açılanlar
+workspace-picker-no-matching-commands = Eşleşen komut yok
+workspace-picker-no-matching-languages = Eşleşen dil yok
+workspace-picker-no-matching-wsl = Eşleşen WSL dağıtımı yok
+workspace-picker-no-notices = Henüz bildirim yok
+workspace-picker-no-matching-notices = Eşleşen bildirim yok
+workspace-picker-recently-used = Son kullanılanlar
+workspace-picker-symbols-too-large = Dosya sembolleri listelemek için çok büyük
+workspace-picker-no-symbols = Bu dosyada sembol bulunamadı
+workspace-picker-no-matching-symbols = Eşleşen sembol yok
+workspace-picker-no-workspace-symbols = Çalışma alanı sembolü sunan çalışan dil sunucusu yok
+workspace-picker-folders-placeholder = Ada veya yola göre ara…
+workspace-picker-languages-placeholder = Bir dil seçin…
+workspace-picker-wsl-placeholder = Bir WSL dağıtımı seçin…
+workspace-picker-notices-placeholder = Bildirimleri filtrele…
 workspace-picker-folders-new-window = { $platform ->
     [macos] ⌥↩
    *[other] Alt+Enter
-} Open in New Window
-workspace-picker-no-recent-folders = No recently opened folders or files
-workspace-picker-no-matching-folders = No matching folders or files
-workspace-conflict-modified = “{ $name }” was changed by another app
+} Yeni Pencerede Aç
+workspace-picker-no-recent-folders = Son açılan klasör veya dosya yok
+workspace-picker-no-matching-folders = Eşleşen klasör veya dosya yok
+workspace-conflict-modified = “{ $name }” başka bir uygulama tarafından değiştirildi
 
 ## Tooltips
 
-workspace-tip-continue-rebase = Continue rebase
-workspace-tip-finish-operation = Complete { $operation }
-workspace-tip-amend = Amend last commit
-workspace-tip-commit-to = Commit to { $branch }
-workspace-tip-commit-push-to = Commit and push { $branch }
-workspace-tip-commit = Commit
-workspace-tip-open-file = Open file
-workspace-tip-revert-change = Revert change
-workspace-tip-commit-menu = More commit options
+workspace-tip-continue-rebase = Rebase’i sürdür
+workspace-tip-finish-operation = { $operation } işlemini tamamla
+workspace-tip-amend = Son commit’i amend et
+workspace-tip-commit-to = { $branch } branch’ine commit et
+workspace-tip-commit-push-to = { $branch } branch’ini commit et ve push et
+workspace-tip-commit = Commit et
+workspace-tip-open-file = Dosyayı aç
+workspace-tip-revert-change = Değişikliği revert et
+workspace-tip-commit-menu = Diğer commit seçenekleri
 workspace-tip-git-log = Git log
-workspace-tip-git-refresh = Refresh
-workspace-tip-more-actions = More actions
-workspace-tip-more-buttons = More Buttons
-workspace-tip-file-details = { $size } · Modified { $time }
-workspace-tip-missed-notices = Missed notices
-workspace-tip-notices = Recent notices
-workspace-tip-show-as-tree = Show as Tree
-workspace-tip-show-as-list = Show as List
-workspace-tip-previous-conflict = Previous conflict
-workspace-tip-next-conflict = Next conflict
-workspace-tip-worktree-of = Worktree of “{ $name }” · { $path }
-workspace-tip-previous-change = Previous change
-workspace-tip-next-change = Next change
-workspace-tip-previous-file = Previous file
-workspace-tip-next-file = Next file
-workspace-tip-diff-inline = Switch to inline view
-workspace-tip-diff-side-by-side = Switch to side-by-side view
-workspace-tip-open-diff = Open in diff view
-workspace-tip-close-esc = Close (Esc)
-workspace-tip-revert-to-left = Revert change (restore left side)
-workspace-tip-include-change = Include this change in the commit
-workspace-tip-include-line = Include this line in the commit
-workspace-tip-expand-unchanged = Expand all unchanged regions
-workspace-tip-collapse-unchanged = Collapse unchanged regions
-workspace-tip-close-tab = Close
-workspace-tip-unpin-tab = Unpin
-workspace-tip-all-tabs = Show all tabs
+workspace-tip-git-refresh = Yenile
+workspace-tip-more-actions = Diğer eylemler
+workspace-tip-more-buttons = Diğer Düğmeler
+workspace-tip-file-details = { $size } · Değiştirilme: { $time }
+workspace-tip-missed-notices = Kaçırılan bildirimler
+workspace-tip-notices = Son bildirimler
+workspace-tip-show-as-tree = Ağaç Olarak Göster
+workspace-tip-show-as-list = Liste Olarak Göster
+workspace-tip-previous-conflict = Önceki conflict
+workspace-tip-next-conflict = Sonraki conflict
+workspace-tip-worktree-of = “{ $name }” worktree’si · { $path }
+workspace-tip-previous-change = Önceki değişiklik
+workspace-tip-next-change = Sonraki değişiklik
+workspace-tip-previous-file = Önceki dosya
+workspace-tip-next-file = Sonraki dosya
+workspace-tip-diff-inline = Satır içi görünüme geç
+workspace-tip-diff-side-by-side = Yan yana görünüme geç
+workspace-tip-open-diff = Diff görünümünde aç
+workspace-tip-close-esc = Kapat (Esc)
+workspace-tip-revert-to-left = Değişikliği revert et (sol tarafı geri yükle)
+workspace-tip-include-change = Bu değişikliği commit’e dahil et
+workspace-tip-include-line = Bu satırı commit’e dahil et
+workspace-tip-expand-unchanged = Değişmeyen tüm bölgeleri genişlet
+workspace-tip-collapse-unchanged = Değişmeyen bölgeleri daralt
+workspace-tip-close-tab = Kapat
+workspace-tip-unpin-tab = Sabitlemeyi kaldır
+workspace-tip-all-tabs = Tüm sekmeleri göster
 workspace-tip-commit-changes = { $count ->
-    [one] Commit · 1 change
-   *[other] Commit · { $count } changes
+    [one] Commit · 1 değişiklik
+   *[other] Commit · { $count } değişiklik
 }
-workspace-tip-log-go-to = Go to { $commit } { $subject }
-workspace-tip-log-target-not-loaded = The target commit hasn’t loaded yet
+workspace-tip-log-go-to = { $commit } { $subject } konumuna git
+workspace-tip-log-target-not-loaded = Hedef commit henüz yüklenmedi
 
 ## Status bar
 
-workspace-status-spaces = Spaces: { $size }
-workspace-status-update = Update
-workspace-status-update-restart = Restart
-workspace-status-update-retry = Retry
-workspace-status-update-pacman = Run sudo pacman -Syu to update Winc
-workspace-status-update-scoop = Run scoop update winc to update Winc
-workspace-status-not-shown = Not shown: { $features }
-workspace-status-position-selected = { $position } ({ $count } selected)
-workspace-status-position-lines = { $position } ({ $lines } lines, { $count } selected)
+workspace-status-spaces = Boşluk: { $size }
+workspace-status-update = Güncelle
+workspace-status-update-restart = Yeniden Başlat
+workspace-status-update-retry = Yeniden Dene
+workspace-status-update-pacman = Winc’i güncellemek için sudo pacman -Syu çalıştırın
+workspace-status-update-scoop = Winc’i güncellemek için scoop update winc çalıştırın
+workspace-status-not-shown = Gösterilmeyenler: { $features }
+workspace-status-position-selected = { $position } ({ $count } seçili)
+workspace-status-position-lines = { $position } ({ $lines } satır, { $count } seçili)
 workspace-status-words =
     { $count ->
-        [one] { $count } word
-       *[other] { $count } words
+        [one] { $count } sözcük
+       *[other] { $count } sözcük
     }
-workspace-status-words-selected = { $selected } / { $count } words
+workspace-status-words-selected = { $selected } / { $count } sözcük
 workspace-status-selections = { $count ->
-        [one] { $count } selection
-       *[other] { $count } selections
+        [one] { $count } seçim
+       *[other] { $count } seçim
     }
 workspace-status-selections-chars = { $count ->
-        [one] { $count } selection ({ $chars } selected)
-       *[other] { $count } selections ({ $chars } selected)
+        [one] { $count } seçim ({ $chars } seçili)
+       *[other] { $count } seçim ({ $chars } seçili)
     }
-workspace-status-readonly = Read-Only
-workspace-status-large-file = Large File
+workspace-status-readonly = Salt Okunur
+workspace-status-large-file = Büyük Dosya
 workspace-status-branch-running = { $task }…
-workspace-status-branch-operation = { $operation } in progress
-workspace-status-formatting = Formatting…
-workspace-status-fixing = Fixing…
+workspace-status-branch-operation = { $operation } sürüyor
+workspace-status-formatting = Biçimlendiriliyor…
+workspace-status-fixing = Düzeltiliyor…
 workspace-status-vim-insert = INSERT
 workspace-status-vim-visual = VISUAL
 workspace-status-vim-visual-line = VISUAL LINE
 workspace-status-vim-visual-block = VISUAL BLOCK
 workspace-status-vim-replace = REPLACE
-workspace-status-vim-recording = recording @{ $name }
-workspace-status-vim-confirm = replace with { $text }? (y/n/a/q/l)
-workspace-picker-vim-registers = Registers: { common-key-enter } pastes
-workspace-picker-vim-marks = Marks: { common-key-enter } jumps
-workspace-picker-vim-buffers = Documents: { common-key-enter } switches
-workspace-picker-vim-empty = No matching items
-workspace-reopen-discard = Discard Changes and Reopen
-workspace-reopen-confirm = Discard changes and reopen with a different encoding?
-workspace-reopen-confirm-detail = All unsaved changes will be lost.
-workspace-reopen-dirty = There are unsaved changes; save or undo them before reopening
-workspace-reopen-failed = Couldn’t reopen: { $error }
-workspace-reopen-lossy = Some content couldn’t be decoded as { $encoding }; opened as read-only
-workspace-indent-detected = Detected indentation from content: { $indent }
+workspace-status-vim-recording = kaydediliyor @{ $name }
+workspace-status-vim-confirm = { $text } ile değiştirilsin mi? (y/n/a/q/l)
+workspace-picker-vim-registers = Register’lar: { common-key-enter } yapıştırır
+workspace-picker-vim-marks = Mark’lar: { common-key-enter } atlar
+workspace-picker-vim-buffers = Belgeler: { common-key-enter } geçiş yapar
+workspace-picker-vim-empty = Eşleşen öğe yok
+workspace-reopen-discard = Değişiklikleri At ve Yeniden Aç
+workspace-reopen-confirm = Değişiklikler atılıp farklı bir kodlamayla yeniden açılsın mı?
+workspace-reopen-confirm-detail = Kaydedilmemiş tüm değişiklikler kaybolur.
+workspace-reopen-dirty = Kaydedilmemiş değişiklikler var; yeniden açmadan önce kaydedin veya geri alın
+workspace-reopen-failed = Yeniden açılamadı: { $error }
+workspace-reopen-lossy = İçeriğin bir kısmı { $encoding } olarak çözülemedi; salt okunur olarak açıldı
+workspace-indent-detected = İçerikten algılanan girinti: { $indent }
 
 ## Breadcrumbs
 
-workspace-breadcrumb-read-failed = Couldn’t read: { $error }
-workspace-breadcrumb-empty = Empty folder
+workspace-breadcrumb-read-failed = Okunamadı: { $error }
+workspace-breadcrumb-empty = Boş klasör
 workspace-breadcrumb-more = { $count ->
-        [one] { $count } more item not shown
-       *[other] { $count } more items not shown
+        [one] { $count } öğe daha gösterilmiyor
+       *[other] { $count } öğe daha gösterilmiyor
     }
-workspace-key-path-copied = Copied { $path }
-workspace-key-path-none = The cursor isn’t in a JSON, YAML, or TOML key
+workspace-key-path-copied = { $path } kopyalandı
+workspace-key-path-none = İmleç bir JSON, YAML veya TOML anahtarında değil
 
 ## Compare files
 
-workspace-compare-read-failed = Couldn’t read “{ $name }”: { $error }
-workspace-compare-too-large = “{ $name }” is too large to compare
-workspace-compare-binary = “{ $name }” is a binary file and can’t be compared
-workspace-compare-identical = “{ $left }” and “{ $right }” are identical
+workspace-compare-read-failed = “{ $name }” okunamadı: { $error }
+workspace-compare-too-large = “{ $name }” karşılaştırmak için çok büyük
+workspace-compare-binary = “{ $name }” binary bir dosya ve karşılaştırılamıyor
+workspace-compare-identical = “{ $left }” ve “{ $right }” aynı
 
 ## Opening and saving files
 
-workspace-open-default-app-failed = Couldn’t open with the default app: { $error }
-workspace-reveal-failed = { $action } failed: { $error }
-workspace-add-folder-none = Open a folder first
-workspace-add-folder-overlaps = That folder is already in the project, or contains one of its folders
-workspace-folder-open-elsewhere = “{ $name }” is already open in another window
-workspace-exclude-invalid = Some excluded file patterns aren’t valid: { $patterns }
-workspace-add-folder-failed = Couldn’t add “{ $name }”: { $error }
-workspace-add-folder-skipped = These folders are no longer available and were not restored: { $names }
-workspace-project-saved = Saved project “{ $name }”
-workspace-project-files = Project Files
-workspace-project-icon-images = Image Files
-workspace-project-icon-change-failed = Couldn’t change the project icon: { $error }
-workspace-project-unsaved = Unsaved
-workspace-recent-project-tag = Project
-workspace-recent-project = { $name } (Project)
-workspace-project-file-opened = “{ $name }” is a project file
-workspace-notice-open-project = Open Project
-workspace-notice-trust-repository = Trust Repository…
-workspace-title-unsaved = { $name } (Unsaved)
-workspace-project-read-failed = Couldn’t open project “{ $name }”: { $error }
-workspace-project-invalid = “{ $name }” isn’t a valid project file
-workspace-project-write-failed = Couldn’t update project file “{ $name }”: { $error }
-workspace-group-rename-title = Rename Project
-workspace-group-rename-label = Name
-workspace-group-rename-placeholder = Leave empty to use the original name
-workspace-group-rename-button = Rename
+workspace-open-default-app-failed = Varsayılan uygulamayla açılamadı: { $error }
+workspace-reveal-failed = { $action } başarısız oldu: { $error }
+workspace-add-folder-none = Önce bir klasör açın
+workspace-add-folder-overlaps = Bu klasör zaten projede veya projenin klasörlerinden birini içeriyor
+workspace-folder-open-elsewhere = “{ $name }” başka bir pencerede zaten açık
+workspace-exclude-invalid = Hariç tutulan bazı dosya desenleri geçersiz: { $patterns }
+workspace-add-folder-failed = “{ $name }” eklenemedi: { $error }
+workspace-add-folder-skipped = Bu klasörler artık kullanılabilir olmadığı için geri yüklenmedi: { $names }
+workspace-project-saved = “{ $name }” projesi kaydedildi
+workspace-project-files = Proje Dosyaları
+workspace-project-icon-images = Görsel Dosyaları
+workspace-project-icon-change-failed = Proje simgesi değiştirilemedi: { $error }
+workspace-project-unsaved = Kaydedilmemiş
+workspace-recent-project-tag = Proje
+workspace-recent-project = { $name } (Proje)
+workspace-project-file-opened = “{ $name }” bir proje dosyasıdır
+workspace-notice-open-project = Proje Aç
+workspace-notice-trust-repository = Depoya Güven…
+workspace-title-unsaved = { $name } (Kaydedilmemiş)
+workspace-project-read-failed = “{ $name }” projesi açılamadı: { $error }
+workspace-project-invalid = “{ $name }” geçerli bir proje dosyası değil
+workspace-project-write-failed = “{ $name }” proje dosyası güncellenemedi: { $error }
+workspace-group-rename-title = Projeyi Yeniden Adlandır
+workspace-group-rename-label = Ad
+workspace-group-rename-placeholder = Özgün adı kullanmak için boş bırakın
+workspace-group-rename-button = Yeniden Adlandır
 workspace-group-count = { $name } +{ $count }
-workspace-drop-folder-ask = Add “{ $name }” as a folder, or open it?
-workspace-drop-folder-ask-copy = Add “{ $name }” as a folder, or copy it into “{ $folder }”?
-workspace-drop-folder-ask-detail = An added folder joins the project beside the current one; opening replaces the current project.
-workspace-drop-folder-add = Add
-workspace-drop-folder-open = Open
-workspace-drop-folder-copy = Copy
-workspace-drop-folder-copy-detail = An added folder joins the project beside the current one, and nothing on disk changes.
-workspace-remote-local-only = Files on a remote host can’t be opened with programs on this computer
-workspace-remote-reveal-unmapped = To show remote files here, add the local folder they are mounted at to remote.localFolders in the config file
-workspace-remote-terminal = Folders on a remote host open only in the built-in terminal; enable Terminal in Settings first
+workspace-drop-folder-ask = “{ $name }” klasör olarak eklensin mi, yoksa açılsın mı?
+workspace-drop-folder-ask-copy = “{ $name }” klasör olarak eklensin mi, yoksa “{ $folder }” içine kopyalansın mı?
+workspace-drop-folder-ask-detail = Eklenen klasör projeye geçerli klasörün yanında katılır; açmak geçerli projeyi değiştirir.
+workspace-drop-folder-add = Ekle
+workspace-drop-folder-open = Aç
+workspace-drop-folder-copy = Kopyala
+workspace-drop-folder-copy-detail = Eklenen klasör projeye geçerli klasörün yanında katılır ve diskte hiçbir şey değişmez.
+workspace-remote-local-only = Uzak ana bilgisayardaki dosyalar bu bilgisayardaki programlarla açılamaz
+workspace-remote-reveal-unmapped = Uzak dosyaları burada göstermek için bağlandıkları yerel klasörü yapılandırma dosyasındaki remote.localFolders ayarına ekleyin
+workspace-remote-terminal = Uzak ana bilgisayardaki klasörler yalnızca yerleşik terminalde açılır; önce Ayarlar’dan Terminal’i etkinleştirin
 workspace-terminal-app-fallback = Terminal
-workspace-open-app-failed = Couldn’t open “{ $app }”: { $error }
-workspace-deleted-on-disk-key = “{ $name }” was deleted from disk and wasn’t auto-saved; press { $key } to recreate it
-workspace-watch-limit = “{ $name }” has too many folders to watch live and updates when you return to the window; raise fs.inotify.max_user_watches in the distribution
-workspace-deleted-on-disk = “{ $name }” was deleted from disk and wasn’t auto-saved; save it to recreate it
-workspace-save-as-dirty-elsewhere = Couldn’t save as “{ $name }”: that file has unsaved changes in another tab
-workspace-save-conflict = Couldn’t save “{ $name }”: the file was changed by another app; choose which version to keep first
-workspace-save-failed = Couldn’t save “{ $name }”: { $error }
-workspace-save-config-utf8 = The user configuration must be UTF-8. Choose UTF-8 in “Save with Encoding”.
-workspace-save-config-private = The user configuration must be saved privately. Check write permissions for its directory.
-workspace-save-admin = Retry as Administrator…
-workspace-save-admin-cancelled = Saving as administrator was canceled
-workspace-save-admin-failed = Writing as administrator failed
-workspace-save-admin-unavailable = Can’t ask for administrator rights: no authorization agent (pkexec) is available
-workspace-save-admin-prompt = Winc wants to save “{ $name }” as administrator.
-workspace-saved = Saved { $name }
-workspace-move-already-open = The other window already has { $names } open. These tabs stayed here.
-workspace-move-saving-one = “{ $name }” is still saving and wasn’t moved
+workspace-open-app-failed = “{ $app }” açılamadı: { $error }
+workspace-deleted-on-disk-key = “{ $name }” diskten silindi ve otomatik kaydedilmedi; yeniden oluşturmak için { $key } tuşlarına basın
+workspace-watch-limit = “{ $name }” canlı izlemek için çok fazla klasör içeriyor ve pencereye döndüğünüzde güncelleniyor; dağıtımda fs.inotify.max_user_watches değerini artırın
+workspace-deleted-on-disk = “{ $name }” diskten silindi ve otomatik kaydedilmedi; yeniden oluşturmak için kaydedin
+workspace-save-as-dirty-elsewhere = “{ $name }” olarak kaydedilemedi: dosyanın başka bir sekmede kaydedilmemiş değişiklikleri var
+workspace-save-conflict = “{ $name }” kaydedilemedi: dosya başka bir uygulama tarafından değiştirildi; önce hangi sürümün korunacağını seçin
+workspace-save-failed = “{ $name }” kaydedilemedi: { $error }
+workspace-save-config-utf8 = Kullanıcı yapılandırması UTF-8 olmalıdır. “Kodlama ile Kaydet” içinden UTF-8 seçin.
+workspace-save-config-private = Kullanıcı yapılandırması özel olarak kaydedilmelidir. Dizininin yazma izinlerini kontrol edin.
+workspace-save-admin = Yönetici Olarak Yeniden Dene…
+workspace-save-admin-cancelled = Yönetici olarak kaydetme iptal edildi
+workspace-save-admin-failed = Yönetici olarak yazma başarısız oldu
+workspace-save-admin-unavailable = Yönetici hakları istenemiyor: yetkilendirme aracısı (pkexec) kullanılamıyor
+workspace-save-admin-prompt = Winc, “{ $name }” dosyasını yönetici olarak kaydetmek istiyor.
+workspace-saved = { $name } kaydedildi
+workspace-move-already-open = Diğer pencerede { $names } zaten açık. Bu sekmeler burada kaldı.
+workspace-move-saving-one = “{ $name }” hâlâ kaydediliyor ve taşınmadı
 workspace-move-saving-many = { $count ->
-        [one] { $count } file is still saving and wasn’t moved
-       *[other] { $count } files are still saving and weren’t moved
+        [one] { $count } dosya hâlâ kaydediliyor ve taşınmadı
+       *[other] { $count } dosya hâlâ kaydediliyor ve taşınmadı
     }
-workspace-drop-to-open = Drag a file or folder into the window to open it
-workspace-picker-unavailable = No file chooser is available. Install xdg-desktop-portal with a backend for your desktop, such as xdg-desktop-portal-gtk, or drag files into the window to open them
-workspace-picker-failed = Couldn’t open the file chooser: { $error }
-workspace-open-folder-failed = Couldn’t open folder “{ $name }”: { $error }
-workspace-open-folder-unreadable = Couldn’t read the contents of “{ $name }”
-workspace-recent-missing = Couldn’t find “{ $path }”; removed it from the recent list
-workspace-folder-missing = Couldn’t find “{ $path }”
-workspace-jump-list-recent = Recent Folders
-workspace-jump-list-recent-files = Recent Files
-workspace-reloaded = Reloaded { $names }
-workspace-disk-conflicts = { $names } changed on disk and conflict with unsaved changes; switch to each tab to choose which version to keep
+workspace-drop-to-open = Açmak için pencereye bir dosya veya klasör sürükleyin
+workspace-picker-unavailable = Kullanılabilir dosya seçici yok. Masaüstünüz için xdg-desktop-portal-gtk gibi bir arka uca sahip xdg-desktop-portal kurun veya açmak için dosyaları pencereye sürükleyin
+workspace-picker-failed = Dosya seçici açılamadı: { $error }
+workspace-open-folder-failed = “{ $name }” klasörü açılamadı: { $error }
+workspace-open-folder-unreadable = “{ $name }” içeriği okunamadı
+workspace-recent-missing = “{ $path }” bulunamadı; son kullanılanlar listesinden kaldırıldı
+workspace-folder-missing = “{ $path }” bulunamadı
+workspace-jump-list-recent = Son Kullanılan Klasörler
+workspace-jump-list-recent-files = Son Kullanılan Dosyalar
+workspace-reloaded = { $names } yeniden yüklendi
+workspace-disk-conflicts = { $names } diskte değişti ve kaydedilmemiş değişikliklerle conflict oluşturuyor; hangi sürümün korunacağını seçmek için ilgili sekmelere geçin
 
 ## Closing
 
-workspace-close-save-one = Do you want to save the changes you made to “{ $name }”?
-workspace-close-save-detail = Your changes will be lost if you don’t save them.
-workspace-close-save = Save
+workspace-close-save-one = “{ $name }” dosyasında yaptığınız değişiklikleri kaydetmek istiyor musunuz?
+workspace-close-save-detail = Kaydetmezseniz değişiklikleriniz kaybolur.
+workspace-close-save = Kaydet
 workspace-close-more-files = { $count ->
-        [one] …and { $count } more file
-       *[other] …and { $count } more files
+        [one] …ve { $count } dosya daha
+       *[other] …ve { $count } dosya daha
     }
 workspace-close-save-many = { $count ->
-        [one] Do you want to save the changes to the following { $count } file?
-       *[other] Do you want to save the changes to the following { $count } files?
+        [one] Aşağıdaki { $count } dosyadaki değişiklikleri kaydetmek istiyor musunuz?
+       *[other] Aşağıdaki { $count } dosyadaki değişiklikleri kaydetmek istiyor musunuz?
     }
-workspace-close-save-all = Save All
-workspace-close-dont-save = Don’t Save
-workspace-close-keep-untitled = Keep Untitled
-workspace-close-keep-detail = Keep Untitled leaves the untitled documents open outside the folder.
-workspace-reopen-tab-none = No closed tabs to reopen
+workspace-close-save-all = Tümünü Kaydet
+workspace-close-dont-save = Kaydetme
+workspace-close-keep-untitled = Adsız Belgeleri Koru
+workspace-close-keep-detail = Adsız Belgeleri Koru seçeneği, adsız belgeleri klasör dışında açık bırakır.
+workspace-reopen-tab-none = Yeniden açılacak kapatılmış sekme yok
 
 ## Notices and window
 
-workspace-notice-show-output = Show Output
-workspace-notice-install = How to Install
-workspace-notice-open-settings = Open Settings
-workspace-notices-copied = Copied the notice text
-workspace-notices-just-now = Just now
+workspace-notice-show-output = Çıktıyı Göster
+workspace-notice-install = Nasıl Kurulur
+workspace-notice-open-settings = Ayarları Aç
+workspace-notices-copied = Bildirim metni kopyalandı
+workspace-notices-just-now = Az önce
 workspace-notices-minutes-ago = { $count ->
-        [one] { $count } minute ago
-       *[other] { $count } minutes ago
+        [one] { $count } dakika önce
+       *[other] { $count } dakika önce
     }
 workspace-notices-hours-ago = { $count ->
-        [one] { $count } hour ago
-       *[other] { $count } hours ago
+        [one] { $count } saat önce
+       *[other] { $count } saat önce
     }
-workspace-format-output-title = Formatter Output
-workspace-font-missing-key = Couldn’t use the configured fonts { $fonts }; using the default font instead (press { $key } to open Settings)
-workspace-font-missing = Couldn’t use the configured fonts { $fonts }; using the default font instead
+workspace-format-output-title = Biçimlendirici Çıktısı
+workspace-font-missing-key = Yapılandırılan { $fonts } yazı tipleri kullanılamadı; yerine varsayılan yazı tipi kullanılıyor (Ayarlar’ı açmak için { $key } tuşlarına basın)
+workspace-font-missing = Yapılandırılan { $fonts } yazı tipleri kullanılamadı; yerine varsayılan yazı tipi kullanılıyor
 workspace-font-missing-item = { $key } “{ $name }”
-workspace-font-unusable = This font can’t be used; choose another font
-workspace-stdin-title = Standard Input
-workspace-stdin-read-failed = Couldn’t read standard input: { $error }
-workspace-stdin-truncated = Only the first { $size } MB of standard input was read
-workspace-backup-locked = This folder is open in another Winc window; unsaved changes in this window won’t be backed up automatically
-workspace-backup-failed = Couldn’t back up unsaved changes: { $error }
+workspace-font-unusable = Bu yazı tipi kullanılamıyor; başka bir yazı tipi seçin
+workspace-stdin-title = Standart Girdi
+workspace-stdin-read-failed = Standart girdi okunamadı: { $error }
+workspace-stdin-truncated = Standart girdinin yalnızca ilk { $size } MB’lık bölümü okundu
+workspace-backup-locked = Bu klasör başka bir Winc penceresinde açık; bu penceredeki kaydedilmemiş değişiklikler otomatik yedeklenmeyecek
+workspace-backup-failed = Kaydedilmemiş değişiklikler yedeklenemedi: { $error }
 
-workspace-recent-clear = Clear
-workspace-recent-clear-title = Clear Recent?
-workspace-recent-clear-detail = Only recent records will be removed. Files and folders on disk will stay as they are.
-workspace-recent-more = More…
+workspace-recent-clear = Temizle
+workspace-recent-clear-title = Son Kullanılanlar Temizlensin mi?
+workspace-recent-clear-detail = Yalnızca son kullanılan kayıtları kaldırılır. Diskteki dosya ve klasörler olduğu gibi kalır.
+workspace-recent-more = Daha Fazla…
 workspace-recent-remote = { $name } ({ $host })
 
-workspace-picker-snippets = { $count } snippets
-workspace-picker-snippets-placeholder = Search snippets
-workspace-picker-no-matching-snippets = No matching snippets
+workspace-picker-snippets = { $count } snippet
+workspace-picker-snippets-placeholder = Snippet ara
+workspace-picker-no-matching-snippets = Eşleşen snippet yok

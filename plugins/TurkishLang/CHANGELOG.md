@@ -1,5 +1,6 @@
 # Changelog
 
-## 0.1.0
+## 1.0.0
 
-- First version.
+- First stable version.
+- added Turkish language support.
