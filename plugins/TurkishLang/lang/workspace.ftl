@@ -696,3 +696,31 @@ workspace-recent-remote = { $name } ({ $host })
 workspace-picker-snippets = { $count } snippet
 workspace-picker-snippets-placeholder = Snippet ara
 workspace-picker-no-matching-snippets = Eşleşen snippet yok
+
+## since v0.3.1030
+
+workspace-picker-remote-containers-placeholder = Ada veya imaja göre container filtrele…
+workspace-remote-dialog-downloading = Sunucu İndiriliyor (%{ $percent })…
+workspace-picker-remote-containers = Docker Container’ları…
+workspace-picker-remote-containers-on = { $host } Üzerindeki Container’lar…
+workspace-picker-remote-no-containers = Çalışan container yok
+workspace-picker-remote-no-matching-containers = Eşleşen container yok
+workspace-remote-container-connected = Docker: { $host }
+workspace-remote-container-lost = Docker: { $host } (bağlantı kesildi)
+workspace-remote-container-stalled = Docker: { $host } (yanıt vermiyor)
+workspace-remote-downloading = { $host } için sunucu indiriliyor (%{ $percent })…
+workspace-remote-download-notice = Uzak sunucu indirilemedi: { $reason }
+workspace-remote-error-proxy = Proxy’ye bağlanılamıyor
+workspace-remote-error-proxy-auth = Proxy kimlik doğrulaması başarısız
+workspace-remote-error-timeout = İndirme zaman aşımına uğradı
+workspace-remote-error-network = İndirme sunucusuna ulaşılamıyor
+workspace-remote-error-certificate = TLS sertifika doğrulaması başarısız
+workspace-remote-error-not-found = Sunucu paketi bulunamadı (HTTP 404)
+workspace-remote-error-rate-limited = İndirme isteği hız sınırına takıldı (HTTP 403/429)
+workspace-remote-error-checksum = SHA-256 doğrulaması başarısız
+workspace-remote-import-action = İçe Aktar…
+workspace-remote-import-choose = Uzak Sunucu İkili Dosyasını Seç
+workspace-remote-import-ok = { $system } uzak sunucusu içe aktarıldı. Yeniden bağlanılıyor…
+workspace-remote-import-mismatch = Dosya { $system } uzak sunucusuyla eşleşmiyor (sürüm ve mimariyi kontrol edin)
+workspace-remote-import-read-failed = Dosya okunamadı: { $error }
+workspace-remote-import-write-failed = Önbelleğe kaydedilemedi: { $error }

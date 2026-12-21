@@ -293,3 +293,12 @@ config-lsp-command-item = { $name } içindeki her girdi bir komut string’i vey
 config-lsp-edit-conflict = “{ $field }” diskte değişti. Yapılandırmayı yeniden yükleyip düzenlemeyi tekrar deneyin.
 config-project-user-only = { $key } değerini kullanıcı config.json dosyanızda ayarlayın. Projeler sunucu komutlarını, argümanlarını veya ortam değişkenlerini ayarlayamaz
 config-move-options = Sunucu seçeneklerini taşı
+
+## since v0.3.1030
+
+config-debug-template-note = Debug girdileri için name ve type zorunludur. Bu örneği kullanmak için eğik çizgileri kaldırın.
+config-debug-draft-build = <programı debug bilgileriyle derleyen komut>
+config-debug-draft-program = <derlenen programın yolu>
+config-debug-draft-invalid = .winc/run.json dosyasında hatalar var. Düzeltip tekrar deneyin
+config-plugin-uncovered-debugger = { $key }, yalnızca "process" izninin kapsadığı bir debug adapter başlatıyor
+config-debug-request = { $name }, “launch” veya “attach” olmalıdır

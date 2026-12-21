@@ -30,3 +30,12 @@ debug-output-terminal = Program çıktısı “{ $tab }” terminal sekmesinde.
 debug-empty-stack = Duraklatılmadı
 debug-empty-variables = Gösterilecek değişken yok
 debug-empty-output = Henüz çıktı yok
+
+## since v0.3.1030
+
+debug-draft-confirm = “{ $name }” için bir debug yapılandırması oluşturulsun mu?
+debug-draft-detail = Henüz bir debug yapılandırması yok. Winc, .winc/run.json dosyasına bir tane kaydeder ve hata ayıklamayı başlatır.
+debug-draft-detail-fill = Henüz bir debug yapılandırması yok. Winc, derleme komutunu ve programı doldurabilmeniz için .winc/run.json dosyasına bir tane kaydedip açar.
+debug-draft-action = Oluştur
+debug-draft-no-compiler = “{ $name }” bulunamadı. Kurun ve tekrar deneyin
+debug-draft-failed = Debug yapılandırması eklenemedi: { $error }

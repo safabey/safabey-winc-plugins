@@ -1141,8 +1141,8 @@ settings-plugin-provides-replaced = Değiştirilen Kısayollar
 settings-plugin-provides-snippets = Snippet’ler
 settings-plugin-provides-dialogs = İletişim Kutuları
 settings-plugin-provides-servers = Dil Sunucuları
-settings-plugin-provides-formatters = Biçimlendiriciler
-settings-plugin-provides-fixers = Düzelticiler
+settings-plugin-provides-formatters = Formatter'lar
+settings-plugin-provides-fixers = Fixer'lar
 settings-plugin-provides-editor = Editör Varsayılanları
 settings-plugin-provides-format-on-save = Kaydederken Biçimlendir
 settings-plugin-provides-languages = Diller
@@ -1163,3 +1163,13 @@ settings-plugin-remembered-none = Yok
 settings-plugin-dialog-project = Bu Proje
 settings-plugin-dialog-apply = Uygula
 settings-plugin-dialog-palette = { $name }: { $title }
+
+## since v0.3.1030
+
+settings-lsp-problems = Sorunlar Paneli
+settings-lsp-problems-desc = Dil sunucularından ve eklentilerden gelen hata ve uyarıları dosyaya göre listeleyen bir panel açan durum çubuğu düğmesini göster
+settings-group-debug-adapters = Debug Adapter Komutları (Yalnızca Yerel Projeler)
+settings-plugin-shown-sidebar = Kenar Çubuğu Düğmesi
+settings-plugin-hidden-sidebar = Kenar çubuğu dosyaları göstermiyor
+settings-plugin-provides-debuggers = Debugger’lar
+settings-plugin-provides-localizations = Arayüz dilleri

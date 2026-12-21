@@ -115,3 +115,7 @@ lsp-install-requires = “{ $command }” komutunu çalıştırmak için { $tool
 lsp-install-typescript-guide = TypeScript 7 için “tsc --lsp --stdio” seçin. Eski sunucu için projede TypeScript 5 veya 6 kullanın, ardından “{ $command }” komutunu çalıştırın.
 lsp-install-path = Kurulum tamamlandı ancak Winc “{ $server }” sunucusunu bulamadı. Dizininin PATH üzerinde olduğunu kontrol edin.
 lsp-install-with-terminal = Terminali etkinleştir ve kur
+
+## since v0.3.1030
+
+lsp-problems-title = Sorunlar

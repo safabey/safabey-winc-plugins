@@ -534,3 +534,18 @@ cmd-new-plugin = Eklentiler: Yeni Eklenti…
 cmd-edit-snippets = Snippet'leri Düzenle
 cmd-edit-project-snippets = Proje Snippet'lerini Düzenle
 completion-kind-snippet = Snippet
+
+## since v0.3.1030
+
+cmd-go-to-definition-beside = Tanımı Yanda Aç
+cmd-toggle-problems = Sorunları Göster veya Gizle
+cmd-open-in-browser = Tarayıcıda Aç
+cmd-start-debugging = Hata Ayıklamayı Başlat veya Sürdür
+cmd-stop-debugging = Hata Ayıklamayı Durdur
+cmd-restart-debugging = Hata Ayıklamayı Yeniden Başlat
+cmd-pause-debugging = Hata Ayıklamayı Duraklat
+cmd-step-over = Üzerinden Adımla
+cmd-step-into = İçine Adımla
+cmd-step-out = Dışına Adımla
+cmd-toggle-breakpoint = Breakpoint’i Aç/Kapat
+cmd-show-debug-panel = Hata Ayıklama Panelini Göster
