@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- Added `auto` (default) and `custom` options to the `theme` settings. When `auto` is chosen, `--theme` is omitted so the theme defined in Markdown frontmatter is respected.
+- Added `allowLocalFiles` (`--allow-local-files`) and `allowHTML` (`--html`) settings. Both disabled by default for untrusted Markdown files.
+- Removed the separate `Export to Slides with custom theme` command and merged it into `Export to Slides` command. When `theme` is set to `custom`, Marp CLI uses `--theme-set`.
+
 ## 0.1.1
 
 - Added required folder input (`themeDirInput`) before running custom-theme exports when `customThemeDir` is not set.
@@ -9,7 +15,7 @@
 
 ## 0.1.0
 
-- Added export support from Markdown files to **PDF** and **PPTX** slides using *Marp CLI*.
+- Added export support from Markdown files to **PDF** and **PPTX** slides using _Marp CLI_.
 - Added toolbar button and menu integration for quick export.
 - Added command palette actions for format-specific and custom-theme exports.
 - Added settings for preferred export format (`pdf`, `pptx`), predefined themes, and custom theme folder path.

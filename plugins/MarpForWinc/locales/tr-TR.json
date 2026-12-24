@@ -3,22 +3,31 @@
   "plugin.description": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır.",
 
   "setting.exportFormat.title": "Dışarı aktarım formatı",
-  "setting.exportFormat.description": "Araç çubuğu üzerindeki butona bastığında dışarı aktarmak istediğin formatı belirle. Diğer formatlara her zaman komut paleti ile erişebilirsin.",
+  "setting.exportFormat.description": "Araç çubuğu üzerindeki butona bastığınızda dışarı aktarmak istediğiniz formatı belirleyin. Diğer formatlara her zaman komut paleti ile erişebilirsiniz.",
   "setting.exportFormat.pdf": "PDF",
   "setting.exportFormat.pptx": "PPTX",
 
+  "setting.allowLocalFiles.title": "Yerel dosyalara izin ver",
+  "setting.allowLocalFiles.longDesc": "Marp CLI'nın `--allow-local-files` argümanıyla görseller gibi yerel dosyaları işlemesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
+  "setting.allowLocalFiles.shortDesc": "Görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
+
+  "setting.allowHTML.title": "HTML'ye izin ver",
+  "setting.allowHTML.longDesc": "Marp CLI'nın `--html` argümanıyla HTML işlemesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
+  "setting.allowHTML.shortDesc": "HTML işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
+
   "setting.theme.title": "Slayt teması",
-  "setting.theme.description": "Slaytların için bir tema seç.",
+  "setting.theme.description": "Slaytlarınız için bir tema seçin.",
+  "setting.theme.auto": "auto",
   "setting.theme.default": "default",
   "setting.theme.gaia": "gaia",
   "setting.theme.uncover": "uncover",
+  "setting.theme.custom": "custom",
 
   "setting.customThemeDir.title": "Özel tema klasörü",
-  "setting.customThemeDir.description": ".css dosyaları içeren özel tema klasörünün yolunu gir. Şimdilik komut paletinden kullanılmaya uygun.",
+  "setting.customThemeDir.description": ".css dosyaları içeren özel tema klasörünün yolunu girin.",
   "setting.customThemeDir.placeholder": "Ayarlanmadı",
 
   "command.exportSlides": "Slayt olarak aktar",
-  "command.exportSlidesWithCustomTheme": "Slayt olarak özel temayla aktar",
   "command.exportSlidesAsPDF": "Slaytları PDF olarak aktar",
   "command.exportSlidesAsPPTX": "Slaytları PPTX olarak aktar",
 

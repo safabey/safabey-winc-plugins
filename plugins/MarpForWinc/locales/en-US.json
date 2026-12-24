@@ -7,18 +7,27 @@
   "setting.exportFormat.pdf": "PDF",
   "setting.exportFormat.pptx": "PPTX",
 
+  "setting.allowLocalFiles.title": "Allow Local Files",
+  "setting.allowLocalFiles.longDesc": "Allow Marp CLI to access local files like images during the export process by passing `--allow-local-files`. Enable only for trusted Markdown files.",
+  "setting.allowLocalFiles.shortDesc": "Render local files like images. Enable only for trusted Markdown files.",
+
+  "setting.allowHTML.title": "Allow HTML",
+  "setting.allowHTML.longDesc": "Allow Marp CLI to render raw HTML during the export process by passing `--html`. Enable only for trusted Markdown files.",
+  "setting.allowHTML.shortDesc": "Render raw HTML. Enable only for trusted Markdown files.",
+
   "setting.theme.title": "Slides theme",
   "setting.theme.description": "Select a theme for your slides.",
+  "setting.theme.auto": "auto",
   "setting.theme.default": "default",
   "setting.theme.gaia": "gaia",
   "setting.theme.uncover": "uncover",
+  "setting.theme.custom": "custom",
 
   "setting.customThemeDir.title": "Custom theme directory",
-  "setting.customThemeDir.description": "Path to a folder containing custom .css theme files. Run from the command palette for now.",
+  "setting.customThemeDir.description": "Path to a folder containing custom .css theme files.",
   "setting.customThemeDir.placeholder": "Not set",
 
   "command.exportSlides": "Export to Slides",
-  "command.exportSlidesWithCustomTheme": "Export to Slides with custom theme",
   "command.exportSlidesAsPDF": "Export to Slides as PDF",
   "command.exportSlidesAsPPTX": "Export to Slides as PPTX",
 

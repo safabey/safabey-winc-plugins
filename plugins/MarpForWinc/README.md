@@ -4,12 +4,12 @@ English · [Türkçe](README.tr-TR.md)
 
 Export Markdown files to PDF or PPTX as Slides with [Marp CLI](https://marp.app/). The exported file is written next to the source file with the same name and opened when the export finishes.
 
-Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. The button runs [Marp CLI](https://marp.app/) in terminal silently in the background.
+Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. The button runs [Marp CLI](https://marp.app/) silently in the background.
 
 ## Requirements
 
 - Marp CLI on the `PATH`
-- A compatible browser installed for **PDF** or **PPTX** export: *Google Chrome*, *Microsoft Edge*, or *Mozilla Firefox*. (Keep it up to date if conversion fails.)
+- A compatible browser installed for **PDF** or **PPTX** export: _Google Chrome_, _Microsoft Edge_, or _Mozilla Firefox_. (Keep it up to date if conversion fails.)
 
 | Platform | Install Marp CLI                                                                                                                                |
 | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -25,24 +25,27 @@ Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. Th
 
 ## Commands
 
-| Command                             | Output                     | Notes                                                                                                                  |
-| ----------------------------------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Export to Slides                    | `<name>.<preferred-format>` | Toolbar button command. Exports `.md` using the **preferred format** and **predefined theme**. Opens the result.      |
-| Export to Slides with custom theme  | `<name>.<preferred-format>` | Exports `.md` using the **preferred format** and `--theme-set` with the **custom theme directory**. Opens the result. |
-| Export to Slides as PDF             | `<name>.pdf`                | Exports `.md` as **PDF** with **predefined theme** and opens the result.                                              |
-| Export to Slides as PPTX            | `<name>.pptx`               | Exports `.md` as **PPTX** with **predefined theme** and opens the result.                                             |
+| Command                  | Output                      | Notes                                                                                   |
+| ------------------------ | --------------------------- | --------------------------------------------------------------------------------------- |
+| Export to Slides         | `<name>.<preferred-format>` | Toolbar button command. Exports `.md` using the **preferred format**. Opens the result. |
+| Export to Slides as PDF  | `<name>.pdf`                | Exports `.md` as **PDF** and opens the result.                                          |
+| Export to Slides as PPTX | `<name>.pptx`               | Exports `.md` as **PPTX** and opens the result.                                         |
 
 ## Settings
 
-| Setting                | Default | Description                                              |
-| ---------------------- | ------- | -------------------------------------------------------- |
-| Format to Export       | pdf     | Preferred export format (**pdf** or **pptx**).           |
-| Slides theme           | default | Predefined theme (**default**, **gaia** or **uncover**). |
-| Custom theme directory |         | Path to a folder containing custom `.css` theme files.   |
+| Setting                | Default | Description                                                                                                                   |
+| ---------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Format to Export       | pdf     | Preferred export format [**pdf**, **pptx**]                                                                                   |
+| Allow Local Files      | off     | Allow Marp CLI to access local files like images during the export process via `--allow-local-files`. Use trusted files only. |
+| Allow HTML             | off     | Allow Marp CLI to render raw HTML during the export process via `--html`. Use trusted files only.                             |
+| Slides theme           | auto    | Theme options [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` respects the Markdown frontmatter.           |
+| Custom theme directory |         | Path to a folder containing custom `.css` theme files. Used only when **Slides theme** is set to `custom`.                    |
 
 ## Known limits
 
+- _Marp CLI_ blocks local files by default. So Markdown files referencing local images export without them unless `Allow Local Files` is enabled for that export. (Enable only for trusted files.)
+- _Marp CLI_ blocks rendering raw HTML by default. So Markdown files using raw HTML export without them unless `Allow HTML` is enabled for that export. (Enable only for trusted files.)
 - An existing file with the same name is overwritten without asking. **Be sure what you are doing!**
 - Untitled documents cannot be exported. Save the document first.
-- Not tested in remote hosts and WSL projects.
-- Not tested for Linux and macOS. But it should work.
+- Not tested on remote hosts and WSL projects.
+- Not tested on Linux and macOS. But it should work.

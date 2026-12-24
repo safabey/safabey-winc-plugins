@@ -4,12 +4,12 @@
 
 Markdown dosyalarını [Marp CLI](https://marp.app/) kullanarak PDF veya PPTX formatında dışarı aktarır. Aktarılan dosya kaynak dosyanın yanına aynı isimle kaydedilir. Aktarım tamamlandığında varsayılan uygulama ile dosya açılır.
 
-Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona basıldığında arkaplandaki terminalde [Marp CLI](https://marp.app/) çalışır.
+Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona basıldığında arka planda [Marp CLI](https://marp.app/) çalışır.
 
 ## Gereksinimler
 
 - `PATH` sistem değişkenine Marp CLI eklenmelidir.
-- **PDF** veya **PPTX** aktarımı için desteklenen tarayıcılardan biri kurulu olmalıdır: *Google Chrome*, *Microsoft Edge* veya *Mozilla Firefox*. (Aktarım hata verirse öncelikle tarayıcı sürümlerinin güncelliğini kontrol ediniz.)
+- **PDF** veya **PPTX** aktarımı için desteklenen tarayıcılardan biri kurulu olmalıdır: _Google Chrome_, _Microsoft Edge_ veya _Mozilla Firefox_. (Export hata verirse öncelikle tarayıcı sürümlerinin güncelliğini kontrol ediniz.)
 
 | Platform | Marp CLI kurulumu                                                                                                                            |
 | -------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -25,24 +25,27 @@ Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona
 
 ## Komutlar
 
-| Komut                            | Çıktı                          | Notlar                                                                                                                |
-| -------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| Slayt olarak aktar               | `<dosya-ismi>.<seçili-format>` | Araç çubuğu butonu komutu. `.md` dosyasını **seçili format** ve **ön tanımlı tema** ile dışarı aktarır. Çıktıyı açar. |
-| Slayt olarak özel temayla aktar  | `<dosya-ismi>.<seçili-format>` | `.md` dosyasını **seçili format** ve `--theme-set` **özel tema yolu** ile dışarı aktarır. Çıktıyı açar.               |
-| Slaytları PDF olarak aktar       | `<dosya-ismi>.pdf`             | `.md` dosyasını **PDF** olarak **ön tanımlı tema** ile dışarı aktarır. Çıktıyı açar.                                  |
-| Slaytları PPTX olarak aktar      | `<dosya-ismi>.pptx`            | `.md` dosyasını **PPTX** olarak **ön tanımlı tema** ile dışarı aktarır. Çıktıyı açar.                                 |
+| Komut                       | Çıktı                          | Notlar                                                                                         |
+| --------------------------- | ------------------------------ | ---------------------------------------------------------------------------------------------- |
+| Slayt olarak aktar          | `<dosya-ismi>.<seçili-format>` | Araç çubuğu butonu komutu. `.md` dosyasını **seçili format** ile dışarı aktarır. Çıktıyı açar. |
+| Slaytları PDF olarak aktar  | `<dosya-ismi>.pdf`             | `.md` dosyasını **PDF** ile dışarı aktarır. Çıktıyı açar.                                      |
+| Slaytları PPTX olarak aktar | `<dosya-ismi>.pptx`            | `.md` dosyasını **PPTX** ile dışarı aktarır. Çıktıyı açar.                                     |
 
 ## Ayarlar
 
-| Ayar                   | Varsayılan | Açıklama                                                          |
-| ---------------------- | ---------- | ----------------------------------------------------------------- |
-| Dışarı aktarım formatı | pdf        | Tercih edilen çıktı formatı (**pdf** veya **pptx**).              |
-| Slayt teması           | default    | Ön tanımlı tema tercihi (**default**, **gaia** veya **uncover**). |
-| Özel tema klasörü      |            | `.css` dosyaları içeren özel tema klasör yolu.                    |
+| Ayar                     | Varsayılan | Açıklama                                                                                                                                             |
+| ------------------------ | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dışarı aktarım formatı   | pdf        | Tercih edilen çıktı formatı [**pdf**, **pptx**]                                                                                                      |
+| Yerel dosyalara izin ver | kapalı     | `--allow-local-files` argümanıyla görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin. |
+| HTML'ye izin ver         | kapalı     | `--html` argümanıyla HTML işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                         |
+| Slayt teması             | auto       | Tema tercihi [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` seçilirse Markdown dosyasında belirtilen tercihler uygulanır.        |
+| Özel tema klasörü        |            | `.css` dosyaları içeren özel tema klasör yolu. `Slayt teması`, `custom` seçilirse kullanılır.                                                        |
 
 ## Bilinen sınırlılıklar
 
-- Aynı isimle bir dosya bulunuyorsa sormadan üzerine yazar. **Ne yaptığından emin ol! :D**
-- Kaydedilmemiş dosyalar dışarı aktarılamaz. Öncelikle dosyayı kaydetmen gerek.
+- _Marp CLI_, varsayılan olarak yerel dosyaların işlenmesine müsaade etmez. `Yerel dosyalara izin ver` aktif edilmediği sürece yerel görseller çıktıda gözükmeyecektir. (Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.)
+- _Marp CLI_, varsayılan olarak HTML işlenmesine müsaade etmez. `HTML'ye izin ver` aktif edilmediği sürece işlenmiş HTML çıktıda gözükmeyecektir. (Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.)
+- Aynı isimle bir dosya bulunuyorsa sormadan üzerine yazar. **Ne yaptığınızdan emin olun! :D**
+- Kaydedilmemiş dosyalar dışarı aktarılamaz. Öncelikle dosyayı kaydetmeniz gerek.
 - Uzak sunucu ve WSL projelerinde test edilmedi.
-- Linux ve macOS için test edilmedi. Ancak çalışması beklenir.
+- Linux ve macOS üzerinde test edilmedi. Ancak çalışması beklenir.

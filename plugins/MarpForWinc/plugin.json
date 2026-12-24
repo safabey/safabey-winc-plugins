@@ -6,10 +6,16 @@
   "id": "safabey.marpforwinc",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "winc": ">=0.3.1030",
   "permissions": [{ "kind": "process", "command": "marp" }],
-  "requires": [{"program": "marp", "message": "%message.marpNotFound%", "url": "https://github.com/marp-team/marp-cli/releases"}],
+  "requires": [
+    {
+      "program": "marp",
+      "message": "%message.marpNotFound%",
+      "url": "https://github.com/marp-team/marp-cli/releases"
+    }
+  ],
   "contributes": {
     "settings": [
       {
@@ -18,24 +24,39 @@
         "description": "%setting.exportFormat.description%",
         "type": "choice",
         "options": ["pdf", "pptx"],
-        "optionLabels": [
-          "%setting.exportFormat.pdf%",
-          "%setting.exportFormat.pptx%"
-        ],
+        "optionLabels": ["%setting.exportFormat.pdf%", "%setting.exportFormat.pptx%"],
         "default": "pdf"
+      },
+      {
+        "key": "allowLocalFiles",
+        "title": "%setting.allowLocalFiles.title%",
+        "description": "%setting.allowLocalFiles.longDesc%",
+        "type": "boolean",
+        "default": false,
+        "flag": "--allow-local-files"
+      },
+      {
+        "key": "allowHTML",
+        "title": "%setting.allowHTML.title%",
+        "description": "%setting.allowHTML.longDesc%",
+        "type": "boolean",
+        "default": false,
+        "flag": "--html"
       },
       {
         "key": "theme",
         "title": "%setting.theme.title%",
         "description": "%setting.theme.description%",
         "type": "choice",
-        "options": ["default", "gaia", "uncover"],
+        "options": ["auto", "default", "gaia", "uncover", "custom"],
         "optionLabels": [
+          "%setting.theme.auto%",
           "%setting.theme.default%",
           "%setting.theme.gaia%",
-          "%setting.theme.uncover%"
+          "%setting.theme.uncover%",
+          "%setting.theme.custom%"
         ],
-        "default": "default"
+        "default": "auto"
       },
       {
         "key": "customThemeDir",
@@ -64,6 +85,26 @@
     ],
     "inputs": [
       {
+        "key": "allowLocalFilesInput",
+        "title": "%setting.allowLocalFiles.title%",
+        "description": "%setting.allowLocalFiles.shortDesc%",
+        "type": "boolean",
+        "default": "${setting:allowLocalFiles}",
+        "required": true,
+        "remember": false,
+        "flag": "--allow-local-files"
+      },
+      {
+        "key": "allowHTMLInput",
+        "title": "%setting.allowHTML.title%",
+        "description": "%setting.allowHTML.shortDesc%",
+        "type": "boolean",
+        "default": "${setting:allowHTML}",
+        "required": true,
+        "remember": false,
+        "flag": "--html"
+      },
+      {
         "key": "themeDirInput",
         "title": "%setting.customThemeDir.title%",
         "type": "folder",
@@ -78,8 +119,8 @@
         "command": "marp",
         "shell": false,
         "args": [
-          "--theme",
-          "${setting:theme}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
           "--${setting:exportFormat}",
           "${file:path}"
         ],
@@ -87,16 +128,40 @@
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
-        "when": { "languages": ["markdown"] }
+        "when": { "languages": ["markdown"], "settings": { "theme": "auto" } }
       },
       {
-        "id": "export-slides-custom-theme",
-        "title": "%command.exportSlidesWithCustomTheme%",
+        "id": "export-slides",
+        "title": "%command.exportSlides%",
+        "command": "marp",
+        "shell": false,
+        "args": [
+          "--theme",
+          "${setting:theme}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
+          "--${setting:exportFormat}",
+          "${file:path}"
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
+        "when": {
+          "languages": ["markdown"],
+          "settings": { "theme": ["default", "gaia", "uncover"] }
+        }
+      },
+      {
+        "id": "export-slides",
+        "title": "%command.exportSlides%",
         "command": "marp",
         "shell": false,
         "args": [
           "--theme-set",
           "${input:themeDirInput}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
           "--${setting:exportFormat}",
           "${file:path}"
         ],
@@ -104,7 +169,27 @@
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
-        "when": { "languages": ["markdown"] }
+        "when": {
+          "languages": ["markdown"],
+          "settings": { "theme": "custom" }
+        }
+      },
+      {
+        "id": "export-slides-pdf",
+        "title": "%command.exportSlidesAsPDF%",
+        "command": "marp",
+        "shell": false,
+        "args": [
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
+          "--pdf",
+          "${file:path}"
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.pdf" },
+        "when": { "languages": ["markdown"], "settings": { "theme": "auto" } }
       },
       {
         "id": "export-slides-pdf",
@@ -114,6 +199,8 @@
         "args": [
           "--theme",
           "${setting:theme}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
           "--pdf",
           "${file:path}"
         ],
@@ -121,7 +208,49 @@
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.pdf" },
-        "when": { "languages": ["markdown"] }
+        "when": {
+          "languages": ["markdown"],
+          "settings": { "theme": ["default", "gaia", "uncover"] }
+        }
+      },
+      {
+        "id": "export-slides-pdf",
+        "title": "%command.exportSlidesAsPDF%",
+        "command": "marp",
+        "shell": false,
+        "args": [
+          "--theme-set",
+          "${input:themeDirInput}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
+          "--pdf",
+          "${file:path}"
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.pdf" },
+        "when": {
+          "languages": ["markdown"],
+          "settings": { "theme": "custom" }
+        }
+      },
+      {
+        "id": "export-slides-pptx",
+        "title": "%command.exportSlidesAsPPTX%",
+        "command": "marp",
+        "shell": false,
+        "args": [
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
+          "--pptx",
+          "${file:path}"
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
+        "when": { "languages": ["markdown"], "settings": { "theme": "auto" } }
       },
       {
         "id": "export-slides-pptx",
@@ -131,6 +260,8 @@
         "args": [
           "--theme",
           "${setting:theme}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
           "--pptx",
           "${file:path}"
         ],
@@ -138,7 +269,32 @@
         "in": "background",
         "save": "file",
         "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
-        "when": { "languages": ["markdown"] }
+        "when": {
+          "languages": ["markdown"],
+          "settings": { "theme": ["default", "gaia", "uncover"] }
+        }
+      },
+      {
+        "id": "export-slides-pptx",
+        "title": "%command.exportSlidesAsPPTX%",
+        "command": "marp",
+        "shell": false,
+        "args": [
+          "--theme-set",
+          "${input:themeDirInput}",
+          "${input:allowLocalFilesInput}",
+          "${input:allowHTMLInput}",
+          "--pptx",
+          "${file:path}"
+        ],
+        "cwd": "${file:dir}",
+        "in": "background",
+        "save": "file",
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.pptx" },
+        "when": {
+          "languages": ["markdown"],
+          "settings": { "theme": "custom" }
+        }
       }
     ]
   }
