@@ -6,7 +6,7 @@
   "id": "safabey.marpforwinc",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "winc": ">=0.3.1030",
   "permissions": [{ "kind": "process", "command": "marp" }],
   "requires": [

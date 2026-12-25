@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1
+
+- Clarified in the READMEs that exports open an options dialog before running Marp CLI.
+- Clarified that `theme: custom` makes themes in the custom folder available, while the Markdown frontmatter still selects the theme (e.g., `theme: corporate`).
+- Clarified in the READMEs and locales that Marp CLI keeps a safe set of HTML elements by default and `Allow HTML` (`--html`) is only needed beyond that set (such as `style` attributes and scripts).
+
 ## 0.3.0
 
 - Added `exportFormatInput` input so the export format (`pdf` or `pptx`) can be chosen per export.

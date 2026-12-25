@@ -13,8 +13,8 @@
   "setting.allowLocalFiles.shortDesc": "Görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
 
   "setting.allowHTML.title": "HTML'ye izin ver",
-  "setting.allowHTML.longDesc": "Marp CLI'nın `--html` argümanıyla HTML işlemesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
-  "setting.allowHTML.shortDesc": "HTML işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
+  "setting.allowHTML.longDesc": "Marp CLI'nın `--html` argümanıyla güvenli setin dışındaki HTML elemanlarını işlemesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
+  "setting.allowHTML.shortDesc": "Güvenli set dışındaki HTML elemanlarının işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.",
 
   "setting.theme.title": "Slayt teması",
   "setting.theme.description": "Slaytlarınız için bir tema seçin.",

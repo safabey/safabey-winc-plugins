@@ -4,7 +4,7 @@
 
 Markdown dosyalarını [Marp CLI](https://marp.app/) kullanarak PDF veya PPTX formatında dışarı aktarır. Aktarılan dosya kaynak dosyanın yanına aynı isimle kaydedilir. Aktarım tamamlandığında varsayılan uygulama ile dosya açılır.
 
-Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona basıldığında arka planda [Marp CLI](https://marp.app/) çalışır.
+Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona basıldığında beliren dışarı aktarım seçenekleri seçildikten sonra [Marp CLI](https://marp.app/) çalışır.
 
 ## Gereksinimler
 
@@ -33,18 +33,18 @@ Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona
 
 ## Ayarlar
 
-| Ayar                     | Varsayılan | Açıklama                                                                                                                                             |
-| ------------------------ | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Dışarı aktarım formatı   | pdf        | Tercih edilen çıktı formatı [**pdf**, **pptx**]                                                                                                      |
-| Yerel dosyalara izin ver | kapalı     | `--allow-local-files` argümanıyla görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin. |
-| HTML'ye izin ver         | kapalı     | `--html` argümanıyla HTML işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                         |
-| Slayt teması             | auto       | Tema tercihi [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` seçilirse Markdown dosyasında belirtilen tercihler uygulanır.        |
-| Özel tema klasörü        |            | `.css` dosyaları içeren özel tema klasör yolu. `Slayt teması`, `custom` seçilirse kullanılır.                                                        |
+| Ayar                     | Varsayılan | Açıklama                                                                                                                                                                                                                                                                 |
+| ------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Dışarı aktarım formatı   | pdf        | Tercih edilen çıktı formatı [**pdf**, **pptx**]                                                                                                                                                                                                                          |
+| Yerel dosyalara izin ver | kapalı     | `--allow-local-files` argümanıyla görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                                                                                                     |
+| HTML'ye izin ver         | kapalı     | `--html` argümanıyla güvenli HTML elemanları dışındaki yapıların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                                                                                                      |
+| Slayt teması             | auto       | Tema tercihi [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` seçilirse Markdown dosyasında belirtilen tercihler uygulanır.                                                                                                                            |
+| Özel tema klasörü        |            | `.css` dosyaları içeren özel tema klasör yolu. `Slayt teması`, `custom` seçilirse kullanılır. Bu şekilde özel tanımlı temaların kullanımına müsaade edilir. Temaların kullanımı için Markdown dosyası içerisinde ifade edilmesi gerekmektedir (Ör. `theme: benimTemam`). |
 
 ## Bilinen sınırlılıklar
 
 - _Marp CLI_, varsayılan olarak yerel dosyaların işlenmesine müsaade etmez. `Yerel dosyalara izin ver` aktif edilmediği sürece yerel görseller çıktıda gözükmeyecektir. (Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.)
-- _Marp CLI_, varsayılan olarak HTML işlenmesine müsaade etmez. `HTML'ye izin ver` aktif edilmediği sürece işlenmiş HTML çıktıda gözükmeyecektir. (Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.)
+- _Marp CLI_, varsayılan olarak sadece basit ve birtakım güvenli kabul edilen HTML elemanlarının işlenmesine müsaade eder. Bu sınırların ötesinde `style` nitelikleri ve `script` öğeleri gibi ihtiyaçlarınız varsa `HTML'ye izin ver` seçeneğinin aktif edilmesi gerekir. (Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.)
 - Aynı isimle bir dosya bulunuyorsa sormadan üzerine yazar. **Ne yaptığınızdan emin olun! :D**
 - Kaydedilmemiş dosyalar dışarı aktarılamaz. Öncelikle dosyayı kaydetmeniz gerek.
 - Uzak sunucu ve WSL projelerinde test edilmedi.

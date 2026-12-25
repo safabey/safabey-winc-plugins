@@ -13,8 +13,8 @@
   "setting.allowLocalFiles.shortDesc": "Render local files like images. Enable only for trusted Markdown files.",
 
   "setting.allowHTML.title": "Allow HTML",
-  "setting.allowHTML.longDesc": "Allow Marp CLI to render raw HTML during the export process by passing `--html`. Enable only for trusted Markdown files.",
-  "setting.allowHTML.shortDesc": "Render raw HTML. Enable only for trusted Markdown files.",
+  "setting.allowHTML.longDesc": "Allow Marp CLI to render HTML beyond the default safe set during the export process by passing `--html`. Enable only for trusted Markdown files.",
+  "setting.allowHTML.shortDesc": "Render render HTML beyond the default safe set. Enable only for trusted Markdown files.",
 
   "setting.theme.title": "Slides theme",
   "setting.theme.description": "Select a theme for your slides.",
