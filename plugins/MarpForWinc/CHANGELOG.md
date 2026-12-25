@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+- Added `exportFormatInput` input so the export format (`pdf` or `pptx`) can be chosen per export.
+
 ## 0.2.0
 
 - Added `auto` (default) and `custom` options to the `theme` settings. When `auto` is chosen, `--theme` is omitted so the theme defined in Markdown frontmatter is respected.

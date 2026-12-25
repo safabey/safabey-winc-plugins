@@ -6,7 +6,7 @@
   "id": "safabey.marpforwinc",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "winc": ">=0.3.1030",
   "permissions": [{ "kind": "process", "command": "marp" }],
   "requires": [
@@ -21,7 +21,7 @@
       {
         "key": "exportFormat",
         "title": "%setting.exportFormat.title%",
-        "description": "%setting.exportFormat.description%",
+        "description": "%setting.exportFormat.longDesc%",
         "type": "choice",
         "options": ["pdf", "pptx"],
         "optionLabels": ["%setting.exportFormat.pdf%", "%setting.exportFormat.pptx%"],
@@ -85,6 +85,17 @@
     ],
     "inputs": [
       {
+        "key": "exportFormatInput",
+        "title": "%setting.exportFormat.title%",
+        "description": "%setting.exportFormat.shortDesc%",
+        "type": "choice",
+        "options": ["pdf", "pptx"],
+        "default": "${setting:exportFormat}",
+        "optionLabels": ["%setting.exportFormat.pdf%", "%setting.exportFormat.pptx%"],
+        "required": true,
+        "remember": true
+      },
+      {
         "key": "allowLocalFilesInput",
         "title": "%setting.allowLocalFiles.title%",
         "description": "%setting.allowLocalFiles.shortDesc%",
@@ -121,13 +132,13 @@
         "args": [
           "${input:allowLocalFilesInput}",
           "${input:allowHTMLInput}",
-          "--${setting:exportFormat}",
+          "--${input:exportFormatInput}",
           "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
         "save": "file",
-        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${input:exportFormatInput}" },
         "when": { "languages": ["markdown"], "settings": { "theme": "auto" } }
       },
       {
@@ -140,13 +151,13 @@
           "${setting:theme}",
           "${input:allowLocalFilesInput}",
           "${input:allowHTMLInput}",
-          "--${setting:exportFormat}",
+          "--${input:exportFormatInput}",
           "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
         "save": "file",
-        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${input:exportFormatInput}" },
         "when": {
           "languages": ["markdown"],
           "settings": { "theme": ["default", "gaia", "uncover"] }
@@ -162,13 +173,13 @@
           "${input:themeDirInput}",
           "${input:allowLocalFilesInput}",
           "${input:allowHTMLInput}",
-          "--${setting:exportFormat}",
+          "--${input:exportFormatInput}",
           "${file:path}"
         ],
         "cwd": "${file:dir}",
         "in": "background",
         "save": "file",
-        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${setting:exportFormat}" },
+        "output": { "to": "open", "path": "${file:dir}/${file:stem}.${input:exportFormatInput}" },
         "when": {
           "languages": ["markdown"],
           "settings": { "theme": "custom" }

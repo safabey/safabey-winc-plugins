@@ -3,7 +3,8 @@
   "plugin.description": "Export Markdown files as slides to PDF or PPTX with Marp CLI.",
 
   "setting.exportFormat.title": "Format to export",
-  "setting.exportFormat.description": "Select the format used by the toolbar export button. You can still use the command palette for other formats.",
+  "setting.exportFormat.longDesc": "Default format for Export to Slides. You can still change it when exporting or use the command palette.",
+  "setting.exportFormat.shortDesc": "Export format.",
   "setting.exportFormat.pdf": "PDF",
   "setting.exportFormat.pptx": "PPTX",
 

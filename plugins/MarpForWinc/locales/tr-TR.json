@@ -3,7 +3,8 @@
   "plugin.description": "Markdown dosyalarınızı Marp CLI kullanarak PDF veya PPTX slaytları olarak dışa aktarır.",
 
   "setting.exportFormat.title": "Dışarı aktarım formatı",
-  "setting.exportFormat.description": "Araç çubuğu üzerindeki butona bastığınızda dışarı aktarmak istediğiniz formatı belirleyin. Diğer formatlara her zaman komut paleti ile erişebilirsiniz.",
+  "setting.exportFormat.longDesc": "Slayt olarak aktar komutu için varsayılan dışa aktarım formatını belirleyin. Dışa aktarım sırasında veya komut paleti üzerinden diğer formatları da seçebilirsiniz.",
+  "setting.exportFormat.shortDesc": "Dışarı aktarmak istediğiniz formatı belirleyin.",
   "setting.exportFormat.pdf": "PDF",
   "setting.exportFormat.pptx": "PPTX",
 
