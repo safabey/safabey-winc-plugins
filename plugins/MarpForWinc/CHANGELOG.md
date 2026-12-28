@@ -2,6 +2,7 @@
 
 ## 0.3.3
 
+- Added custom theme usage example to READMEs.
 - Removed the duplicate word in the English `Allow HTML` text. (`setting.allowHTML.shortDesc` in _en-US.json_)
 
 ## 0.3.2

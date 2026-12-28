@@ -33,13 +33,36 @@ Markdown projelerinde araç çubuğuna "Slayt olarak aktar" butonu ekler. Butona
 
 ## Ayarlar
 
-| Ayar                     | Varsayılan | Açıklama                                                                                                                                                                                                                                                                 |
-| ------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Dışarı aktarım formatı   | pdf        | Tercih edilen çıktı formatı [**pdf**, **pptx**]                                                                                                                                                                                                                          |
-| Yerel dosyalara izin ver | kapalı     | `--allow-local-files` argümanıyla görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                                                                                                     |
-| HTML'ye izin ver         | kapalı     | `--html` argümanıyla güvenli HTML elemanları dışındaki yapıların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                                                                                                      |
-| Slayt teması             | auto       | Tema tercihi [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` seçilirse Markdown dosyasında belirtilen tercihler uygulanır.                                                                                                                            |
-| Özel tema klasörü        |            | `.css` dosyaları içeren özel tema klasör yolu. `Slayt teması`, `custom` seçilirse kullanılır. Bu şekilde özel tanımlı temaların kullanımına müsaade edilir. Temaların kullanımı için Markdown dosyası içerisinde ifade edilmesi gerekmektedir (Ör. `theme: benimTemam`). |
+| Ayar                     | Varsayılan | Açıklama                                                                                                                                                                                                                                                                  |
+| ------------------------ | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dışarı aktarım formatı   | pdf        | Tercih edilen çıktı formatı [**pdf**, **pptx**]                                                                                                                                                                                                                           |
+| Yerel dosyalara izin ver | kapalı     | `--allow-local-files` argümanıyla görseller gibi yerel dosyaların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                                                                                                      |
+| HTML'ye izin ver         | kapalı     | `--html` argümanıyla güvenli HTML elemanları dışındaki yapıların işlenmesine izin verir. Yalnızca güvendiğiniz Markdown dosyalarında etkinleştirin.                                                                                                                       |
+| Slayt teması             | auto       | Tema tercihi [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` seçilirse Markdown dosyasında belirtilen tercihler uygulanır.                                                                                                                             |
+| Özel tema klasörü        |            | `.css` dosyaları içeren özel tema klasör yolu. `Slayt teması`, `custom` seçilirse kullanılır. Bu şekilde özel tanımlı temaların kullanımına müsaade edilir. Temaların kullanımı için Markdown dosyası içerisinde ifade edilmesi gerekmektedir (Ör. `theme: benim-temam`). |
+
+### Özel Tema Kullanım Örneği
+
+Özel tema kullanırken öncelikle `Slayt teması` ayarını `custom` olarak seçin.
+Ardından CSS temanıza bir ad tanımlayın:
+
+```css
+/* @theme benim-temam */
+
+section {
+  background: #fff;
+  color: #222;
+}
+```
+
+Daha sonra, bu tema adını Markdown dosyanızın frontmatter bölümüne ekleyin:
+
+```markdown
+---
+marp: true
+theme: benim-temam
+---
+```
 
 ## Bilinen sınırlılıklar
 

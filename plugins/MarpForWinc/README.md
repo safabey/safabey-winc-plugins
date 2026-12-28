@@ -33,13 +33,36 @@ Adds an "Export to Slides" button to the plugin toolbar in Markdown projects. Th
 
 ## Settings
 
-| Setting                | Default | Description                                                                                                                                                                                                                                  |
-| ---------------------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Format to Export       | pdf     | Preferred export format [**pdf**, **pptx**]                                                                                                                                                                                                  |
-| Allow Local Files      | off     | Allow Marp CLI to access local files like images during the export process via `--allow-local-files`. Use trusted files only.                                                                                                                |
-| Allow HTML             | off     | Allow Marp CLI to render HTML elements beyond the default safe set during the export process via `--html`. Use trusted files only.                                                                                                           |
-| Slides theme           | auto    | Theme options [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` respects the Markdown frontmatter.                                                                                                                          |
-| Custom theme directory |         | Path to a folder containing custom `.css` theme files. Used only when **Slides theme** is set to `custom`. This makes those themes available, and the Markdown file still needs to select one in the frontmatter (e.g., `theme: corporate`). |
+| Setting                | Default | Description                                                                                                                                                                                                        |
+| ---------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Format to Export       | pdf     | Preferred export format [**pdf**, **pptx**]                                                                                                                                                                        |
+| Allow Local Files      | off     | Allow Marp CLI to access local files like images during the export process via `--allow-local-files`. Use trusted files only.                                                                                      |
+| Allow HTML             | off     | Allow Marp CLI to render HTML elements beyond the default safe set during the export process via `--html`. Use trusted files only.                                                                                 |
+| Slides theme           | auto    | Theme options [**auto**, **default**, **gaia**, **uncover**, **custom**]. `auto` respects the Markdown frontmatter.                                                                                                |
+| Custom theme directory |         | Path to a folder containing custom **CSS** theme files. Used only when **Slides theme** is set to `custom`. This makes those themes available, and the Markdown file still needs to select one in the frontmatter. |
+
+### Custom Theme Example
+
+When using a custom theme, first select `custom` for **Slides theme**.
+Second, you have to give your CSS theme a name:
+
+```css
+/* @theme my-custom-theme */
+
+section {
+  background: #fff;
+  color: #222;
+}
+```
+
+Then, add the theme name to your Markdown file's frontmatter to select it.
+
+```markdown
+---
+marp: true
+theme: my-custom-theme
+---
+```
 
 ## Known limits
 
