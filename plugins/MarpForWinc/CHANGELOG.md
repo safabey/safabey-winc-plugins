@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3
+
+- Removed the duplicate word in the English `Allow HTML` text. (`setting.allowHTML.shortDesc` in _en-US.json_)
+
 ## 0.3.2
 
 - Added automatic hiding for the `customThemeDir` setting when `theme` is not set to `custom` (`when.settings`).
