@@ -1074,3 +1074,86 @@ git-generate-prompt-failed = Commit mesajı istemine erişilemiyor: { $error }
 
 git-log-repositories-all = Tüm depolar
 git-log-repositories-count = { $count } depo
+
+## since v0.4.0
+
+git-web-link-copied-modified = Web bağlantısı kopyalandı. (dosyada yerel değişiklikler var; satır numaraları farklı olabilir)
+git-web-link-no-remote = Bu reponun uzak web URL’si yok.
+git-web-link-untracked = Dosya geçerli işlemede yer almıyor.
+git-worktree-branch-delete-failed-remote = Uzak ana bilgisayardaki klasör silindi ancak “{ $branch }” dalı silinemedi: { $error }
+git-log-details-committed = { $time } işlendi
+git-log-file-restore-confirm = “{ $name }” dosyası { $rev } sürümünden geri yüklensin mi?
+git-log-file-restore-confirm-detail = Bu dosyadaki işlenmemiş tüm değişikliklerin üzerine yazılır. Bu işlem geri alınamaz.
+git-log-file-restore-confirm-button = Geri Yükle
+git-commit-not-pushed = İşlendi ancak gönderilmedi: başka bir Git işlemi çalışıyordu
+git-commit-not-pushed-in = “{ $name }” içinde işlendi ancak gönderilmedi: işleme sırasında repo değiştirildi.
+git-commit-not-folded = İşlendi ancak önceki işlemeyle birleştirilmedi: başka bir Git işlemi çalışıyordu.
+git-push-multi-title = İşlemeleri Gönder
+git-push-form-repo-commits = { $count ->
+    [one] 1 işleme
+   *[other] { $count } işleme
+}
+git-push-form-repo-publish = yayımla
+git-push-form-repo-up-to-date = güncel
+git-push-form-push-count = Gönder ({ $count })
+git-force-push-multi-confirm = { $count ->
+    [one] Seçili 1 repoya zorla gönder
+   *[other] Seçili { $count } repoya zorla gönder
+}
+git-force-push-multi-confirm-detail = Seçili her reponun uzak dalının üzerine --force-with-lease kullanılarak yazılır; uzak repoda yeni işlemeler varsa işlem güvenli biçimde durdurulur.
+git-fetch-others-failed = Bazı repolarda getirme başarısız oldu: { $failed }
+git-push-form-review = İnceleme için Gerrit’e gönder
+git-commit-unmarked-confirm = { $count ->
+    [one] Çakışmalı 1 dosya olduğu gibi işlensin mi?
+   *[other] Çakışmalı { $count } dosya olduğu gibi işlensin mi?
+}
+git-commit-unmarked-confirm-detail = Git, { $names } dosyalarını otomatik olarak birleştiremedi. Çalışma ağacındaki sürüm olduğu gibi işlenecek ve karşı taraftaki bu sürümde yer almayan değişiklikler kaybolacaktır.
+git-commit-unmarked-confirm-button = Bu Sürümü İşle
+git-partial-link = “{ $name }” bir sembolik bağlantıdır; bu nedenle değişiklikleri yalnızca bütünüyle hazırlanabilir, işlenebilir veya geri alınabilir
+git-rollback-occupied = Geri alma işlemi “{ $name }” öğesinin üzerine yazar. Önce başka bir yere taşıyın.
+git-restore-occupied = Bir klasörün geri yüklenmesi gereken konumda “{ $name }” bulunuyor. Önce başka bir yere taşıyın.
+git-diff-directory = “{ $name }” bir klasördür; fark gösterilmez.
+git-diff-side-worktree-missing = Çalışma Ağacı · Eksik
+git-merge-branch-picker-placeholder = Bir dalı “{ $branch }” dalıyla birleştir
+git-switch-index-kept = Çalışma ağacı geri yüklendi ancak hazırlanan sürümler geri yüklenemedi ve zuladaki (stash) yerini koruyor.
+git-switch-drop-failed = Değişiklikler geri yüklendi ancak zula (stash) silinemedi: { $error }
+git-rewrite-not-on-branch = Seçili işlemelerin tamamı geçerli dalın doğrusal geçmişinde olmalıdır
+git-op-drop-commits = { $count } işleme kaldırılıyor
+git-drop-commits-confirm = Seçili { $count } İşleme Kaldırılsın mı?
+git-drop-commits-confirm-detail = Bu işlemelerdeki değişiklikler geçerli daldan kaldırılır.
+git-drop-commits-confirm-pushed = Bazı işlemeler zaten gönderilmiş; sonrasında zorla göndermeniz gerekecektir.
+git-commit-graph-slow = “{ $name }” için Git günlüğü yavaş yüklendi.
+git-commit-graph-slow-detail = Git’in commit-graph dizinini oluşturmak işleme grafiğinin yüklenmesini hızlandırır.
+git-commit-graph-build = Dizin Oluştur
+git-commit-graph-building = “{ $name }” için commit-graph dizini oluşturuluyor…
+git-commit-graph-done = “{ $name }” için commit-graph dizini oluşturuldu.
+git-commit-graph-failed = “{ $name }” için commit-graph dizini oluşturulamadı: { $error }
+git-conflict-use-current = Geçerli Olanı Kabul Et
+git-conflict-use-current-target = Geçerli Olanı Kabul Et ({ $target })
+git-conflict-use-incoming = Geleni Kabul Et
+git-conflict-use-incoming-target = Geleni Kabul Et ({ $target })
+git-conflict-resolve-current-one = “{ $name }” İçin Geçerli Sürüm Kabul Edilsin mi?
+git-conflict-resolve-current-many = { $count ->
+    [one] Çakışmalı { $count } Dosya İçin Geçerli Sürüm Kabul Edilsin mi?
+   *[other] Çakışmalı { $count } Dosya İçin Geçerli Sürüm Kabul Edilsin mi?
+}
+git-conflict-resolve-incoming-one = “{ $name }” İçin Gelen Sürüm Kabul Edilsin mi?
+git-conflict-resolve-incoming-many = { $count ->
+    [one] Çakışmalı { $count } Dosya İçin Gelen Sürüm Kabul Edilsin mi?
+   *[other] Çakışmalı { $count } Dosya İçin Gelen Sürüm Kabul Edilsin mi?
+}
+git-conflict-resolve-detail = Seçili dosyalardaki çalışma ağacı değişikliklerinin üzerine seçilen sürüm yazılır ve çözüldü olarak işaretlenir. Bu işlem geri alınamaz.
+git-conflict-resolve-detail-target = Seçili dosyalardaki çalışma ağacı değişiklikleri “{ $target }” sürümüyle değiştirilir ve çözüldü olarak işaretlenir. Bu işlem geri alınamaz.
+git-conflict-resolve-detail-rebase = Yeniden temellendirme (rebase) sırasında “Geçerli” hedef tabanı ({ $ours }), “Gelen” ise yeniden uygulanan işlemeyi ({ $theirs }) ifade eder. Seçili dosyalardaki çalışma ağacı değişikliklerinin üzerine yazılır ve çözüldü olarak işaretlenir. Bu işlem geri alınamaz.
+git-op-accept-current = { $count ->
+    [one] Geçerli sürümü kabul et ({ $count } dosya)
+   *[other] Geçerli sürümü kabul et ({ $count } dosya)
+}
+git-op-accept-incoming = { $count ->
+    [one] Gelen sürümü kabul et ({ $count } dosya)
+   *[other] Gelen sürümü kabul et ({ $count } dosya)
+}
+git-op-mark-resolved-many = { $count ->
+    [one] { $count } dosyayı çözüldü olarak işaretle
+   *[other] { $count } dosyayı çözüldü olarak işaretle
+}

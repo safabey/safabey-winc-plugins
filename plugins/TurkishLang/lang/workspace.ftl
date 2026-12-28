@@ -724,3 +724,28 @@ workspace-remote-import-ok = { $system } uzak sunucusu içe aktarıldı. Yeniden
 workspace-remote-import-mismatch = Dosya { $system } uzak sunucusuyla eşleşmiyor (sürüm ve mimariyi kontrol edin)
 workspace-remote-import-read-failed = Dosya okunamadı: { $error }
 workspace-remote-import-write-failed = Önbelleğe kaydedilemedi: { $error }
+
+## since v0.4.0
+
+workspace-tree-folder-hidden = Bu klasör dosya ağacında gösterilmiyor
+workspace-tree-move-across-disks = Hedef farklı bir diskte veya dosya sisteminde. Öğeyi oraya kopyalayıp ardından aslını silin.
+workspace-outline-show = Anahattı Göster
+workspace-open-editors = Açık Düzenleyiciler
+workspace-show-hidden-files = Gizli Dosyaları Göster
+workspace-search-searching-scanned = { $files ->
+        [one] { $files } dosya
+       *[other] { $files } dosya
+    } arandı, aranıyor…
+workspace-search-stopped = Eşleşme bulunmadan arama durduruldu
+workspace-search-scope-open = Açık Dosyalar
+workspace-search-text-matches = Metin araması · { $summary }
+workspace-search-tool-stop = Aramayı durdur
+workspace-picker-remote-no-docker = docker komutu bulunamadı
+workspace-remote-wsl-connected = WSL: { $distro }
+workspace-remote-wsl-lost = WSL: { $distro } (bağlantı kesildi)
+workspace-remote-wsl-stalled = WSL: { $distro } (yanıt vermiyor)
+workspace-picker-files-incomplete = { $files }, dizin eksik
+workspace-picker-watch-disabled = Bu ana bilgisayar için dizin izleme devre dışı. Tam bir yol veya komutlar için > girin
+workspace-project-icon-title = Proje Simgesini Değiştir
+workspace-project-icon-choose-file = Görsel Seç…
+workspace-status-organizing-imports = İçe aktarmalar düzenleniyor…

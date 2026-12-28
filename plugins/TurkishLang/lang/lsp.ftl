@@ -119,3 +119,8 @@ lsp-install-with-terminal = Terminali etkinleştir ve kur
 ## since v0.3.1030
 
 lsp-problems-title = Sorunlar
+
+## since v0.4.0
+
+lsp-status-not-installed = Dil Sunucusu · İndirilmemiş
+lsp-install-plugin = Resmî Dil Sunucusunu İndir

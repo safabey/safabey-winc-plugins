@@ -144,3 +144,12 @@ terminal-split-group = { $count ->
    *[other] { $count } terminal
 }
 terminal-git-editor-new-only = Açık terminaller önceki git editörünü korur.
+
+## since v0.4.0
+
+terminal-tabs-top = Sekmeler üstte
+terminal-tabs-right = Sekmeler sağda
+terminal-more = Daha Fazla Eylem
+terminal-switch = Terminal Değiştir
+terminal-run-menu = Çalıştır
+terminal-run-init = Çalıştırma Yapılandırmalarını Başlat

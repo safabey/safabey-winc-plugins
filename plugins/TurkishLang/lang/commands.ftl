@@ -549,3 +549,26 @@ cmd-step-into = İçine Adımla
 cmd-step-out = Dışına Adımla
 cmd-toggle-breakpoint = Breakpoint’i Aç/Kapat
 cmd-show-debug-panel = Hata Ayıklama Panelini Göster
+
+## since v0.4.0
+
+cmd-open-project-config = Proje Config Dosyasını Aç
+cmd-copy-to-new-window = Yeni Pencereye Kopyala
+cmd-split-terminal-right = Terminali Sağa Böl
+cmd-split-terminal-down = Terminali Sola Böl
+cmd-tab-last = Son Sekmeye Git
+cmd-copy-git-web-link = Repo Bağlantısını Koyala
+cmd-open-git-web-link = Repo'yu Aç
+cmd-scroll-line-up = Bir Satır Yukarı Kaydır
+cmd-scroll-line-down = Bir Satır Aşağı Kaydır
+cmd-duplicate-line-or-selection = Satırı veya Seçimi Çoğalt
+cmd-toggle-hidden-files = Gizli Dosyaları Göster veya Gizle
+cmd-show-open-editors = Açık Düzenleyicileri Göster veya Gizle
+cmd-git-merge-branch = Git: Branch Merge'le…
+cmd-preview-with = Şununla Ön İzle...
+cmd-preview-reveal = Ön İzlemede Göster
+cmd-preview-source = Kaynağa Git
+cmd-preview-builtin = Winc yerleşik ön izleme
+cmd-cli-plugin-entry-uncertain = Winc, main.command içinde tanınmayan bir seçenekten sonraki betiği belirleyemedi. Eklentinin “{ $file }” dosyasına ihtiyacı varsa main.files altında listeleyin.
+cmd-cli-plugin-entry-file = “{ $file }”, eklenti klasörü içinde normal bir dosyayı göstermelidir. main.command içinde açık bir betik yolu kullanın ve bağımlılıkları main.files altında listeleyin.
+cmd-new-code-plugin = Eklentiler: Yeni Kod Eklentisi…

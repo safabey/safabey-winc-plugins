@@ -378,3 +378,34 @@ editor-json-too-deep = JSON { $action ->
 editor-readonly-preview-locked = Ön izlemede düzenleme kilitli
 editor-lock-preview = Düzenlemeyi Kilitle
 editor-unlock-preview = Düzenlemeyi Etkinleştir
+
+## since v0.4.0
+
+editor-page-starting = { $name } başlatılıyor…
+editor-page-control-play = Oynat
+editor-page-control-pause = Duraklat
+editor-page-control-repeat = Yinele
+editor-page-play = Animasyonu Oynat
+editor-page-pause = Animasyonu Duraklat
+editor-page-previous-frame = Önceki Kare
+editor-page-next-frame = Sonraki Kare
+editor-page-restart = Yeniden Başlat
+editor-page-show-log = Çıktıyı Göster
+editor-page-gone = Bu sayfanın eklentisi artık kullanılamıyor.
+editor-bookmark-filter = Yer imlerini yola veya metne göre filtrele
+editor-bookmark-no-match = Eşleşen yer imi yok
+editor-bookmark-clear-all = Tümünü Temizle
+editor-bookmark-clear-confirm = Tüm yer imleri temizlensin mi?
+editor-bookmark-clear-detail = { $count ->
+        [one] Bu işlem, filtre tarafından gizlenmiş olsa bile listedeki tek yer imini kaldırır.
+       *[other] Bu işlem, filtre tarafından gizlenenler dâhil listedeki tüm { $count } yer imini kaldırır.
+    }
+editor-references-waiting = Başvurular aranıyor… · Esc İptal
+editor-references-timeout = Başvuruları arama zaman aşımına uğradı
+editor-references-disconnected = Dil sunucusunun bağlantısı kesildi
+editor-references-failed = Başvurular bulunamadı
+editor-remote-path-unavailable = Uzak ana bilgisayarda $PATH genişletilemedi
+editor-unsupported-sqlite = SQLite veritabanı
+editor-unsupported-pptx = PowerPoint sunusu
+editor-paste-image-no-project-root = { "${ProjectRoot}" } çözümlenemedi: geçerli dosya açık bir proje klasörünün içinde değil
+editor-search-marketplace = Eklenti Ara

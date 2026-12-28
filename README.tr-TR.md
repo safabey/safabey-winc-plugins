@@ -9,7 +9,7 @@
 | Plugin                                    | Version | Description                                                                                                  | License |
 | ----------------------------------------- | :-----: | ------------------------------------------------------------------------------------------------------------ | :-----: |
 | [MarpForWinc](plugins/MarpForWinc/)       |  0.3.1  | Markdown dosyalarınızı [Marp CLI](https://marp.app/) kullanarak PDF veya PPTX slaytları olarak dışa aktarır. |   MIT   |
-| [Türkçe Dil Paketi](plugins/TurkishLang/) |  1.1.0  | Winc Editör için Türkçe dil desteği.                                                                         |   MIT   |
+| [Türkçe Dil Paketi](plugins/TurkishLang/) |  1.2.0  | Winc Editör için Türkçe dil desteği.                                                                         |   MIT   |
 
 ## Kurulum
 

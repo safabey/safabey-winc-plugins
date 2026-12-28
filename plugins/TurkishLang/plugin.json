@@ -5,7 +5,7 @@
   "id": "safabey.turkish-lang-package",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "winc": ">=0.3.1030",
   "license": "MIT",
   "contributes": {

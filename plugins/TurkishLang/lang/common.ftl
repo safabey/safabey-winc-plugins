@@ -102,3 +102,8 @@ net-network = Sunucuya ulaşılamadı.
 net-server = Sunucu bir hata döndürdü.
 net-rate-limited = Çok fazla istekte gönderildi. Daha sonra tekrar deneyin.
 net-invalid = Yanıt geçerli değil.
+
+## since v0.4.0
+
+common-trash-delete-failed-many = “{ $name }” dâhil { $count } öğe silinemedi: { $error }
+common-link-invalid = Adres geçersiz olduğu için bağlantı açılamadı.

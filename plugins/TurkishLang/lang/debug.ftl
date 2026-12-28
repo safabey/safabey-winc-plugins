@@ -39,3 +39,11 @@ debug-draft-detail-fill = Henüz bir debug yapılandırması yok. Winc, derleme 
 debug-draft-action = Oluştur
 debug-draft-no-compiler = “{ $name }” bulunamadı. Kurun ve tekrar deneyin
 debug-draft-failed = Debug yapılandırması eklenemedi: { $error }
+
+## since v0.4.0
+
+debug-no-configuration-files = Burada hata ayıklanacak bir şey yok. .winc/run.json içindeki “debug” bölümüne bir girdi ekleyin veya bir { $files } dosyası açın.
+debug-no-configuration-plain = Burada hata ayıklanacak bir şey yok. .winc/run.json içindeki “debug” bölümüne bir girdi ekleyin.
+debug-list-or = { $head } veya { $last }
+debug-list-and = { $head } ve { $last }
+debug-no-adapter = “{ $name }” hata ayıklayıcısı, { $plugin } resmi eklentisi tarafından sağlanır.

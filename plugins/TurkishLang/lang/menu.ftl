@@ -316,3 +316,16 @@ menu-md-block-callout-tip = İpucu
 menu-md-block-callout-important = Önemli
 menu-md-block-callout-warning = Uyarı
 menu-md-block-callout-caution = Dikkat
+
+## since v0.4.0
+
+menu-open-with = Birlikte Aç
+menu-open-with-pdf = Winc PDF ön izleme
+menu-open-with-image = Winc görsel ön izleme
+menu-open-with-default = { $pattern } için varsayılanı seç
+plugin-view-fallback = Tercih edilen eklenti kullanılamıyor. Bu dosyayı Winc açacak.
+menu-open-with-text = Metin Düzenleyici
+menu-tree-sort-order = Sıralama Düzeni
+menu-git-add = Ekle
+menu-git-commit-file = Dosyayı İşle…
+menu-log-drop-count = { $count } İşlemeyi Kaldır…

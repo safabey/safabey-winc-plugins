@@ -195,3 +195,16 @@ format-install-note-eslint = ESLint genellikle projede kurulu olur; bu komut ESL
 format-install-note-clang-format = macOS’taki Xcode ve Command Line Developer Tools, clang-format içerir.
 format-install-note-swift-format = Xcode 16 veya üzeri ve Command Line Developer Tools, swift-format içerir.
 format-install-note-xmllint = xmllint, macOS’ta önceden kurulu gelir.
+
+## since v0.4.0
+
+format-organize-note = içe aktarmalar { $tool } ile düzenlendi ({ $count ->
+        [one] { $count } satır
+       *[other] { $count } satır
+    })
+format-organize-failed = İçe aktarmalar düzenlenemedi: { $error }
+format-command-winc-dir-remote = { "{winc-dir}" } yalnızca bu bilgisayarda çalışan araçlarda kullanılabilir.
+format-command-winc-dir-failed = Winc'i içeren klasör bulunamadı.
+format-plugin-not-ready = “{ $name }” belgeyi biçimlendiremeden durdu.
+format-plugin-no-access = “{ $name }” bu dosyayı okuma iznine sahip olmadığı için biçimlendiremiyor.
+format-output-unrelated = “{ $tool }” metinle ilgisiz bir çıktı döndürdüğü için hiçbir değişiklik uygulanmadı.
