@@ -7,6 +7,7 @@
   "description": "%plugin.description%",
   "version": "1.2.0",
   "winc": ">=0.3.1030",
+  "categories": ["localizations"],
   "license": "MIT",
   "contributes": {
     "localizations": [

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2
+
+- Added automatic hiding for the `customThemeDir` setting when `theme` is not set to `custom` (`when.settings`).
+- Added the `tools` category and updated minimum Winc version to `>=0.4.0`.
+
 ## 0.3.1
 
 - Clarified in the READMEs that exports open an options dialog before running Marp CLI.

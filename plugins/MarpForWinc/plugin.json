@@ -6,9 +6,10 @@
   "id": "safabey.marpforwinc",
   "name": "%plugin.name%",
   "description": "%plugin.description%",
-  "version": "0.3.1",
-  "winc": ">=0.3.1030",
+  "version": "0.3.2",
+  "winc": ">=0.4.0",
   "permissions": [{ "kind": "process", "command": "marp" }],
+  "categories": ["tools"],
   "requires": [
     {
       "program": "marp",
@@ -64,7 +65,8 @@
         "description": "%setting.customThemeDir.description%",
         "type": "folder",
         "default": "",
-        "placeholder": "%setting.customThemeDir.placeholder%"
+        "placeholder": "%setting.customThemeDir.placeholder%",
+        "when": { "settings": { "theme": "custom" } }
       }
     ],
     "buttons": [
